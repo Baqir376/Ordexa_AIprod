@@ -108,7 +108,8 @@ textarea { resize: vertical; }
   background: radial-gradient(1200px 500px at 50% -10%, var(--brand-soft), transparent), var(--bg);
 }
 .auth-card { width: 440px; max-width: 100%; padding: 32px; display: grid; gap: 14px; box-shadow: var(--shadow-lg); }
-.brand-mark { font-weight: 800; color: var(--accent); letter-spacing: 0.02em; }
+.brand-mark { font-weight: 800; color: var(--accent); letter-spacing: 0.02em; display: flex; align-items: center; gap: 10px; }
+.brand-mark img { width: 34px; height: 34px; border-radius: 9px; }
 .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .row-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 

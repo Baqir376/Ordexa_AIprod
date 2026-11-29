@@ -366,13 +366,26 @@ def correct_transcript(
     return out(session, req)
 
 
-def _best_hints(hints: list[dict]) -> list[dict]:
-    """For staff: the closest product per heard word, only when it is a confident match."""
-    best: dict[str, dict] = {}
+def _best_hints(hints: list[dict], lines: list[dict] | None = None) -> list[dict]:
+    """For staff, per heard word: the product chosen on the order line once there is one; until then every close
+    sound-alike (within 0.1 of the best), so the card never shows one guess where the order asks a question."""
+    chosen = {ln.get("phrase"): ln.get("product_name") for ln in lines or [] if ln.get("product_name")}
+    by_word: dict[str, list[dict]] = {}
     for h in hints:
-        if h.get("score", 0) >= 0.78 and (h["heard"] not in best or h["score"] > best[h["heard"]]["score"]):
-            best[h["heard"]] = h
-    return [{"heard": h["heard"], "product": h["products"][0]} for h in sorted(best.values(), key=lambda h: -h["score"])][:6]
+        if h.get("score", 0) >= 0.75:
+            by_word.setdefault(h["heard"], []).append(h)
+    out: list[dict] = []
+    for heard, hs in sorted(by_word.items(), key=lambda kv: -max(h["score"] for h in kv[1])):
+        if heard in chosen:
+            out.append({"heard": heard, "product": chosen[heard]})
+            continue
+        top = max(h["score"] for h in hs)
+        if top < 0.78:
+            continue
+        for h in sorted(hs, key=lambda h: -h["score"])[:3]:
+            if h["score"] >= top - 0.1:
+                out.append({"heard": heard, "product": h["products"][0]})
+    return out[:8]
 
 
 def voice_info(r: AiOrderRequest) -> dict | None:
@@ -390,7 +403,7 @@ def voice_info(r: AiOrderRequest) -> dict | None:
         "confidence": t.get("confidence"),
         "clarity": "clear" if edited else t.get("clarity", "fair"),
         "cleaned": t.get("cleaned", False),
-        "hints": _best_hints(t.get("hints") or []),
+        "hints": _best_hints(t.get("hints") or [], r.lines),
         "error": t.get("error"),
         "edited": edited,
     }

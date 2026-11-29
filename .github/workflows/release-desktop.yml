@@ -29,3 +29,12 @@ jobs:
           path: |
             desktop/dist/*.exe
             desktop/dist/latest.yml
+      - name: Publish on the GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: desktop/dist/*.exe
+          body: |
+            Windows installer for Ordexa ERP. Download `OrdexaERP-Setup-*.exe`, run it, then **Activate this PC** with
+            the business code and administrator login you were given.
+            Unsigned build: if Windows SmartScreen warns, choose **More info → Run anyway**.

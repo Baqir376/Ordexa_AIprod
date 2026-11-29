@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react'
 
 import type { AppState } from '../../../core/types'
+import ordexaIcon from '../assets/ordexa-icon.svg'
 import { ordexa } from '../bridge'
 
 export function Activation({ onDone }: { onDone: (s: AppState) => void }) {
@@ -31,7 +32,7 @@ export function Activation({ onDone }: { onDone: (s: AppState) => void }) {
   return (
     <div className="center-page">
       <form className="card auth-card" onSubmit={submit}>
-        <div className="brand-mark">Ordexa ERP</div>
+        <div className="brand-mark"><img src={ordexaIcon} alt="" />Ordexa ERP</div>
         <h1>Activate this PC</h1>
         <p className="muted">An administrator signs in once. This PC then gets its own bill series and works offline.</p>
         <label>

@@ -1,0 +1,16 @@
+# Keeps the free Render server awake (it sleeps after 15 idle minutes and then needs ~50 s for the first request).
+# Set the repository variable ORDEXA_SERVER_URL (e.g. https://ordexa-api.onrender.com). Without it this does nothing.
+# GitHub may delay scheduled runs by a few minutes; that is fine for keeping the server warm.
+name: Keep server awake
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    if: ${{ vars.ORDEXA_SERVER_URL != '' }}
+    steps:
+      - run: curl -fsS --max-time 90 --retry 2 "${{ vars.ORDEXA_SERVER_URL }}/health"

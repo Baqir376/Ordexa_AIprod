@@ -69,7 +69,8 @@ def batch_out(b: Batch) -> dict:
 
 @router.get("")
 def list_products(q: str = "", p: Principal = Depends(requires("product.view")), session: Session = Depends(get_session)):
-    stmt = select(Product).where(Product.tenant_id == p.tenant_id).order_by(Product.name).limit(200)
+    # the whole catalogue (a distributor carries a few thousand items at most); a search returns the first 200 hits
+    stmt = select(Product).where(Product.tenant_id == p.tenant_id).order_by(Product.name).limit(200 if q else 5000)
     if q:
         like = f"%{q.strip()}%"
         stmt = stmt.where(or_(Product.name.ilike(like), Product.code.ilike(like), Product.barcode == q.strip()))
