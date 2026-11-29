@@ -4,14 +4,20 @@ Measured on a 102-clip benchmark of Urdu, Roman-Urdu/code-mixed and English medi
 harsh WhatsApp conditions (see backend/evals/voice/). What helped, in order of effect:
 
 1. Catalogue prompt: Whisper is told the business's own product names, so "Klaricid" is not written "Claracid".
-2. Clean-up before recognition: high-pass (hum, rumble), FFT noise reduction and level normalisation (+3.5 points
-   overall, +11.6 on Urdu speech; RNNoise was worse on harsh audio).
+2. Clean-up before recognition: high-pass (hum, rumble), gentle FFT noise reduction and level normalisation (+3 points
+   on real recorded street noise, +11 on Urdu speech; RNNoise was worse on harsh audio).
 3. Sound-alike hints for the order reader: catalogue products whose names sound like any heard word in any script
    (phonetic.py), so "Raizet" or "رائزیک" becomes RISEK. This more than doubled end-to-end item accuracy.
 4. Script/language repair: Whisper's language detection is unreliable on noisy Urdu. Hindi-script output is turned
    into Latin letters (the words are usually right, only the script is wrong); a wrong language (Slovenian, Hebrew,
    Persian ...) is heard again with the language fixed to Urdu. Showing the reader two hearings every time was
    measured and did not help (it confused noisy notes), so the other hearing is kept for staff only.
+
+5. Silence: Whisper invents text when nobody talks ("Thank you for watching", "موسیقی", its own prompt read back).
+   Those transcripts are dropped (phantom()), so a background-noise note never becomes an order.
+
+Checked on real recordings too: 199 clips of real Pakistani speech (UrduSpeech benchmark) and the orders mixed with real
+recorded street, cafe and traffic noise (MS-SNSD): 80.6% of items right end to end, against 35.8% before.
 
 Fine-tuned Urdu models from Hugging Face (whisper-large-v3-urdu, whisper-small-roman-urdu, wav2vec2-xls-r-urdu) were
 benchmarked locally and scored far lower on this task (English and brand names break them), so Groq's
@@ -21,10 +27,12 @@ whisper-large-v3 stays the recogniser (free tier: 2,000 requests/day).
 from __future__ import annotations
 
 import logging
+import re
 import shutil
 import subprocess
 from dataclasses import dataclass, field
 from datetime import UTC, datetime, timedelta
+from difflib import SequenceMatcher
 
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
@@ -33,12 +41,51 @@ from ordexa.modules.ai import groq, phonetic
 
 log = logging.getLogger(__name__)
 
-# ffmpeg filter chain: cut rumble/hum below 90 Hz and hiss above 7.6 kHz, FFT denoise tracking the noise floor,
-# then even out a voice that fades in and out.
-CLEAN_FILTER = "highpass=f=90,lowpass=f=7600,afftdn=nr=14:nf=-35:tn=1,dynaudnorm=f=150:g=11"
+# ffmpeg filter chain: cut rumble/hum below 80 Hz, a gentle FFT denoise tracking the noise floor, then even out a voice
+# that fades in and out. Gentler than the first version (nr 14, low-pass 7.6 kHz): on real recorded street, cafe and
+# traffic noise it scored 79.1% vs 77.6% (no clean-up 76.1%), and it does not blur consonants of brand names.
+CLEAN_FILTER = "highpass=f=80,afftdn=nr=8:nf=-40:tn=1,dynaudnorm=f=200:g=15:m=8"
 PROMPT_CHARS = 600  # Whisper reads at most 224 prompt tokens
 LANG_CODES = {"urdu": "ur", "english": "en", "hindi": "hi", "ur": "ur", "en": "en", "hi": "hi"}
 CLEAR, UNCLEAR = 0.62, 0.45  # confidence bands (exp of Whisper's average log-probability)
+
+
+# What Whisper writes when nobody speaks (silence, fan, traffic, background chatter): subtitle credits from its training
+# data, "music", thanks. Measured on 22 no-speech notes (evals/voice/nospeech): without this filter every one of them
+# came back as "text". Only a transcript that is nothing but one of these is dropped ("shukriya, 10 Panadol" is kept).
+PHANTOMS = {
+    "thank you", "thanks", "thank you for watching", "thanks for watching", "thank you so much for watching",
+    "thank you very much", "please subscribe", "subscribe", "bye", "you", "the", "so", "music", "applause", "ups", "oops",
+    "we have a new video for you", "see you in the next video", "see you next time", "i ll see you next time",
+    "subtitles by the amara org community", "ご視聴ありがとうございました", "untertitelung des zdf 2020",
+    "untertitel im auftrag des zdf 2017", "untertitel der amara org community",
+    "sous titres réalisés par la communauté d amara org",
+    "продолжение следует", "субтитры сделал dimatorzok", "موسیقی", "موسيقى", "[موسیقی]", "شکریہ", "बहुत बहुत धन्यवाद",
+    "धन्यवाद", "संगीत", "grazie", "gracias", "obrigado", "merci", "danke",
+}  # fmt: skip
+
+
+def _norm(text: str) -> str:
+    return re.sub(r"[\W_]+", " ", (text or "").lower()).strip()
+
+
+PROMPT_UNITS = "box dabba patta strip carton botal".split()  # the prompt's tail, in this order
+
+
+def phantom(text: str, prompt: str = "") -> bool:
+    """True when the transcript is not speech: a known silence hallucination, or Whisper repeating its prompt (the
+    example order or the unit list). Product names alone are kept: that is an order."""
+    t = _norm(text)
+    if not t or t in PHANTOMS:
+        return True
+    example = _norm(prompt.split(" Products: ")[0]) if " Products: " in prompt else ""
+    if example and SequenceMatcher(None, t, example).ratio() >= 0.95 and set(example.split()) <= set(t.split()) | {"paanch"}:
+        return True  # the prompt's example order read back word for word on a silent note
+    units = [w for w in t.split() if w in PROMPT_UNITS]
+    rest = [w for w in t.split() if w not in PROMPT_UNITS and len(w) > 2 and w not in ("like", "units", "unit", "its", "uts")]
+    if len(units) >= 4 and units == sorted(units, key=PROMPT_UNITS.index) and len(set(units)) == len(units) and not rest:
+        return True  # the prompt's unit list read back ("like a box, dabba, patta, strip, carton, botal")
+    return False
 
 
 @dataclass
@@ -114,6 +161,10 @@ def product_names(session: Session, tenant_id) -> list[str]:
     return list(session.scalars(select(Product.name).where(Product.tenant_id == tenant_id, Product.is_active.is_(True))))
 
 
+def example_order(first: str, second: str) -> str:
+    return f"Bhai jaan, das dabbe {first.title()} aur paanch patte {second.title()} bhej do."
+
+
 def catalogue_prompt(session: Session, tenant_id, names: list[str] | None = None) -> str:
     """Whisper prompt with this business's brands: most sold in the last 90 days first, then the rest A-Z."""
     from ordexa.modules.catalogue.models import Product
@@ -135,7 +186,10 @@ def catalogue_prompt(session: Session, tenant_id, names: list[str] | None = None
         b = phonetic.brand_of(n)
         if len(b) >= 4 and b not in brands:
             brands.append(b)
-    head = "Medicine order. Products: "
+    # Opening with a Roman-Urdu order in the shop's own brands keeps Whisper writing what was said, in the way it was
+    # said (+1.0 point on the benchmark, +1.5 on real noise, fewer word errors on real code-mixed speech).
+    first, second = brands[:2] if len(brands) >= 2 else ("panadol", "brufen")
+    head = example_order(first, second) + " Products: "
     tail = ". Units: box, dabba, patta, strip, carton, botal."
     body = ""
     for b in brands:
@@ -181,6 +235,10 @@ def hear(session: Session, tenant_id, data: bytes, media_type: str) -> Hearing:
         except Exception as exc:  # noqa: BLE001 - the first hearing is still useful
             passes.append({"mode": "urdu", "error": str(exc)[:200]})
     text = main["text"]
+    silent = main.get("no_speech", 0.0) > 0.6 and main.get("confidence", 1.0) < 0.37  # Whisper's own no-speech rule
+    if text and (silent or phantom(text, prompt)):
+        passes.append({"mode": "dropped", "reason": "no speech (silence or background noise)", "text": text})
+        text, alt = "", None
     if _script(text) == "devanagari":
         alt, text = text, phonetic.to_latin(text)  # right words, wrong script: read it in Latin letters
     lang = "ur" if main is not first else LANG_CODES.get(main.get("language") or "", "other")

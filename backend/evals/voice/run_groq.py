@@ -47,6 +47,7 @@ PRE = {
     "fft": "highpass=f=90,lowpass=f=7600,afftdn=nr=14:nf=-35:tn=1,dynaudnorm=f=150:g=11",
     "rnn": "highpass=f=90,arnndn=m=rnn/sh.rnnn,dynaudnorm=f=150:g=11",
     "norm": "highpass=f=90,dynaudnorm=f=150:g=11",
+    "gentle": "highpass=f=80,afftdn=nr=8:nf=-40:tn=1,dynaudnorm=f=200:g=15:m=8",
 }
 
 CONFIGS = {
@@ -77,7 +78,7 @@ def transcribe(data: bytes, ctype: str, fname: str, model: str, prompt: str, lan
     body = b"".join(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode() for k, v in fields.items())
     body += f'--{boundary}\r\nContent-Disposition: form-data; name="file"; filename="{fname}"\r\nContent-Type: {ctype}\r\n\r\n'.encode() + data + b"\r\n"
     body += f"--{boundary}--\r\n".encode()
-    for attempt in range(8):
+    for attempt in range(60):
         req = urllib.request.Request("https://api.groq.com/openai/v1/audio/transcriptions", data=body, method="POST",
                                      headers={"Authorization": f"Bearer {KEY}", "Content-Type": f"multipart/form-data; boundary={boundary}",
                                               "User-Agent": "voicebench"})
@@ -87,7 +88,7 @@ def transcribe(data: bytes, ctype: str, fname: str, model: str, prompt: str, lan
         except urllib.error.HTTPError as e:
             if e.code == 429:
                 wait = float(e.headers.get("retry-after") or 20)
-                print(f"  rate limited, waiting {wait:.0f}s", flush=True)
+                print(f"  rate limited, waiting {wait:.0f}s: {e.read()[:160]!r}", flush=True)
                 time.sleep(min(wait, 120) + 1)
                 continue
             raise RuntimeError(f"{e.code} {e.read()[:300]!r}") from e

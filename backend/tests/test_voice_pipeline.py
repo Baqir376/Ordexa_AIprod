@@ -105,6 +105,7 @@ def test_catalogue_prompt_and_clean_audio_and_hints(make_biz, fake_groq):
     o = voice_order(make_biz())
     stt = next(b for p, b in calls if p == "/audio/transcriptions")
     assert b"Products: " in stt and b"Augmentin" in stt and b"Risek" in stt  # this business's own catalogue
+    assert b"Bhai jaan, das dabbe " in stt  # opens with a Roman-Urdu order in its own brands
     assert b'name="response_format"\r\n\r\nverbose_json' in stt
     reader = json.loads(next(b for p, b in calls if p == "/chat/completions"))["messages"][1]["content"]
     assert "[Voice note" in reader and "Risek 20mg Capsules" in reader  # sound-alike hint for the reader
@@ -233,3 +234,55 @@ def test_filler_words_are_never_corrected_into_products():
 def test_exact_name_beats_a_lookalike_with_the_same_outline():
     got = phonetic.candidates(["Amoxil 500 ke 3 dabbe"], ["MIXEL 100ML SYP", "AMOXIL 500MG CAP"])
     assert [c["brand"] for c in got] == ["amoxil"]
+
+
+# ------------------------------------------------------------------ found on real speech and real noise (evals/voice)
+
+
+def test_names_split_in_three_words_and_x_spellings_are_found():
+    names = CATALOGUE + ["Dicloran Gel (30g)", "RIGIX SYP", "RAXIL CR 12.5MG TAB", "URIN BAG MASTER", "BRUFEN SUSP",
+                         "BRONKEEZ 10MG TAB", "SERO SOL SYP", "LIPIGET 10MG TAB"]  # fmt: skip
+    c = phonetic.candidates(["امکسل کے تین ڈبے اور ڈائی کلو ران جیل کے دس پیس"], names)
+    assert c[0]["brand"] == "dicloran" or "dicloran" in {x["brand"] for x in c}
+    assert "urin" not in {x["brand"] for x in c}  # ران is not URIN: too short to guess
+    c = phonetic.candidates(["ریجکس کے سو پتے اور لپی جٹ کے بیس دبے"], names)
+    assert {"rigix", "lipiget"} <= {x["brand"] for x in c}
+    # a split name whose halves happen to be tiny products (mite, olam) is still found
+    assert "motilium" in {x["brand"] for x in phonetic.candidates(["3 botl muti laim"], CATALOGUE + ["MITE", "OLAM INJ"])}
+    # a word heard exactly is not half of a split name; "syrah" (syrup) is a filler
+    assert {x["brand"] for x in phonetic.candidates(["7 bottles of Brufen Syrah"], names)} == {"brufen"}
+
+
+@pytest.mark.parametrize(
+    "text, dropped",
+    [
+        ("Thank you for watching!", True),
+        ("ご視聴ありがとうございました。", True),
+        ("موسیقی", True),
+        ("Uts like a box, dabba, patta, strip, carton, botal.", True),  # Whisper reading its prompt back
+        ("Panadol Brufen", False),
+        ("shukriya, 10 box panadol", False),
+        ("2 box panadol 3 patta brufen 1 carton surbex 4 botal gaviscon", False),
+    ],
+)
+def test_silence_hallucinations_are_not_taken_as_speech(text, dropped):
+    assert voice.phantom(text) is dropped
+
+
+def test_voice_note_with_nobody_talking_makes_no_order(make_biz, fake_groq):
+    calls, replies = fake_groq
+    replies["/audio/transcriptions"] = [heard("Thank you for watching.", language="nynorsk"), heard("موسیقی")]
+    replies["/chat/completions"] = completion(
+        [{"phrase": "x", "search_name": "panadol", "quantity": 1, "unit": "box", "note": None}]
+    )
+    o = voice_order(make_biz())
+    assert o["lines"] == [] and o["voice"]["text"] == ""
+    assert any(w["code"] == "voice_no_speech" for w in o["warnings"])
+    assert not any(p == "/chat/completions" for p, _ in calls)  # nothing to read
+
+
+def test_prompt_example_read_back_on_silence_is_dropped_but_real_orders_are_kept():
+    prompt = voice.example_order("augmentin", "risek") + " Products: Augmentin, Risek. Units: box."
+    assert voice.phantom("Bhai jaan das dabbe augmentin aur panch patte risek bhej do", prompt)
+    assert not voice.phantom("Bhai jaan, das dabbe Augmentin aur teen patte Brufen bhej do.", prompt)
+    assert not voice.phantom("Bhai jaan, das dabbe Augmentin aur paanch patte Risek aur do Brufen bhej do.", prompt)

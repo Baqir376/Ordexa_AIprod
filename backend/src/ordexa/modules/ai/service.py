@@ -501,6 +501,14 @@ def process_request(session: Session, request_id: uuid.UUID, *, defer_on_rate_li
         result.extraction.guard_warnings.append(
             {"code": "voice_unclear", "message": "The voice note was hard to hear: play it and check the items before approving."}
         )
+    if voice_trace and not voice_trace.get("text") and not voice_trace.get("error"):
+        result.extraction.guard_warnings.append(
+            {
+                "code": "voice_no_speech",
+                "message": "No speech was heard in the voice note (only silence or background noise). "
+                "Play it, or ask the shop to send it again.",
+            }
+        )
     _classify(result.extraction, source, result.extractor)
     _merge_duplicates(result.extraction)
     req.extractor = result.extractor

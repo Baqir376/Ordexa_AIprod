@@ -120,6 +120,12 @@ RUNS = {
     "cat_hints": (["g_v3_cat"], True),
     "fused_hints": (["g_v3_cat", "g_v3_ur"], True),
     "final_hints": (["final"], True),
+    "final_hints_v2": (["final"], True),  # same transcripts, matcher after the real-speech fixes
+    "final_hints_v3": (["final"], True),  # matcher as shipped
+    "shipped_hints": (["syn_roman"], True),  # gentle clean-up + Roman-Urdu prompt + matcher as shipped
+    "street_shipped_hints": (["street_roman"], True),
+    "street_old_plain": (["street_old"], False),  # real recorded noise, before
+    "street_prod_hints": (["street_prod"], True),  # real recorded noise, production
 }
 
 if __name__ == "__main__":

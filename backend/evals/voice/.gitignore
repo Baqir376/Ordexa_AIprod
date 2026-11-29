@@ -6,3 +6,8 @@ rnn/
 .venv/
 *.log
 manifest.json
+real/
+realnoise/
+var/
+oldph/
+*_manifest.json

@@ -62,10 +62,61 @@ The sound-alike hints (`phonetic.py`) find catalogue products that sound like an
 Latin letters, e.g. رائزیک / Raizet → RISEK. They more than double end-to-end accuracy. Showing the reader two hearings
 every time confused it on noisy notes, so production re-hears only when the language is wrong.
 
+## Real speech and real noise (`fetch_real.py`, `make_realnoise.py`, `make_nospeech.py`, `run_real.py`)
+
+The synthetic set above was checked against real recordings from the internet:
+
+- **Real Pakistani speech**: 199 clips, 79 speakers, from the open UrduSpeech benchmark (ASLP-lab, CC-BY-4.0,
+  hand-checked transcripts): standard Urdu, Urdu-English code-switched and Pakistani English, taken from roadside
+  interviews, films, dramas, comedy shows, news and YouTube. It is everyday talk, not orders, so it tests the
+  recogniser and clean-up and does not reward the product prompt. The metric is sound-WER: word error rate on
+  consonant outlines, so Urdu, Hindi or Latin letters for the same words count as equal.
+- **Real recorded noise**: the 34 orders mixed with Microsoft MS-SNSD recordings (babble, cafe, restaurant, traffic, bus,
+  metro, station, square, car, air conditioner, neighbours talking, doors) at 3–8 dB SNR, as 16 kbps WhatsApp Opus.
+- **Nobody talking**: 22 notes of only background noise or near-silence.
+
+| Real street noise (34 orders) | Transcript items | Urdu | End to end, gpt-oss-120b |
+|---|---|---|---|
+| Before (generic prompt, no clean-up) | 68.7 | 57.7 | 35.8 (orders 17.6) |
+| Catalogue prompt, no clean-up | 76.1 | 57.7 | |
+| + first FFT clean-up (nr 14, 7.6 kHz low-pass) | 77.6 | 65.4 | 79.1 |
+| + gentle clean-up (nr 8, no low-pass) | 79.1 | 69.2 | |
+| + **Roman-Urdu example in the prompt (production)** | **80.6** | **73.1** | **80.6 (orders 70.6)** |
+| Volume levelling only | 74.6 | 57.7 | |
+
+| Real Pakistani speech (199 clips), sound-WER | All | Urdu | Code-switched | Pakistani English |
+|---|---|---|---|---|
+| Before | 32.6 | 36.5 | 34.4 | 15.2 |
+| First FFT clean-up + catalogue prompt | 34.2 | 36.2 | 39.1 | 12.8 |
+| Gentle clean-up + catalogue prompt | 33.8 | 33.5 | 39.2 | 15.2 |
+| Gentle + Roman-Urdu example (code-switched only) | | | 38.7 | |
+
+The product-name prompt costs a few points on chat that has no products in it. That is the expected trade: on orders it
+adds about 11 points. On the 102-clip set the shipped transcripts score 76.1 (was 74.6), and end to end 70.6
+(gpt-oss-20b). Urdu varies ±6 points between identical runs of the 20b reader.
+
+**What real data found, and the fixes:**
+
+1. *Silence makes up text.* On the 22 empty notes the old setup wrote "Thank you for watching", "ご視聴ありがとうございました",
+   Norwegian sentences, and once its own prompt read back ("box, dabba, patta, strip, carton, botal"). Production now
+   drops known Whisper silence phrases ("موسیقی", subtitle credits, thanks), the prompt read back, and Whisper's own
+   no-speech signal. The order gets a "No speech was heard" warning and no items. With the production prompt, 19 of 22
+   empty notes were dropped. The other 3 were people talking in the background or one word, with no product, and no
+   real order was dropped.
+2. *Sound-alike matcher.* "ڈائی کلو ران" was not joined into Dicloran (three-word names are now tried). "Brufen Syrah"
+   made Bronkeez (a word heard exactly as a product is not half of a split name, and "syrah" is a filler). "ران"
+   matched URIN (short names need a near-exact match). x and ks were compared as different letters (ریجکس vs Rigix).
+   Hint recall went from 84.3 to 86.2% and right-brand-first from 75.7 to 78.7% (`hint_eval.py`).
+3. *Code-switched speech is sometimes translated.* On 5 of 80 real code-switched clips Whisper returned an English
+   translation ("فون نمبر دو" became "give me the phone number"). The prompt does not change it (all prompts translated
+   the same 5), and a second hearing in Urdu cannot tell translation from genuine English, because Whisper translates
+   English into Urdu too (`translation_check.py`). This is not fixed. Staff see the clarity badge and can play the note.
+
 ## Production pipeline (what these numbers led to)
 
-1. ffmpeg clean-up: `highpass=90 Hz, lowpass=7.6 kHz, afftdn, dynaudnorm`, mono 16 kHz FLAC.
-2. Groq `whisper-large-v3` with a prompt listing this business's own brands, best sellers first.
+1. ffmpeg clean-up: `highpass=80 Hz, afftdn nr=8, dynaudnorm`, mono 16 kHz FLAC.
+2. Groq `whisper-large-v3` with a prompt that opens with a Roman-Urdu order in this shop's own two top brands, then
+   lists its brands, best sellers first.
 3. Hindi-script output is converted into Latin letters. A wrong language (not Urdu, English or Hindi) is heard again
    with Urdu forced.
 4. The order reader gets the transcript plus the sound-alike products. Its corrected spelling is accepted only if
@@ -73,6 +124,7 @@ every time confused it on noisy notes, so production re-hears only when the lang
 5. Several close look-alikes (Rizet → Risek / Rovista) are never guessed: staff or the shop pick one.
 6. Clarity from Whisper confidence: a hard-to-hear note gets a warning. Staff can play the note, **Fix what was
    said**, or press **Listen again**.
+7. Silence and background-only notes are recognised and never become an order.
 
 Hint recall on the final transcripts is 83%, with 5.5 suggestions per note (`cand_eval.py final`).
 
@@ -90,6 +142,14 @@ python -m venv .venv && .venv\Scripts\pip install edge-tts numpy soundfile openp
 .venv\Scripts\python live_test.py U01_noisy
 ```
 
-Limits: the speech is synthetic (Azure neural voices) with added noise. Real shop recordings are harder: accents,
-several people talking, long pauses. Add real voice notes, with what was actually ordered, to `manifest.json` to
-measure them. The end-to-end run for the final pipeline (`run_llm.py final_hints`) needs a fresh daily Groq quota.
+```
+# real speech, real noise, nobody talking
+.venv\Scripts\python fetch_real.py && .venv\Scripts\python make_realnoise.py && .venv\Scripts\python make_nospeech.py
+.venv\Scripts\python run_real.py old roman && .venv\Scripts\python run_real.py report old roman
+set MAN=realnoise_manifest.json& set PREFIX=street_& .venv\Scripts\python run_real.py old roman
+.venv\Scripts\python hint_eval.py ..\..\src\ordexa\modulesi\phonetic.py resultsinal.json results\street_prod.json
+```
+
+Limits: the orders themselves are still spoken by synthetic voices (no public recordings of Pakistani medicine orders
+exist). Real speech and real noise were tested separately. Add real shop voice notes, with what was actually ordered,
+to `manifest.json` to measure them.
