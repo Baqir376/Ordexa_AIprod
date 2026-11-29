@@ -286,3 +286,12 @@ def test_prompt_example_read_back_on_silence_is_dropped_but_real_orders_are_kept
     assert voice.phantom("Bhai jaan das dabbe augmentin aur panch patte risek bhej do", prompt)
     assert not voice.phantom("Bhai jaan, das dabbe Augmentin aur teen patte Brufen bhej do.", prompt)
     assert not voice.phantom("Bhai jaan, das dabbe Augmentin aur paanch patte Risek aur do Brufen bhej do.", prompt)
+
+
+def test_dosage_form_counts_less_than_the_name():
+    from ordexa.modules.ai.service import score_product
+    from ordexa.modules.catalogue.models import Product
+
+    gaviscon, gofung = Product(code="M1", name="GAVISCON LIQD"), Product(code="M2", name="GOFUNG SYP")
+    assert score_product("gaviscon syp", gaviscon) > score_product("gaviscon syp", gofung) + 0.2
+    assert score_product("syp", gofung) == 0.0  # a form alone is no match

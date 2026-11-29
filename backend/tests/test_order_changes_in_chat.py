@@ -47,7 +47,7 @@ def test_shop_names_another_product_instead_of_choosing(make_biz):
     biz = make_biz()
     verified(biz)
     r = reply(biz, "mujhe arinac syrup chahiye")
-    assert "konsa chahiye" in r
+    assert "konsa chahiye" in r or "Haan ya nahi" in r  # no Arinac syrup: the shop is asked, never assumed
     r = reply(biz, "balkay mujhe paracetamol chahiye")
     assert "samajh nahi aaya" not in r and len(orders(biz)) == 1
     # paracetamol is an ingredient, not a product: the question says so and shows it next to each brand

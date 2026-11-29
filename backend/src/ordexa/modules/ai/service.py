@@ -65,7 +65,7 @@ def utcnow() -> datetime:
 
 # Pharmacy-list abbreviations and how shops write them: both sides are mapped to one form before comparing.
 FORM_WORDS = {
-    "syp": "syrup", "syrp": "syrup", "sirup": "syrup", "shrbat": "syrup",
+    "syp": "syrup", "syrp": "syrup", "sirup": "syrup", "shrbat": "syrup", "liqd": "syrup", "liquid": "syrup",
     "susp": "suspension", "sus": "suspension",
     "tab": "tablet", "tabs": "tablet", "tablets": "tablet", "goli": "tablet", "goliyan": "tablet",
     "cap": "capsule", "caps": "capsule", "capsules": "capsule", "capsul": "capsule",
@@ -74,6 +74,10 @@ FORM_WORDS = {
     "drop": "drops", "e/d": "drops", "ed": "drops",
     "oint": "ointment", "crm": "cream",
 }  # fmt: skip
+
+
+FORMS = set(FORM_WORDS.values()) | {"tablet", "syrup", "drops", "cream", "gel", "sachet", "suspension"}
+FORM_WEIGHT = 0.35
 
 
 def _tokens(text: str) -> list[str]:
@@ -108,7 +112,12 @@ def score_product(phrase: str, product: Product) -> float:
         return 1.0
     ptoks = _tokens(p)
     ntoks = _tokens(f"{product.name} {product.generic_name or ''}")
-    coverage = sum(_token_weight(t, ntoks) for t in ptoks) / len(ptoks)
+    # A dosage form ("syp", "tab") says much less than a name: "gaviscon syp" is GAVISCON LIQD, not GOFUNG SYP.
+    weights = [FORM_WEIGHT if t in FORMS else 1.0 for t in ptoks]
+    hits = [_token_weight(t, ntoks) for t in ptoks]
+    if not any(h for h, t in zip(hits, ptoks, strict=True) if t not in FORMS):
+        return 0.0  # only the form matched ("syp" alone is not a product)
+    coverage = sum(h * w for h, w in zip(hits, weights, strict=True)) / sum(weights)
     if coverage == 0:
         return 0.0
     similar = SequenceMatcher(None, " ".join(ptoks), " ".join(_tokens(product.name))).ratio()
