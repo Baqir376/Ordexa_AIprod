@@ -225,6 +225,14 @@ def evaluate(session: Session, req: AiOrderRequest, extraction: Extraction, keep
             alike = sounds_alike(ex.phrase, ex.search_name or "") or (voice and phonetic.alike(ex.phrase, ex.search_name or ""))
             if ex.search_name and not has_urdu_script(ex.search_name) and alike:
                 read_as = normalise_phrase(ex.search_name)
+                # Only the brand was said ("آگمنٹن"): the reader may not add a strength or pack the shop never said
+                # ("augmentin bd 12s"), or one variant is silently chosen over the others.
+                said = re.split(r"[\s,.\-،۔]+", (ex.phrase or "").strip())
+                if len([w for w in said if w]) == 1 and not any(c.isdigit() for c in ex.phrase):
+                    brand = phonetic.brand_of(read_as)
+                    if brand and brand != read_as:
+                        trace.append({"step": "variant_not_said", "line": i, "search_name": read_as[:60], "kept": brand})
+                        read_as = brand
             elif ex.search_name:
                 trace.append({"step": "search_name_rejected", "line": i, "search_name": ex.search_name[:60]})
             searches = [s for s in (read_as, normalise_phrase(urdu_to_latin(ex.phrase))) if s]

@@ -295,3 +295,19 @@ def test_dosage_form_counts_less_than_the_name():
     gaviscon, gofung = Product(code="M1", name="GAVISCON LIQD"), Product(code="M2", name="GOFUNG SYP")
     assert score_product("gaviscon syp", gaviscon) > score_product("gaviscon syp", gofung) + 0.2
     assert score_product("syp", gofung) == 0.0  # a form alone is no match
+
+
+def test_reader_may_not_add_a_variant_the_shop_never_said(make_biz, fake_groq):
+    """The shop said only "Augmentin": with two Augmentins the order asks, it does not take the reader's "BD 12s"."""
+    calls, replies = fake_groq
+    biz = make_biz()
+    product = {"code": "AG2", "name": "Augmentin BD 12s Tablets", "sale_unit": "box", "sale_price": "400"}
+    biz.post("/api/v1/products", json=product)
+    replies["/audio/transcriptions"] = heard("دس ڈبے آگمنٹن بھیج دیں")
+    replies["/chat/completions"] = completion(
+        [{"phrase": "آگمنٹن", "search_name": "augmentin bd 12s tab", "quantity": 10, "unit": "box", "note": None}]
+    )
+    o = voice_order(biz)
+    line = o["lines"][0]
+    assert line["product_id"] is None and "ambiguous" in line["issues"]
+    assert {"Augmentin 625mg Tablets", "Augmentin BD 12s Tablets"} <= {c["name"] for c in line["candidates"]}
