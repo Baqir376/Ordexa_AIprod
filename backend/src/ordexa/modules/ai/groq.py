@@ -101,7 +101,9 @@ class GroqExtractor:
                 "json_schema": {"name": "order_extraction", "strict": True, "schema": EXTRACTION_SCHEMA},
             },
             "temperature": 0,
-            "max_completion_tokens": 4000,
+            # Groq's free tier allows the vision model only 1,000 output tokens per minute, and a request asking for more
+            # is refused outright. A 20-line order is about 700 tokens of JSON.
+            "max_completion_tokens": 1000 if image is not None else 4000,
         }
         res = _chat(body)
         model = res.get("model") or model

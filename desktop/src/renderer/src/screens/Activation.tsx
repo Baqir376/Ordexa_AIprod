@@ -7,9 +7,10 @@ import { ordexa } from '../bridge'
 export function Activation({ onDone }: { onDone: (s: AppState) => void }) {
   const [form, setForm] = useState({
     serverUrl: (import.meta.env.VITE_ORDEXA_SERVER_URL as string | undefined) ?? 'http://127.0.0.1:8000',
-    tenantCode: '',
+    // Laptop edition builds pre-fill the demo business (VITE_ORDEXA_BUSINESS_CODE / VITE_ORDEXA_DEMO_PASSWORD).
+    tenantCode: (import.meta.env.VITE_ORDEXA_BUSINESS_CODE as string | undefined) ?? '',
     username: 'admin',
-    password: '',
+    password: (import.meta.env.VITE_ORDEXA_DEMO_PASSWORD as string | undefined) ?? '',
     deviceName: 'Counter PC',
   })
   const [busy, setBusy] = useState(false)
@@ -35,6 +36,9 @@ export function Activation({ onDone }: { onDone: (s: AppState) => void }) {
         <div className="brand-mark"><img src={ordexaIcon} alt="" />Ordexa ERP</div>
         <h1>Activate this PC</h1>
         <p className="muted">An administrator signs in once. This PC then gets its own bill series and works offline.</p>
+        {import.meta.env.VITE_ORDEXA_DEMO_PASSWORD && (
+          <p className="muted">Laptop edition: the server and the demo business run on this PC. Just press Activate.</p>
+        )}
         <label>
           Server address
           <input value={form.serverUrl} onChange={set('serverUrl')} required />

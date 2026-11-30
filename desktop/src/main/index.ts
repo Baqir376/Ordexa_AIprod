@@ -1,17 +1,25 @@
 // Electron main process. Owns the local database and the session token; the renderer only talks to it
 // through the small IPC surface below (no Node access in the UI).
 
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { type ChildProcess, spawn } from 'node:child_process'
+import { existsSync, mkdirSync, openSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { gzipSync } from 'node:zlib'
 
-import { app, BrowserWindow, ipcMain, Menu, shell } from 'electron'
+import { app, BrowserWindow, dialog, ipcMain, Menu, shell } from 'electron'
 
 import { OrdexaClient } from '../core/client'
 import type { DraftInvoice } from '../core/types'
 
 const SYNC_INTERVAL_MS = 30_000
-const DEFAULT_SERVER = process.env.ORDEXA_SERVER_URL ?? 'http://127.0.0.1:8000'
+// Laptop edition (judges, trials): the installer carries its own database and server under resources/server, and
+// this app starts them on this PC. ORDEXA_LOCAL_SERVER_DIR points at an unpacked kit when running from source.
+const LOCAL_SERVER_DIR = app.isPackaged ? join(process.resourcesPath, 'server') : process.env.ORDEXA_LOCAL_SERVER_DIR
+const LOCAL_MODE = Boolean(LOCAL_SERVER_DIR && existsSync(join(LOCAL_SERVER_DIR, 'app', 'run_local.py')))
+const LOCAL_URL = 'http://127.0.0.1:47800'
+const DEFAULT_SERVER = LOCAL_MODE ? LOCAL_URL : (process.env.ORDEXA_SERVER_URL ?? 'http://127.0.0.1:8000')
+let localServer: ChildProcess | null = null
+let startingUp = LOCAL_MODE // the splash closes before the main window opens: not a reason to quit
 
 let client: OrdexaClient
 let win: BrowserWindow | null = null
@@ -97,12 +105,78 @@ async function autoBackup(): Promise<void> {
   }
 }
 
+function localDataDir(): string {
+  return join(app.getPath('userData'), 'local-server')
+}
+
+async function serverUp(): Promise<boolean> {
+  try {
+    const r = await fetch(`${LOCAL_URL}/health`, { signal: AbortSignal.timeout(2000) })
+    return r.ok
+  } catch {
+    return false
+  }
+}
+
+/** Start the bundled PostgreSQL + Ordexa server and wait until it answers. The server stops when its stdin closes. */
+async function startLocalServer(): Promise<void> {
+  if (await serverUp()) return // left running by an earlier copy of the app
+  const dir = LOCAL_SERVER_DIR as string
+  const data = localDataDir()
+  mkdirSync(data, { recursive: true })
+  const logFd = openSync(join(data, 'server.log'), 'a')
+  localServer = spawn(join(dir, 'python', 'python.exe'), [join(dir, 'app', 'run_local.py'), '--data', data], {
+    cwd: join(dir, 'app'),
+    stdio: ['pipe', logFd, logFd],
+    windowsHide: true,
+  })
+  localServer.on('exit', () => (localServer = null))
+  const splash = new BrowserWindow({ width: 460, height: 240, frame: false, resizable: false, show: true, backgroundColor: '#1C1F26' })
+  void splash.loadURL(
+    'data:text/html;charset=utf-8,' +
+      encodeURIComponent(`<body style="margin:0;font:15px Segoe UI,sans-serif;color:#F5F1E8;background:#1C1F26;display:flex;
+      flex-direction:column;justify-content:center;height:100vh;padding:0 36px;box-sizing:border-box">
+      <div style="font-size:22px;font-weight:600;margin-bottom:10px">Ordexa ERP</div>
+      <div>Starting Ordexa on this laptop…</div>
+      <div style="opacity:.65;margin-top:8px;font-size:13px">The first start sets up the demo business. This takes up to a minute.</div></body>`),
+  )
+  try {
+    const deadline = Date.now() + 240_000
+    while (Date.now() < deadline) {
+      if (await serverUp()) return
+      if (!localServer) break // it exited: the log says why
+      await new Promise((r) => setTimeout(r, 700))
+    }
+    dialog.showErrorBox('Ordexa could not start its server', `See the log: ${join(data, 'server.log')}`)
+  } finally {
+    splash.destroy()
+  }
+}
+
+/** Close the server's stdin so it stops PostgreSQL cleanly; force it after 15 seconds. */
+function stopLocalServer(): Promise<void> {
+  const child = localServer
+  if (!child) return Promise.resolve()
+  return new Promise((resolve) => {
+    const t = setTimeout(() => {
+      child.kill()
+      resolve()
+    }, 15_000)
+    child.once('exit', () => {
+      clearTimeout(t)
+      resolve()
+    })
+    child.stdin?.end()
+  })
+}
+
 async function syncAndNotify(): Promise<void> {
   await client.syncNow()
   notifyState()
 }
 
-app.whenReady().then(() => {
+app.whenReady().then(async () => {
+  if (LOCAL_MODE) await startLocalServer()
   client = new OrdexaClient(join(app.getPath('userData'), 'ordexa-local.db'), DEFAULT_SERVER)
   Menu.setApplicationMenu(null)
 
@@ -181,6 +255,7 @@ app.whenReady().then(() => {
   })
 
   createWindow()
+  startingUp = false
   setInterval(() => void syncAndNotify(), SYNC_INTERVAL_MS)
 })
 
@@ -192,6 +267,15 @@ app.on('second-instance', () => {
 })
 
 app.on('window-all-closed', () => {
+  if (startingUp) return
   client?.close()
   app.quit()
+})
+
+let stopping = false
+app.on('will-quit', (e) => {
+  if (!localServer || stopping) return
+  e.preventDefault()
+  stopping = true
+  void stopLocalServer().then(() => app.exit(0))
 })

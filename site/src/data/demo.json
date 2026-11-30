@@ -1,0 +1,453 @@
+[
+ {
+  "id": "text",
+  "label": "Roman Urdu text",
+  "kind": "text",
+  "shop": "Madina Medical Store",
+  "number": "AO-000001",
+  "model": "groq:openai/gpt-oss-120b",
+  "text": "bhai 10 dabbe Augmentin 625 aur 5 patte Risek 20mg bhej do, 3 botal Gaviscon bhi",
+  "transcript": null,
+  "questions": [
+   "'Risek 20mg' mein se konsa chahiye? Number likh dein:\n1) RISEK SACHET 20MG\n2) Risek 20mg Capsules\n3) ROVISTA 20MG\n4) RISEK 40MG CAP"
+  ],
+  "warnings": [],
+  "lines": [
+   {
+    "qty": 10.0,
+    "unit": "box",
+    "heard": "Augmentin 625",
+    "readAs": null,
+    "ambiguous": false,
+    "product": "Augmentin 625mg Tablets",
+    "price": 780.0,
+    "score": 0.9,
+    "options": [
+     {
+      "name": "Augmentin 625mg Tablets",
+      "score": 0.9,
+      "price": 780.0
+     },
+     {
+      "name": "Augmentin BD 12s TAB",
+      "score": 0.54,
+      "price": 400.0
+     },
+     {
+      "name": "AMCLAV 625MG TAB",
+      "score": 0.45,
+      "price": 400.0
+     }
+    ]
+   },
+   {
+    "qty": 5.0,
+    "unit": "strip",
+    "heard": "Risek 20mg",
+    "readAs": null,
+    "ambiguous": true,
+    "product": null,
+    "price": null,
+    "score": null,
+    "options": [
+     {
+      "name": "RISEK SACHET 20MG",
+      "score": 0.9,
+      "price": 300.0
+     },
+     {
+      "name": "Risek 20mg Capsules",
+      "score": 0.89,
+      "price": 510.0
+     },
+     {
+      "name": "ROVISTA 20MG",
+      "score": 0.59,
+      "price": 400.0
+     },
+     {
+      "name": "RISEK 40MG CAP",
+      "score": 0.56,
+      "price": 450.0
+     }
+    ]
+   },
+   {
+    "qty": 3.0,
+    "unit": "bottle",
+    "heard": "Gaviscon",
+    "readAs": null,
+    "ambiguous": false,
+    "product": "GAVISCON LIQD",
+    "price": 200.0,
+    "score": 0.89,
+    "options": [
+     {
+      "name": "GAVISCON LIQD",
+      "score": 0.89,
+      "price": 200.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "urdu",
+  "label": "Urdu script",
+  "kind": "text",
+  "shop": "Shifa Pharmacy",
+  "number": "AO-000002",
+  "model": "groq:openai/gpt-oss-120b",
+  "text": "السلام علیکم، دس ڈبے پیناڈول ایکسٹرا اور پانچ بوتل کالپول بھیج دیں",
+  "transcript": null,
+  "questions": [],
+  "warnings": [
+   "Message is in Urdu script: check the items against it before approving."
+  ],
+  "lines": [
+   {
+    "qty": 10.0,
+    "unit": "box",
+    "heard": "پیناڈول ایکسٹرا",
+    "readAs": "panadol extra",
+    "ambiguous": false,
+    "product": "Panadol Extra Tablets",
+    "price": 620.0,
+    "score": 0.92,
+    "options": [
+     {
+      "name": "Panadol Extra Tablets",
+      "score": 0.92,
+      "price": 620.0
+     },
+     {
+      "name": "Panadol 500mg Tablets",
+      "score": 0.54,
+      "price": 450.0
+     }
+    ]
+   },
+   {
+    "qty": 5.0,
+    "unit": "bottle",
+    "heard": "کالپول",
+    "readAs": "calpol",
+    "ambiguous": false,
+    "product": "Calpol Syrup 120ml",
+    "price": 145.0,
+    "score": 0.8,
+    "options": [
+     {
+      "name": "Calpol Syrup 120ml",
+      "score": 0.8,
+      "price": 145.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "photo",
+  "label": "Handwritten list",
+  "kind": "photo",
+  "file": "samples/photo-order-list.png",
+  "shop": "Al-Rehman Chemist",
+  "number": "AO-000003",
+  "model": "groq:qwen/qwen3.8-27b",
+  "text": null,
+  "transcript": null,
+  "questions": [
+   "'Risek 20mg' mein se konsa chahiye? Number likh dein:\n1) RISEK SACHET 20MG\n2) Risek 20mg Capsules\n3) ROVISTA 20MG\n4) RISEK 40MG CAP"
+  ],
+  "warnings": [
+   "Items were read from a photo: compare them with the picture before approving.",
+   "Shop also wrote: Shifa Pharmacy - order"
+  ],
+  "lines": [
+   {
+    "qty": 10.0,
+    "unit": "box",
+    "heard": "Augmentin 625",
+    "readAs": null,
+    "ambiguous": false,
+    "product": "Augmentin 625mg Tablets",
+    "price": 780.0,
+    "score": 0.9,
+    "options": [
+     {
+      "name": "Augmentin 625mg Tablets",
+      "score": 0.9,
+      "price": 780.0
+     },
+     {
+      "name": "Augmentin BD 12s TAB",
+      "score": 0.54,
+      "price": 400.0
+     },
+     {
+      "name": "AMCLAV 625MG TAB",
+      "score": 0.45,
+      "price": 400.0
+     }
+    ]
+   },
+   {
+    "qty": 5.0,
+    "unit": "box",
+    "heard": "Risek 20mg",
+    "readAs": null,
+    "ambiguous": true,
+    "product": null,
+    "price": null,
+    "score": null,
+    "options": [
+     {
+      "name": "RISEK SACHET 20MG",
+      "score": 0.9,
+      "price": 300.0
+     },
+     {
+      "name": "Risek 20mg Capsules",
+      "score": 0.89,
+      "price": 510.0
+     },
+     {
+      "name": "ROVISTA 20MG",
+      "score": 0.59,
+      "price": 400.0
+     },
+     {
+      "name": "RISEK 40MG CAP",
+      "score": 0.56,
+      "price": 450.0
+     }
+    ]
+   },
+   {
+    "qty": 12.0,
+    "unit": "box",
+    "heard": "Panadol Extra",
+    "readAs": null,
+    "ambiguous": false,
+    "product": "Panadol Extra Tablets",
+    "price": 620.0,
+    "score": 0.92,
+    "options": [
+     {
+      "name": "Panadol Extra Tablets",
+      "score": 0.92,
+      "price": 620.0
+     },
+     {
+      "name": "Panadol 500mg Tablets",
+      "score": 0.54,
+      "price": 450.0
+     }
+    ]
+   },
+   {
+    "qty": 6.0,
+    "unit": "bottle",
+    "heard": "Gaviscon syp",
+    "readAs": null,
+    "ambiguous": false,
+    "product": "GAVISCON LIQD",
+    "price": 200.0,
+    "score": 1.0,
+    "options": [
+     {
+      "name": "GAVISCON LIQD",
+      "score": 1.0,
+      "price": 200.0
+     }
+    ]
+   },
+   {
+    "qty": 4.0,
+    "unit": "box",
+    "heard": "Flagyl 400",
+    "readAs": null,
+    "ambiguous": false,
+    "product": "Flagyl 400mg Tablets",
+    "price": 560.0,
+    "score": 0.88,
+    "options": [
+     {
+      "name": "Flagyl 400mg Tablets",
+      "score": 0.88,
+      "price": 560.0
+     },
+     {
+      "name": "FLAGYL SYP",
+      "score": 0.56,
+      "price": 200.0
+     },
+     {
+      "name": "FLAGYL INJ",
+      "score": 0.52,
+      "price": 300.0
+     },
+     {
+      "name": "FLAGYL susp 120ml",
+      "score": 0.49,
+      "price": 200.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "voice_mixed",
+  "label": "Voice note · street noise",
+  "kind": "voice",
+  "file": "samples/voice-mixed-street.ogg",
+  "shop": "City Care Pharmacy",
+  "number": "AO-000004",
+  "model": "groq:openai/gpt-oss-120b",
+  "text": null,
+  "transcript": "glue ko phage 30 box, concord 10 box aur lowprint 7 box chahie।",
+  "questions": [
+   "'concord' mein se konsa chahiye? Number likh dein:\n1) CONCOR 2.5MG TAB\n2) CONCOR 5MG TAB",
+   "'lowprint' mein se konsa chahiye? Number likh dein:\n1) LOPRIN 75MG TAB\n2) valproate 500mg inj"
+  ],
+  "warnings": [],
+  "lines": [
+   {
+    "qty": 30.0,
+    "unit": "box",
+    "heard": "glue ko phage",
+    "readAs": null,
+    "ambiguous": false,
+    "product": "GLUCOPHAGE 500MG TAB",
+    "price": 400.0,
+    "score": 0.78,
+    "options": [
+     {
+      "name": "GLUCOPHAGE 500MG TAB",
+      "score": 0.78,
+      "price": 400.0
+     }
+    ]
+   },
+   {
+    "qty": 10.0,
+    "unit": "box",
+    "heard": "concord",
+    "readAs": null,
+    "ambiguous": true,
+    "product": null,
+    "price": null,
+    "score": null,
+    "options": [
+     {
+      "name": "CONCOR 2.5MG TAB",
+      "score": 0.83,
+      "price": 400.0
+     },
+     {
+      "name": "CONCOR 5MG TAB",
+      "score": 0.83,
+      "price": 400.0
+     }
+    ]
+   },
+   {
+    "qty": 7.0,
+    "unit": "box",
+    "heard": "lowprint",
+    "readAs": null,
+    "ambiguous": true,
+    "product": null,
+    "price": null,
+    "score": null,
+    "options": [
+     {
+      "name": "LOPRIN 75MG TAB",
+      "score": 0.74,
+      "price": 400.0
+     },
+     {
+      "name": "valproate 500mg inj",
+      "score": 0.7,
+      "price": 300.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "voice_urdu",
+  "label": "Urdu voice note",
+  "kind": "voice",
+  "file": "samples/voice-urdu-noisy.ogg",
+  "shop": "Fazal Din Medicos",
+  "number": "AO-000005",
+  "model": "groq:openai/gpt-oss-120b",
+  "text": null,
+  "transcript": "السلام علیکم بھائی دس ڈبے آگمنٹن اور پانچ ڈبے رائزت بھیج دیں",
+  "questions": [
+   "'آگمنٹن (augmentin)' mein se konsa chahiye? Number likh dein:\n1) Augmentin BD 12s TAB\n2) Augmentin 625mg Tablets",
+   "'رائزت (risek)' mein se konsa chahiye? Number likh dein:\n1) RISEK SACHET 20MG\n2) RISEK 40MG CAP\n3) Risek 20mg Capsules\n4) RESTANE 100ML INF"
+  ],
+  "warnings": [
+   "Message is in Urdu script: check the items against it before approving.",
+   "Shop also wrote: السلام علیکم بھائی"
+  ],
+  "lines": [
+   {
+    "qty": 10.0,
+    "unit": "box",
+    "heard": "آگمنٹن",
+    "readAs": "augmentin",
+    "ambiguous": true,
+    "product": null,
+    "price": null,
+    "score": null,
+    "options": [
+     {
+      "name": "Augmentin BD 12s TAB",
+      "score": 0.9,
+      "price": 400.0
+     },
+     {
+      "name": "Augmentin 625mg Tablets",
+      "score": 0.9,
+      "price": 780.0
+     }
+    ]
+   },
+   {
+    "qty": 5.0,
+    "unit": "box",
+    "heard": "رائزت",
+    "readAs": "risek",
+    "ambiguous": true,
+    "product": null,
+    "price": null,
+    "score": null,
+    "options": [
+     {
+      "name": "RISEK SACHET 20MG",
+      "score": 0.74,
+      "price": 300.0
+     },
+     {
+      "name": "RISEK 40MG CAP",
+      "score": 0.74,
+      "price": 450.0
+     },
+     {
+      "name": "Risek 20mg Capsules",
+      "score": 0.74,
+      "price": 510.0
+     },
+     {
+      "name": "RESTANE 100ML INF",
+      "score": 0.74,
+      "price": 180.0
+     }
+    ]
+   }
+  ]
+ }
+]

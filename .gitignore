@@ -27,3 +27,7 @@ desktop/tests/smoke/tour-screenshots/
 medicine_data.xlsx
 *.xlsx
 !backend/tests/**/*.xlsx
+
+# laptop edition build (bundled server kit, installers)
+desktop/local-server/kit/
+desktop/dist-laptop/

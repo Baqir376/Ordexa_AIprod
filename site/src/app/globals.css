@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+/* Ordexa palette: the colours of the trade, not a gradient generator.
+   ink = the app's midnight sidebar · paper = bill paper · green = WhatsApp · marigold = pharmacy signage
+   indigo = the app's accent · coral = the wrong-medicine warning · teal = WhatsApp header */
+@theme {
+  --color-ink: #0f1016;
+  --color-ink-2: #171923;
+  --color-ink-3: #232634;
+  --color-line: #2c2f3d;
+  --color-paper: #f5f1e8;
+  --color-paper-2: #ebe5d6;
+  --color-mute: #8b8fa3;
+  --color-green: #25d366;
+  --color-teal: #075e54;
+  --color-marigold: #ffb800;
+  --color-indigo: #6c6cff;
+  --color-coral: #ff4d3a;
+
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-urdu: var(--font-nastaliq), "Noto Nastaliq Urdu", serif;
+
+  --animate-marquee: marquee var(--dur, 60s) linear infinite;
+  --animate-marquee-rev: marquee var(--dur, 60s) linear infinite reverse;
+  --animate-shimmer: shimmer 2.4s linear infinite;
+  --animate-blink: blink 1s step-end infinite;
+}
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+html {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: clip;
+  scrollbar-color: #2c2f3d transparent;
+}
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+  overflow-x: clip;
+}
+::selection { background: var(--color-marigold); color: var(--color-ink); }
+
+.urdu {
+  font-family: var(--font-urdu);
+  direction: rtl;
+  line-height: 2.1;
+}
+
+/* film grain: a fixed SVG noise layer, so flat ink never looks like a template */
+.grain::after {
+  content: "";
+  position: fixed;
+  inset: -50%;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.text-balance { text-wrap: balance; }
+.mask-fade-x { mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.mask-fade-b { mask-image: linear-gradient(180deg, #000 60%, transparent); }
+
+.shimmer-text {
+  background: linear-gradient(90deg, var(--color-mute) 0%, var(--color-paper) 45%, var(--color-mute) 60%) 0 0 / 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: var(--animate-shimmer);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; }
+}
