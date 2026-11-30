@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { asset, cn, EASE } from "@/lib";
 
+import { Floaters } from "./Floaters";
 import { sfx } from "./Sound";
 
 type Msg = { t: "text" | "urdu" | "voice" | "photo"; s?: string; d?: string; shop: string; lines: number };
@@ -53,7 +54,8 @@ function Bubble({ m }: { m: Msg }) {
 
 export function Problem() {
   return (
-    <section id="problem" className="relative overflow-hidden bg-paper py-24 md:py-32">
+    <section id="problem" className="relative isolate overflow-hidden bg-paper py-24 md:py-32">
+      <Floaters set="warm" className="-z-10" />
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Kicker tone="light">The problem</Kicker>
         <Reveal>
@@ -176,7 +178,7 @@ function MessyDesk() {
               tidy ? "bg-white text-ink" : "bg-bottle text-paper",
             )}
           >
-            {tidy ? "Make a mess again" : "✦ Tidy it with Ordexa"}
+            {tidy ? "Make a mess again" : "Tidy it with Ordexa"}
           </motion.button>
         </div>
       </div>
@@ -285,7 +287,7 @@ export function Ticker() {
           {[...items, ...items, ...items, ...items].map((t, i) => (
             <span key={i} className={cn("display flex items-center gap-8 text-2xl font-bold md:text-3xl", /[؀-ۿ]/.test(t) && "font-urdu text-xl md:text-2xl")}>
               {t}
-              <span className="text-turmeric">✦</span>
+              <span className="h-2 w-2 rounded-full bg-paper/70" />
             </span>
           ))}
         </div>

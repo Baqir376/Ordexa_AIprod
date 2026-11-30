@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { asset, cn, DOWNLOAD, EASE, REPO } from "@/lib";
 
+import { Floaters } from "./Floaters";
 import { Magnetic, WinIcon } from "./Hero";
 import { Mark } from "./Mark";
 import { Kicker, Reveal } from "./Problem";
@@ -54,7 +55,8 @@ const H = ({ t, d }: { t: string; d: string }) => (
 
 export function Bento() {
   return (
-    <section className="relative py-24 md:py-32">
+    <section id="features" className="relative isolate overflow-hidden py-24 md:py-32">
+      <Floaters set="warm" className="-z-10" />
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Kicker tone="light">Not just a chatbot</Kicker>
         <Reveal>
@@ -263,7 +265,8 @@ function Bar({ before, after, label }: { before: number; after: number; label: s
 
 export function Evidence() {
   return (
-    <section id="evidence" className="bg-sky py-24 text-ink md:py-32">
+    <section id="evidence" className="relative isolate overflow-hidden bg-sky py-24 text-ink md:py-32">
+      <Floaters set="warm" className="-z-10" />
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Kicker tone="ink">Measured, not claimed</Kicker>
         <div className="grid gap-12 lg:grid-cols-[1fr_1.2fr]">
@@ -316,7 +319,8 @@ export function Safety() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "center center"] });
   const clip = useTransform(scrollYProgress, [0, 1], ["inset(0 100% 0 0)", "inset(0 0% 0 0)"]);
   return (
-    <section ref={ref} className="relative bg-rx py-24 text-paper md:py-36">
+    <section ref={ref} className="relative isolate overflow-hidden bg-rx py-24 text-paper md:py-36">
+      <Floaters set="dark" className="-z-10" />
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="display relative text-[clamp(2.6rem,7.6vw,6.6rem)] font-extrabold leading-[0.92]">
           <div className="text-paper/25">
@@ -375,7 +379,8 @@ function Copy({ label, value }: { label: string; value: string }) {
 
 export function Download() {
   return (
-    <section id="download" className="relative py-24 md:py-32">
+    <section id="download" className="relative isolate overflow-hidden py-24 md:py-32">
+      <Floaters set="cool" className="-z-10" />
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="relative overflow-hidden rounded-[32px] border-2 border-ink bg-bottle p-6 text-paper shadow-[8px_8px_0_0_#161514] md:p-12">
           <Mark className="pointer-events-none absolute -right-20 -top-16 h-96 w-96 text-white/[0.07]" />

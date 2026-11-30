@@ -129,7 +129,7 @@ function LineRow({ i, l, pick, onPick }: { i: number; l: Line; pick?: number; on
       initial={{ opacity: 0, x: -20, filter: "blur(6px)" }}
       animate={{ opacity: 1, x: 0, filter: "blur(0px)" }}
       transition={{ delay: 0.1 + i * 0.12, duration: 0.5, ease: EASE }}
-      className={cn("rounded-xl p-3 transition-colors duration-500", chosen ? "bg-ink/[0.045]" : "bg-turmeric/25")}
+      className={cn("rounded-xl p-3 transition-colors duration-500", chosen ? "bg-white/60 shadow-[inset_0_1px_0_#fff]" : "bg-turmeric/35")}
     >
       <div className="flex items-center gap-3">
         <span className="w-14 shrink-0 font-mono text-[13px] tabular-nums text-ink/75">

@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { asset } from "@/lib";
 
+import { Floaters } from "./Floaters";
 import { Kicker } from "./Problem";
 
 const FRAMES = 112; // public/scrub/f001..f112.webp: the real app, 62-118 s of the demo recording at 2 fps
@@ -75,8 +76,9 @@ export function LaptopScrub() {
   useMotionValueEvent(play, "change", draw);
 
   return (
-    <section ref={ref} className="relative h-[420svh] bg-bottle text-paper">
-      <div className="sticky top-0 flex h-svh flex-col items-center justify-center overflow-hidden px-4">
+    <section id="desk" ref={ref} className="relative h-[420svh] bg-bottle text-paper">
+      <div className="sticky top-0 isolate flex h-svh flex-col items-center justify-center overflow-hidden px-4">
+        <Floaters set="dark" className="-z-10 opacity-80" />
         <div className="mb-6 text-center md:mb-10">
           <Kicker tone="paper">The order desk</Kicker>
         </div>

@@ -1,10 +1,11 @@
 "use client";
 
-import { AnimatePresence, motion, useInView, useScroll, useSpring } from "motion/react";
+import { AnimatePresence, motion, useMotionValueEvent, useScroll, useSpring } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
 import { asset, cn, EASE } from "@/lib";
 
+import { Floaters } from "./Floaters";
 import { Kicker } from "./Problem";
 
 const STEPS = [
@@ -35,9 +36,12 @@ export function HowItWorks() {
   const [active, setActive] = useState(0);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 60%", "end 70%"] });
   const beam = useSpring(scrollYProgress, { stiffness: 120, damping: 30 });
+  // the picture on the right follows the scroll position itself: four equal bands, one per step
+  useMotionValueEvent(scrollYProgress, "change", (v) => setActive(Math.min(STEPS.length - 1, Math.max(0, Math.floor(v * STEPS.length)))));
 
   return (
-    <section id="how" ref={ref} className="relative border-t-2 border-ink bg-paper-2 text-ink">
+    <section id="how" ref={ref} className="relative isolate border-t-2 border-ink bg-paper-2 text-ink">
+      <Floaters set="cool" className="-z-10" />
       <div className="mx-auto max-w-7xl px-5 pt-24 md:px-8 md:pt-32">
         <Kicker tone="light">How it works</Kicker>
         <h2 className="display max-w-3xl text-balance text-[clamp(2.3rem,5.4vw,4.4rem)] font-extrabold leading-[0.95]">
@@ -51,7 +55,7 @@ export function HowItWorks() {
             <motion.div className="absolute inset-x-0 top-0 h-full origin-top bg-gradient-to-b from-wa via-turmeric to-bottle" style={{ scaleY: beam }} />
           </div>
           {STEPS.map((s, i) => (
-            <StepBlock key={s.n} i={i} step={s} active={active === i} onActive={() => setActive(i)} />
+            <StepBlock key={s.n} i={i} step={s} active={active === i} />
           ))}
         </div>
         <div className="hidden lg:block">
@@ -64,14 +68,9 @@ export function HowItWorks() {
   );
 }
 
-function StepBlock({ i, step, active, onActive }: { i: number; step: (typeof STEPS)[number]; active: boolean; onActive: () => void }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const inView = useInView(ref, { amount: 0.6 });
-  useEffect(() => {
-    if (inView) onActive();
-  }, [inView, onActive]);
+function StepBlock({ i, step, active }: { i: number; step: (typeof STEPS)[number]; active: boolean }) {
   return (
-    <div ref={ref} className="relative flex flex-col justify-center py-14 lg:min-h-[78vh]">
+    <div className="relative flex flex-col justify-center py-14 lg:min-h-[78vh]">
       <motion.span
         className={cn(
           "absolute -left-[30px] grid h-5 w-5 place-items-center rounded-full border-2 transition-colors duration-500 md:-left-[46px]",
@@ -110,7 +109,7 @@ function Stage({ active }: { active: number }) {
       <AnimatePresence mode="wait">
         <motion.div
           key={active}
-          className="relative flex h-full flex-col justify-center"
+          className="relative flex h-full flex-col justify-center lg:origin-center lg:scale-[1.12]"
           initial={{ opacity: 0, y: 30, filter: "blur(10px)" }}
           animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           exit={{ opacity: 0, y: -30, filter: "blur(10px)" }}

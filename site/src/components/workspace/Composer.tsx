@@ -32,7 +32,7 @@ export function Composer({ live, busy, onSend }: { live: boolean; busy: boolean;
   return (
     <div className="flex h-full min-w-0 flex-col">
       <LayoutGroup id="composer-tabs">
-        <div className="flex gap-1 rounded-full bg-white/[0.05] p-1">
+        <div className="flex gap-1 rounded-full border border-white/80 bg-white/40 p-1 shadow-[inset_0_1px_0_#fff] backdrop-blur">
           {TABS.map(([k, label]) => (
             <button
               key={k}
@@ -103,7 +103,7 @@ function TypeIt({ busy, onSend }: { busy: boolean; onSend: (s: Send) => void }) 
         onKeyDown={(e) => e.key === "Enter" && (e.metaKey || e.ctrlKey) && send()}
         dir="auto"
         placeholder="Type an order like a chemist shop would, in English, Roman Urdu or Urdu…"
-        className="min-h-[150px] flex-1 resize-none rounded-2xl border border-ink/20 bg-wa-chat p-4 text-[15px] leading-relaxed text-ink outline-none transition focus:border-wa/60"
+        className="min-h-[150px] flex-1 resize-none rounded-2xl border border-white/80 bg-white/60 p-4 text-[15px] leading-relaxed text-ink shadow-[inset_0_2px_6px_rgba(22,21,20,.06)] outline-none backdrop-blur transition focus:border-bottle/50 focus:bg-white/80"
       />
       <div className="flex flex-wrap gap-1.5">
         {EXAMPLES.map((e) => (
@@ -294,7 +294,7 @@ function Samples({ busy, live, onSend }: { busy: boolean; live: boolean; onSend:
           transition={{ delay: i * 0.05 }}
           whileHover={{ x: 4 }}
           data-cursor="Send"
-          className="flex w-full min-w-0 items-center gap-3 rounded-2xl border border-ink/20 bg-wa-chat p-3 text-left transition hover:border-ink/20 disabled:opacity-50"
+          className="flex w-full min-w-0 items-center gap-3 rounded-2xl border border-white/80 bg-white/50 p-3 text-left shadow-[0_8px_20px_-12px_rgba(22,21,20,.35)] backdrop-blur transition hover:bg-white/80 disabled:opacity-50"
         >
           <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white/[0.06] font-mono text-[12px] text-ink/70">{s.kind === "text" ? "Aa" : s.kind === "photo" ? "▣" : "◉"}</span>
           <span className="min-w-0">

@@ -6,6 +6,7 @@ import { HowItWorks } from "@/components/HowItWorks";
 import { Intro } from "@/components/Intro";
 import { LaptopScrub } from "@/components/LaptopScrub";
 import { Problem, Ticker } from "@/components/Problem";
+import { ScrollRail } from "@/components/ScrollRail";
 import { Bento, Download, Evidence, Footer, Safety } from "@/components/Sections";
 import { SoundEngine } from "@/components/Sound";
 
@@ -16,6 +17,7 @@ export default function Home() {
       <SoundEngine />
       <SmoothScroll />
       <Nav />
+      <ScrollRail />
       <main>
         <Hero />
         <Ticker />

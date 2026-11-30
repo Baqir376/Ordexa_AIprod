@@ -1,6 +1,6 @@
 "use client";
 
-import { AnimatePresence, motion } from "motion/react";
+import { AnimatePresence, motion, useMotionTemplate, useMotionValue } from "motion/react";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
 import { asset, cn, DOWNLOAD, EASE } from "@/lib";
@@ -8,6 +8,7 @@ import { asset, cn, DOWNLOAD, EASE } from "@/lib";
 import { Mark } from "../Mark";
 import { sfx, SoundToggle } from "../Sound";
 import { API, checkLive, type Input, type Kind, type Result, runLive, sampleResult, type Status, TryError } from "./api";
+import { Backdrop } from "./Backdrop";
 import { Bill } from "./Bill";
 import { Composer, type Send } from "./Composer";
 
@@ -79,8 +80,9 @@ export function Workspace() {
   }, []);
 
   return (
-    <div className="min-h-svh bg-paper text-ink">
-      <header className="sticky top-0 z-40 border-b-2 border-ink bg-paper/90 backdrop-blur-xl">
+    <div className="relative isolate min-h-svh text-ink">
+      <Backdrop />
+      <header className="sticky top-0 z-40 border-b border-white/60 bg-white/35 backdrop-blur-2xl backdrop-saturate-150">
         <div className="mx-auto flex max-w-[1500px] items-center gap-3 px-4 py-3 md:px-6">
           <a href={asset("")} className="flex items-center gap-2 font-semibold" data-cursor="Home">
             <Mark className="h-6 w-6" /> Ordexa
@@ -120,7 +122,7 @@ export function Workspace() {
           )}
         </Panel>
 
-        <Panel n={2} title="Ordexa reads it" hint="Live, step by step">
+        <Panel n={2} title="Ordexa reads it" hint="Live, step by step" glow={run?.phase === "running"}>
           <Reader run={run} />
         </Panel>
 
@@ -150,22 +152,50 @@ export function Workspace() {
   );
 }
 
-function Panel({ n, title, hint, light, children }: { n: number; title: string; hint: string; light?: boolean; children: React.ReactNode }) {
+/**
+ * A frosted-glass panel: blur of the colour clouds behind, a white rim, a soft light that follows the cursor across it,
+ * and (while Ordexa is working on it) a slowly turning glow around the border.
+ */
+function Panel({ n, title, hint, light, glow, children }: { n: number; title: string; hint: string; light?: boolean; glow?: boolean; children: React.ReactNode }) {
+  const mx = useMotionValue(-500);
+  const my = useMotionValue(-500);
+  const spot = useMotionTemplate`radial-gradient(420px circle at ${mx}px ${my}px, rgba(255,255,255,.55), transparent 65%)`;
   return (
     <motion.section
-      initial={{ opacity: 0, y: 24 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.7, ease: EASE, delay: n * 0.08 }}
-      className={cn("flex min-h-[440px] min-w-0 flex-col overflow-hidden rounded-[26px] border-2 lg:min-h-[calc(100svh-150px)]", light ? "border-ink bg-white text-ink shadow-[6px_6px_0_0_#161514]" : "border-ink bg-white text-ink shadow-[6px_6px_0_0_#161514]")}
+      initial={{ opacity: 0, y: 30, scale: 0.98 }}
+      animate={{ opacity: 1, y: 0, scale: 1 }}
+      transition={{ duration: 0.8, ease: EASE, delay: n * 0.1 }}
+      onPointerMove={(e) => {
+        const r = e.currentTarget.getBoundingClientRect();
+        mx.set(e.clientX - r.left);
+        my.set(e.clientY - r.top);
+      }}
+      className="group relative min-h-[440px] min-w-0 rounded-[28px] p-[2px] lg:min-h-[calc(100svh-150px)]"
     >
-      <div className={cn("flex items-center gap-3 border-b-2 px-5 py-4", light ? "border-ink bg-turmeric" : "border-ink bg-paper-2")}>
-        <span className={cn("grid h-7 w-7 place-items-center rounded-full font-mono text-[12px] font-bold", "bg-ink text-paper")}>{n}</span>
-        <div>
-          <div className="text-[15px] font-semibold leading-tight">{title}</div>
-          <div className="text-[12px] text-ink/90">{hint}</div>
-        </div>
+      {/* border: a quiet white rim, or a turning glow while working */}
+      <div className="absolute inset-0 overflow-hidden rounded-[28px] bg-white/70 p-[2px] [mask:linear-gradient(#000_0_0)_content-box_exclude,linear-gradient(#000_0_0)]">
+        <AnimatePresence>
+          {glow && (
+            <motion.div
+              className="absolute left-1/2 top-1/2 h-[200%] w-[200%] -translate-x-1/2 -translate-y-1/2 [animation:spin-slow_3.5s_linear_infinite] [background:conic-gradient(from_0deg,#0e5a3a,#a9cbea,#f1b21a,#e2402b,#0e5a3a)]"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+            />
+          )}
+        </AnimatePresence>
       </div>
-      <div className={cn("min-w-0 flex-1", light ? "" : "p-4 md:p-5")}>{children}</div>
+      <div className="relative flex h-full flex-col overflow-hidden rounded-[26px] bg-white/45 shadow-[0_30px_80px_-30px_rgba(22,21,20,.45),inset_0_1px_0_rgba(255,255,255,.9)] backdrop-blur-2xl backdrop-saturate-150">
+        <motion.div className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100" style={{ background: spot }} />
+        <div className={cn("relative flex items-center gap-3 border-b border-white/70 px-5 py-4", light ? "bg-turmeric/75" : "bg-white/35")}>
+          <span className="grid h-8 w-8 place-items-center rounded-full bg-ink font-mono text-[12px] font-bold text-paper shadow-[0_6px_14px_-4px_rgba(22,21,20,.5)]">{n}</span>
+          <div>
+            <div className="text-[15px] font-semibold leading-tight">{title}</div>
+            <div className="text-[12px] text-ink/90">{hint}</div>
+          </div>
+        </div>
+        <div className={cn("relative min-w-0 flex-1", light ? "" : "p-4 md:p-5")}>{children}</div>
+      </div>
     </motion.section>
   );
 }
@@ -224,7 +254,7 @@ function Reader({ run }: { run: Run | null }) {
         {run.input.kind === "voice" && <audio src={run.input.audioUrl} controls className="h-9 w-64 max-w-full" />}
       </motion.div>
 
-      <ol className="mt-1 space-y-2.5 rounded-2xl border border-ink/20 bg-paper p-4">
+      <ol className="mt-1 space-y-2.5 rounded-2xl border border-white/80 bg-white/55 p-4 shadow-[inset_0_1px_0_#fff] backdrop-blur">
         {steps.map((label, i) => {
           const ok = done || i < active;
           const now = !done && i === active && run.phase === "running";
@@ -247,7 +277,7 @@ function Reader({ run }: { run: Run | null }) {
       {run.phase === "error" && <div className="rounded-xl border border-rx/40 bg-rx/10 p-3 text-[13.5px] text-rx">{run.error}</div>}
 
       {done && run.result?.transcript && (
-        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="rounded-2xl border border-ink/20 bg-paper-2 p-4">
+        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="rounded-2xl border border-white/80 bg-white/60 p-4 backdrop-blur">
           <div className="mb-1 font-mono text-[10.5px] uppercase tracking-[0.18em] text-ink/75">What Ordexa heard</div>
           <div dir="auto" className={cn("text-[15px]", /[؀-ۿ]/.test(run.result.transcript) && "urdu text-[17px]")}>
             {run.result.transcript.split(" ").map((w, i) => (
