@@ -8,7 +8,6 @@ import { asset, cn, EASE } from "@/lib";
 
 import { useIntroDone } from "./Intro";
 import { Mark } from "./Mark";
-import { SoundToggle } from "./Sound";
 
 /** Lenis smooth scrolling; anchor links glide instead of jumping. Off when the user prefers reduced motion. */
 export function SmoothScroll() {
@@ -75,11 +74,10 @@ export function Nav() {
             </a>
           ))}
         </div>
-        <SoundToggle />
         <a
           href={asset("app/")}
           data-cursor="Open"
-          className="rounded-full border-2 border-ink bg-turmeric px-4 py-1.5 text-sm font-bold text-ink transition hover:bg-[#ffc23a] active:translate-y-px"
+          className="rounded-full bg-bottle px-4 py-2 text-sm font-semibold text-white transition hover:bg-bottle-2"
         >
           Try it live
         </a>

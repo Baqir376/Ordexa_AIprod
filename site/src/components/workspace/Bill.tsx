@@ -7,7 +7,6 @@ import { cn, EASE } from "@/lib";
 
 import { sfx } from "../Sound";
 import { billTotal, type Line, type Result } from "./api";
-import { PillBurst } from "./PillBurst";
 
 const urdu = (s: string) => /[؀-ۿ]/.test(s);
 
@@ -49,13 +48,12 @@ export function Bill({ r, onNew, picks, setPicks, onApproved }: {
 
   return (
     <div className="relative flex h-full flex-col p-4 md:p-6">
-      <PillBurst at={burst.at} fire={burst.n} />
       <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
         <div>
           <div className="font-mono text-[10.5px] uppercase tracking-[0.18em] text-ink/75">Draft bill · {r.model.replace("groq:", "") || "rules"}</div>
           <div className="text-lg font-semibold">{r.shop}</div>
         </div>
-        <span className={cn("rounded-full px-3 py-1 text-[11px] font-semibold", approved ? "bg-bottle text-white" : open ? "bg-turmeric/35 text-[#7a5300]" : "bg-bottle/15 text-bottle")}>
+        <span className={cn("rounded-full px-3 py-1 text-[11px] font-semibold", approved ? "bg-bottle text-white" : open ? "bg-amber-100 text-amber-800" : "bg-bottle/15 text-bottle")}>
           {approved ? "Billed" : open ? `${open} to answer` : "Ready to approve"}
         </span>
       </div>
@@ -115,7 +113,7 @@ export function Bill({ r, onNew, picks, setPicks, onApproved }: {
       <AnimatePresence>
         {approved && (
           <motion.div
-            className="pointer-events-none absolute right-6 top-20 rounded-lg border-[3px] border-rx bg-white/85 px-3 py-1 font-mono font-black uppercase tracking-wider text-rx"
+            className="pointer-events-none absolute right-6 top-20 rounded-lg border-2 border-bottle bg-white/90 px-3 py-1 font-mono font-bold uppercase tracking-wider text-bottle"
             initial={{ scale: 2.6, opacity: 0, rotate: -22 }}
             animate={{ scale: 1, opacity: 1, rotate: -8 }}
             transition={{ type: "spring", stiffness: 520, damping: 17 }}
@@ -136,7 +134,7 @@ function LineRow({ i, l, pick, onPick }: { i: number; l: Line; pick?: number; on
       initial={{ opacity: 0, x: -20, filter: "blur(6px)" }}
       animate={{ opacity: 1, x: 0, filter: "blur(0px)" }}
       transition={{ delay: 0.1 + i * 0.12, duration: 0.5, ease: EASE }}
-      className={cn("rounded-xl p-3 transition-colors duration-500", chosen ? "bg-white/60 shadow-[inset_0_1px_0_#fff]" : "bg-turmeric/35")}
+      className={cn("rounded-xl p-3 transition-colors duration-500", chosen ? "bg-paper-2" : "bg-amber-50")}
     >
       <div className="flex items-center gap-3">
         <span className="w-14 shrink-0 font-mono text-[13px] tabular-nums text-ink/75">

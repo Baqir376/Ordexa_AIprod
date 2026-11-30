@@ -54,17 +54,8 @@ export function ScrollRail() {
       <motion.div className="fixed inset-x-0 top-0 z-[55] h-1 origin-left bg-bottle lg:hidden" style={{ scaleX: fill }} aria-hidden />
       {/* desktop: the side line */}
       <nav aria-label="Sections" className="fixed left-5 top-1/2 z-40 hidden h-[64vh] -translate-y-1/2 lg:block xl:left-7">
-        <div className="relative h-full w-[3px] rounded-full bg-ink/10">
-          <motion.div className="absolute inset-x-0 top-0 h-full origin-top rounded-full bg-gradient-to-b from-bottle via-turmeric to-rx" style={{ scaleY: fill }} />
-          {/* a capsule riding the tip of the line */}
-          <motion.div className="absolute left-1/2 -translate-x-1/2" style={{ top: useTransformPct(fill) }}>
-            <div className="-translate-y-1/2">
-              <svg width="14" height="30" viewBox="0 0 14 30" className="drop-shadow">
-                <path d="M7 1a6 6 0 0 1 6 6v8H1V7a6 6 0 0 1 6-6Z" fill="#e2402b" stroke="#161514" strokeWidth="1.5" />
-                <path d="M1 15h12v8a6 6 0 0 1-12 0Z" fill="#fff" stroke="#161514" strokeWidth="1.5" />
-              </svg>
-            </div>
-          </motion.div>
+        <div className="relative h-full w-[2px] rounded-full bg-black/10">
+          <motion.div className="absolute inset-x-0 top-0 h-full origin-top rounded-full bg-bottle" style={{ scaleY: fill }} />
           {marks.map((m, i) => (
             <a
               key={m.id}
@@ -75,13 +66,13 @@ export function ScrollRail() {
             >
               <span
                 className={cn(
-                  "block rounded-full border-2 border-ink transition-all duration-300",
-                  i === current ? "h-4 w-4 bg-turmeric" : i < current ? "h-2.5 w-2.5 bg-bottle" : "h-2.5 w-2.5 bg-paper",
+                  "block rounded-full border border-black/10 transition-all duration-300",
+                  i === current ? "h-3 w-3 bg-bottle" : i < current ? "h-2 w-2 bg-bottle" : "h-2 w-2 bg-white",
                 )}
               />
               <span
                 className={cn(
-                  "pointer-events-none absolute left-6 whitespace-nowrap rounded-full border-2 border-ink bg-paper px-2.5 py-0.5 text-[11px] font-semibold shadow-[2px_2px_0_0_#161514] transition-all duration-300",
+                  "pointer-events-none absolute left-6 whitespace-nowrap rounded-full border border-black/10 bg-paper px-2.5 py-0.5 text-[11px] font-semibold shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] transition-all duration-300",
                   i === current ? "translate-x-0 opacity-100" : "-translate-x-2 opacity-0 group-hover:translate-x-0 group-hover:opacity-100",
                 )}
               >

@@ -39,18 +39,18 @@ export function HowItWorks() {
   useMotionValueEvent(scrollYProgress, "change", (v) => setActive(Math.min(STEPS.length - 1, Math.max(0, Math.floor(v * STEPS.length)))));
 
   return (
-    <section id="how" ref={ref} className="relative isolate border-t-2 border-ink bg-paper-2 text-ink">
+    <section id="how" ref={ref} className="relative isolate border-t border-black/10 bg-paper-2 text-ink">
       <div className="mx-auto max-w-7xl px-5 pt-24 md:px-8 md:pt-32">
         <Kicker tone="light">How it works</Kicker>
-        <h2 className="display max-w-3xl text-balance text-[clamp(2.3rem,5.4vw,4.4rem)] font-extrabold leading-[0.95]">
-          From a noisy voice note <span className="serif-i font-normal text-bottle">to an approved bill.</span>
+        <h2 className="display max-w-3xl text-balance text-[clamp(2.3rem,5.4vw,4.4rem)] font-semibold leading-[1.02]">
+          From a noisy voice note <span className="serif-i text-bottle">to an approved bill.</span>
         </h2>
       </div>
       <div className="mx-auto grid max-w-7xl gap-10 px-5 pb-24 md:px-8 lg:grid-cols-[1fr_1.1fr] lg:pb-40">
         <div className="relative min-w-0 pl-10 md:pl-14">
           {/* tracing beam */}
           <div className="absolute bottom-0 left-3 top-0 w-px bg-ink/10 md:left-5">
-            <motion.div className="absolute inset-x-0 top-0 h-full origin-top bg-gradient-to-b from-wa via-turmeric to-bottle" style={{ scaleY: beam }} />
+            <motion.div className="absolute inset-x-0 top-0 h-full origin-top bg-gradient-to-b from-bottle to-bottle" style={{ scaleY: beam }} />
           </div>
           {STEPS.map((s, i) => (
             <StepBlock key={s.n} i={i} step={s} active={active === i} />
@@ -72,7 +72,7 @@ function StepBlock({ i, step, active }: { i: number; step: (typeof STEPS)[number
       <motion.span
         className={cn(
           "absolute -left-[30px] grid h-5 w-5 place-items-center rounded-full border-2 transition-colors duration-500 md:-left-[46px]",
-          active ? "border-ink bg-turmeric" : "border-ink/20 bg-paper",
+          active ? "border-bottle bg-bottle" : "border-black/15 bg-white",
         )}
         animate={{ scale: active ? 1.15 : 1 }}
       />
@@ -99,7 +99,7 @@ function StepBlock({ i, step, active }: { i: number; step: (typeof STEPS)[number
 
 function Stage({ active }: { active: number }) {
   return (
-    <div className="relative h-full overflow-hidden rounded-[28px] border-2 border-ink bg-ink p-6 text-paper shadow-[8px_8px_0_0_#0e5a3a] md:p-8">
+    <div className="relative h-full overflow-hidden rounded-[28px] border border-black/10 bg-ink p-6 text-paper shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] md:p-8">
       <div
         className="pointer-events-none absolute inset-0 opacity-60"
         style={{ backgroundImage: "radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px)", backgroundSize: "18px 18px" }}

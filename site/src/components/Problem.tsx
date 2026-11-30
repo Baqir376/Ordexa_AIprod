@@ -28,7 +28,7 @@ const MESS = [
 
 function Bubble({ m }: { m: Msg }) {
   return (
-    <div className="w-max max-w-[260px] rounded-2xl rounded-tl-sm border-2 border-ink bg-wa-out px-3 py-2 text-[13.5px] text-ink shadow-[4px_4px_0_0_#161514]">
+    <div className="w-max max-w-[260px] rounded-2xl rounded-tl-sm border border-black/10 bg-wa-out px-3 py-2 text-[13.5px] text-ink shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)]">
       <div className="mb-0.5 text-[10.5px] font-bold text-wa-deep">{m.shop}</div>
       {m.t === "text" && <span>{m.s}</span>}
       {m.t === "urdu" && <span className="urdu block text-[14px] leading-[2.1]">{m.s}</span>}
@@ -57,9 +57,9 @@ export function Problem() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Kicker tone="light">The problem</Kicker>
         <Reveal>
-          <h2 className="display max-w-4xl text-balance text-[clamp(2.3rem,5.6vw,4.6rem)] font-extrabold leading-[0.95]">
+          <h2 className="display max-w-4xl text-balance text-[clamp(2.3rem,5.6vw,4.6rem)] font-semibold leading-[1.02]">
             Hundreds of orders a day.{" "}
-            <span className="serif-i font-normal text-rx">Every one retyped by hand.</span>
+            <span className="serif-i text-mute">Every one retyped by hand.</span>
           </h2>
         </Reveal>
         <Reveal delay={0.1}>
@@ -72,8 +72,8 @@ export function Problem() {
       <MessyDesk />
       <div className="mx-auto mt-24 grid max-w-7xl gap-10 px-5 md:grid-cols-2 md:items-center md:px-8">
         <Reveal>
-          <p className="display text-3xl font-bold leading-tight md:text-4xl">
-            One look-alike name, <span className="serif-i font-normal text-rx">one wrong box.</span>
+          <p className="display text-3xl font-semibold leading-tight md:text-4xl">
+            One look-alike name, <span className="serif-i text-mute">one wrong box.</span>
             <span className="mt-4 block font-sans text-lg font-normal leading-relaxed text-ink/75 md:text-xl">
               Risek 20mg and Rovista 20mg sit next to each other in the catalogue. A tired person typing at 9 pm picks the wrong
               one, and the distributor pays in returns and lost trust.
@@ -116,7 +116,7 @@ function MessyDesk() {
     <div className="mx-auto mt-10 max-w-[1400px] px-3 md:px-6">
       <div
         ref={ref}
-        className="ledger relative h-[760px] overflow-hidden rounded-[28px] border-2 border-ink shadow-[8px_8px_0_0_#161514] md:h-[620px]"
+        className="ledger relative h-[760px] overflow-hidden rounded-[28px] border border-black/10 shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] md:h-[620px]"
       >
         {DESK.map((m, i) => {
           const spot = MESS[i];
@@ -155,7 +155,7 @@ function MessyDesk() {
         <AnimatePresence>
           {tidy && (
             <motion.div
-              className="absolute right-4 top-4 z-20 hidden rounded-xl border-2 border-ink bg-turmeric px-4 py-2 text-sm font-bold md:block"
+              className="absolute right-4 top-4 z-20 hidden rounded-xl border border-black/10 bg-white px-4 py-2 text-sm font-semibold text-bottle md:block"
               initial={{ scale: 0, rotate: -20 }}
               animate={{ scale: 1, rotate: -4 }}
               exit={{ scale: 0 }}
@@ -172,7 +172,7 @@ function MessyDesk() {
             whileTap={{ scale: 0.94 }}
             data-cursor={tidy ? "Mess" : "Tidy"}
             className={cn(
-              "rounded-full border-2 border-ink px-6 py-3 text-[15px] font-bold shadow-[4px_4px_0_0_#161514] transition-colors",
+              "rounded-full border border-black/10 px-6 py-3 text-[15px] font-bold shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] transition-colors",
               tidy ? "bg-white text-ink" : "bg-bottle text-paper",
             )}
           >
@@ -187,7 +187,7 @@ function MessyDesk() {
 function Filed({ m, i }: { m: Msg; i: number }) {
   const label = m.t === "voice" ? "Voice note" : m.t === "photo" ? "Photo" : m.t === "urdu" ? "Urdu text" : "Text";
   return (
-    <div className="flex w-[min(560px,80vw)] items-center gap-3 rounded-xl border-2 border-ink bg-white px-3 py-2.5 shadow-[3px_3px_0_0_#161514]">
+    <div className="flex w-[min(560px,80vw)] items-center gap-3 rounded-xl border border-black/10 bg-white px-3 py-2.5 shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)]">
       <span className="font-mono text-[11px] text-ink/75">AO-{String(i + 1).padStart(4, "0")}</span>
       <span className="min-w-0 flex-1 truncate font-semibold">{m.shop}</span>
       <span className="hidden rounded-full bg-paper-2 px-2 py-0.5 text-[11px] sm:inline">{label}</span>
@@ -213,12 +213,12 @@ function SlotRoll() {
   }, [inView]);
   const reel = [...NAMES, ...NAMES, ...NAMES, "Rovista 20mg"];
   return (
-    <div ref={ref} className="relative mx-auto w-full max-w-md rounded-2xl border-2 border-ink bg-white p-5 shadow-[6px_6px_0_0_#161514]">
+    <div ref={ref} className="relative mx-auto w-full max-w-md rounded-2xl border border-black/10 bg-white p-5 shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)]">
       <div className="mb-3 flex justify-between font-mono text-[11px] uppercase tracking-[0.18em] text-ink/75">
         <span>Typed by hand · line 2</span>
         <span>qty 5</span>
       </div>
-      <div className="relative h-14 overflow-hidden rounded-xl border-2 border-ink bg-paper">
+      <div className="relative h-14 overflow-hidden rounded-xl border border-black/10 bg-paper">
         <motion.div
           className="font-mono text-xl font-semibold md:text-2xl"
           initial={{ y: 0 }}
@@ -248,11 +248,11 @@ function SlotRoll() {
 }
 
 /** small section label; the colour depends on the section behind it, so it always meets WCAG AA contrast */
-const KICKER = { dark: "text-turmeric", light: "text-rx-ink", ink: "text-ink", paper: "text-paper" };
+const KICKER = { dark: "text-[#9ed6b8]", light: "text-bottle", ink: "text-bottle", paper: "text-white/70" };
 export function Kicker({ children, tone = "dark" }: { children: React.ReactNode; tone?: keyof typeof KICKER }) {
   return (
     <div className={cn("mb-5 flex items-center gap-3 font-mono text-[12px] font-semibold uppercase tracking-[0.22em]", KICKER[tone])}>
-      <span className="h-[2px] w-8 bg-current" />
+      <span className="h-px w-6 bg-current" />
       {children}
     </div>
   );
@@ -279,7 +279,7 @@ export function Ticker() {
   const x = useTransform(scrollYProgress, [0, 1], ["0%", "-12%"]);
   const items = ["10 dabbe Augmentin 625", "پانچ بوتل کالپول", "5 patte Risek 20mg", "3 botal Gaviscon", "glucophage 30 box", "دس ڈبے پیناڈول", "flagyl 400 4 box"];
   return (
-    <div ref={ref} className="relative z-10 -rotate-1 overflow-hidden border-y-2 border-ink bg-rx py-3 text-paper">
+    <div ref={ref} className="relative z-10 -rotate-1 overflow-hidden border-y border-black/10 bg-rx py-3 text-paper">
       <motion.div style={{ x }}>
         <div className="flex w-max animate-marquee gap-8 whitespace-nowrap" style={{ ["--dur" as string]: "38s" }}>
           {[...items, ...items, ...items, ...items].map((t, i) => (

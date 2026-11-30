@@ -17,11 +17,11 @@ export function Stats({ session }: { session: Session }) {
   const value = billed.reduce((a, s) => a + s.total, 0);
   const kinds = ["text", "voice", "photo"].map((k) => session.filter((s) => s.kind === k).length);
   return (
-    <div className="grid h-full grid-cols-2 gap-4">
+    <div className="grid grid-cols-2 content-start gap-4">
       <Tile label="Orders read" value={read} accent="#0e5a3a" bars={session.map((s) => s.lines)} note={read ? `${kinds[0]} text · ${kinds[1]} voice · ${kinds[2]} photo` : "send one to start"} />
-      <Tile label="Lines matched" value={lines} accent="#a9cbea" bars={session.map((s) => s.lines)} note="to your own catalogue" />
-      <Tile label="Asked, not guessed" value={asked} accent="#f1b21a" bars={session.map((s) => s.questions)} note="look-alikes sent to the shop" />
-      <Tile label="Approved by you" value={billed.length} accent="#e2402b" bars={session.map((s) => (s.approved ? 1 : 0))} note={value ? `Rs ${value.toLocaleString("en-US")} billed` : "nothing billed without you"} />
+      <Tile label="Lines matched" value={lines} accent="#0f5d3e" bars={session.map((s) => s.lines)} note="to your own catalogue" />
+      <Tile label="Asked, not guessed" value={asked} accent="#b45309" bars={session.map((s) => s.questions)} note="look-alikes sent to the shop" />
+      <Tile label="Approved by you" value={billed.length} accent="#0f5d3e" bars={session.map((s) => (s.approved ? 1 : 0))} note={value ? `Rs ${value.toLocaleString("en-US")} billed` : "nothing billed without you"} />
     </div>
   );
 }
@@ -32,7 +32,7 @@ function Tile({ label, value, accent, bars, note }: { label: string; value: numb
   const ry = useSpring(0, { stiffness: 220, damping: 18 });
   const gx = useMotionValue(50);
   const gy = useMotionValue(50);
-  const glow = useMotionTemplate`radial-gradient(220px circle at ${gx}% ${gy}%, ${accent}, transparent 60%)`;
+  const glow = useMotionTemplate`radial-gradient(220px circle at ${gx}% ${gy}%, ${accent}55, transparent 60%)`;
   const shown = useMotionValue(0);
   const text = useTransform(shown, (v) => Math.round(v).toString());
   useEffect(() => {
@@ -58,13 +58,13 @@ function Tile({ label, value, accent, bars, note }: { label: string; value: numb
       }}
       className="group relative rounded-[24px] p-[1.5px]"
     >
-      <motion.div className="absolute inset-0 rounded-[24px] opacity-40 transition-opacity duration-300 group-hover:opacity-100" style={{ background: glow }} />
-      <div className="relative flex h-full min-h-[152px] flex-col rounded-[23px] bg-white/65 p-4 shadow-[0_16px_40px_-20px_rgba(22,21,20,.4),inset_0_1px_0_#fff] backdrop-blur-xl">
+      <motion.div className="absolute inset-0 rounded-[24px] bg-black/10 opacity-100 transition-opacity duration-300 group-hover:opacity-100" style={{ background: glow }} />
+      <div className="relative flex h-full min-h-[152px] flex-col rounded-[23px] bg-white p-4 shadow-[0_1px_2px_rgba(20,20,19,.04),0_16px_40px_-20px_rgba(20,20,19,.2)]">
         <div className="flex items-center justify-between">
           <span className="text-[12px] font-semibold text-ink/75">{label}</span>
           <span className="h-2.5 w-2.5 rounded-full" style={{ background: accent }} />
         </div>
-        <motion.div className="mt-2 font-[family-name:var(--font-bricolage)] text-[44px] font-extrabold leading-none tracking-tight">{text}</motion.div>
+        <motion.div className="mt-2 text-[40px] font-semibold leading-none tracking-tight">{text}</motion.div>
         <div className="mt-auto flex h-8 items-end gap-[3px] pt-2">
           {(bars.length ? bars.slice(-14) : [0, 0, 0, 0, 0, 0]).map((b, i) => (
             <motion.span
@@ -138,7 +138,8 @@ export function MatchMap({ r, picks, setPicks }: { r: Result | null; picks: Reco
         {graph.edges.map((e, k) => {
           const line = r.lines[e.from];
           const picked = picks[e.from];
-          const isChosen = line.ambiguous ? picked === e.opt : true;
+          const optName = (line.options.length ? line.options : [{ name: line.product }])[e.opt]?.name;
+          const isChosen = line.ambiguous ? picked === e.opt : optName === line.product;
           const waiting = line.ambiguous && picked === undefined;
           const dim = hover !== null && hover !== e.from;
           const x1 = 190, y1 = ly(e.from), x2 = W - 230, y2 = ry(e.to);
@@ -148,7 +149,7 @@ export function MatchMap({ r, picks, setPicks }: { r: Result | null; picks: Reco
               key={k}
               d={d}
               fill="none"
-              stroke={waiting ? "#f1b21a" : isChosen ? "#0e5a3a" : "#161514"}
+              stroke={waiting ? "#b45309" : isChosen ? "#0e5a3a" : "#161514"}
               strokeWidth={1.5 + e.score * 5}
               strokeLinecap="round"
               strokeDasharray={waiting ? "6 8" : undefined}
@@ -166,7 +167,7 @@ export function MatchMap({ r, picks, setPicks }: { r: Result | null; picks: Reco
           <g key={i} onPointerEnter={() => setHover(i)} onPointerLeave={() => setHover(null)} style={{ cursor: "default" }}>
             <motion.rect
               x={8} y={ly(i) - 22} width={182} height={44} rx={12}
-              fill={l.ambiguous && picks[i] === undefined ? "#fbe3a6" : "#ffffff"}
+              fill={l.ambiguous && picks[i] === undefined ? "#fef3c7" : "#ffffff"}
               stroke="#161514" strokeWidth={2}
               initial={{ x: -30, opacity: 0 }} animate={{ x: 8, opacity: 1 }} transition={{ delay: i * 0.08 }}
             />
@@ -180,7 +181,7 @@ export function MatchMap({ r, picks, setPicks }: { r: Result | null; picks: Reco
         ))}
         {graph.prods.map((p, j) => {
           const owners = graph.edges.filter((e) => e.to === j);
-          const chosen = owners.some((e) => (r.lines[e.from].ambiguous ? picks[e.from] === e.opt : true));
+          const chosen = owners.some((e) => (r.lines[e.from].ambiguous ? picks[e.from] === e.opt : p === r.lines[e.from].product));
           const clickable = owners.find((e) => r.lines[e.from].ambiguous);
           const best = Math.max(...owners.map((e) => e.score));
           return (
@@ -209,7 +210,7 @@ export function MatchMap({ r, picks, setPicks }: { r: Result | null; picks: Reco
       </svg>
       <div className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-[12px] text-ink/75">
         <span className="flex items-center gap-1.5"><span className="h-1 w-6 rounded bg-bottle" /> matched</span>
-        <span className="flex items-center gap-1.5"><span className="h-1 w-6 rounded border-t-2 border-dashed border-turmeric" /> asking the shop</span>
+        <span className="flex items-center gap-1.5"><span className="h-1 w-6 rounded border-t border-dashed border-turmeric" /> asking the shop</span>
         <span className="flex items-center gap-1.5"><span className="h-1 w-6 rounded bg-ink/20" /> considered</span>
         <span>· thicker wire = stronger match · click a product to answer</span>
       </div>

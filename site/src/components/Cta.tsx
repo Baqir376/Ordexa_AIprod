@@ -20,14 +20,14 @@ export function WorkspaceCta() {
   const gy = useMotionValue(30);
   const glare = useMotionTemplate`radial-gradient(600px circle at ${gx}% ${gy}%, rgba(255,255,255,.10), transparent 60%)`;
   return (
-    <section id="try" className="relative isolate overflow-hidden border-y-2 border-ink bg-turmeric py-24 text-ink md:py-36">
+    <section id="try" className="relative isolate overflow-hidden border-y border-black/5 bg-white py-24 text-ink md:py-36">
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 md:px-8 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
           <Kicker tone="ink">Your turn</Kicker>
-          <h2 className="display text-balance text-[clamp(2.6rem,6vw,5rem)] font-extrabold leading-[0.92]">
+          <h2 className="display text-balance text-[clamp(2.6rem,6vw,5rem)] font-semibold leading-[1.02]">
             Send it an order.
             <br />
-            <span className="serif-i font-normal">Watch it work.</span>
+            <span className="serif-i">Watch it work.</span>
           </h2>
           <p className="mt-6 max-w-md text-[16.5px] leading-relaxed text-ink/75">
             The workspace is Ordexa itself, in your browser. Type an order in Roman Urdu, record a voice note, or snap a photo of a
@@ -41,7 +41,7 @@ export function WorkspaceCta() {
           <ul className="mt-8 space-y-2 text-[14px] font-medium text-ink/80">
             {["Works on a phone or a laptop", "Voice notes from your microphone", "Nothing you send is stored"].map((t) => (
               <li key={t} className="flex items-center gap-2">
-                <span className="grid h-5 w-5 place-items-center rounded-full border-2 border-ink bg-white text-[10px] font-bold text-bottle">✓</span>
+                <span className="grid h-5 w-5 place-items-center rounded-full border border-black/10 bg-white text-[10px] font-bold text-bottle">✓</span>
                 {t}
               </li>
             ))}
@@ -67,7 +67,7 @@ export function WorkspaceCta() {
         >
           <motion.a href={asset("app/")} style={{ rotateX: rx, rotateY: ry }} className="relative block [transform-style:preserve-3d]">
             <span className="sr-only">Open the workspace</span>
-            <div aria-hidden className="grid grid-cols-[0.9fr_1fr_1.2fr] gap-3 rounded-[28px] border-2 border-ink bg-ink p-3 text-paper shadow-[10px_10px_0_0_#161514]">
+            <div aria-hidden className="grid grid-cols-[0.9fr_1fr_1.2fr] gap-3 rounded-[28px] border border-black/10 bg-ink p-3 text-paper shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)]">
               <div className="space-y-2 rounded-2xl bg-ink-3 p-3 [transform:translateZ(40px)]">
                 <div className="h-2 w-16 rounded bg-white/20" />
                 <div className="rounded-xl bg-wa-out text-ink p-2 text-[10px] leading-snug">bhai 10 dabbe Augmentin 625 aur 5 patte Risek 20mg…</div>

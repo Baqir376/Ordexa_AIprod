@@ -32,7 +32,7 @@ export function Composer({ live, busy, onSend, initialText = "" }: { live: boole
   return (
     <div className="flex h-full min-w-0 flex-col">
       <LayoutGroup id="composer-tabs">
-        <div className="flex gap-1 rounded-full border border-white/80 bg-white/40 p-1 shadow-[inset_0_1px_0_#fff] backdrop-blur">
+        <div className="flex gap-1 rounded-full border border-black/10 bg-paper-2 p-1">
           {TABS.map(([k, label]) => (
             <button
               key={k}
@@ -85,7 +85,7 @@ function SendButton({ disabled, busy, onClick, children }: { disabled?: boolean;
       onClick={onClick}
       whileTap={{ scale: 0.95 }}
       data-cursor={disabled || busy ? undefined : "Send"}
-      className={cn("inline-flex items-center gap-2 rounded-full px-5 py-3 text-[14px] font-semibold transition", disabled || busy ? "border-2 border-ink/20 bg-ink/5 text-ink/75" : "border-2 border-ink bg-wa text-ink shadow-[3px_3px_0_0_#161514] hover:brightness-105")}
+      className={cn("inline-flex items-center gap-2 rounded-full px-5 py-3 text-[14px] font-semibold transition", disabled || busy ? "border border-black/10/20 bg-ink/5 text-ink/75" : "border border-black/10 bg-bottle text-white shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] hover:brightness-105")}
     >
       {busy ? "Ordexa is reading…" : children}
     </motion.button>
@@ -104,7 +104,7 @@ function TypeIt({ busy, onSend, initial }: { busy: boolean; onSend: (s: Send) =>
         onKeyDown={(e) => e.key === "Enter" && (e.metaKey || e.ctrlKey) && send()}
         dir="auto"
         placeholder="Type an order like a chemist shop would, in English, Roman Urdu or Urdu…"
-        className="min-h-[150px] flex-1 resize-none rounded-2xl border border-white/80 bg-white/60 p-4 text-[15px] leading-relaxed text-ink shadow-[inset_0_2px_6px_rgba(22,21,20,.06)] outline-none backdrop-blur transition focus:border-bottle/50 focus:bg-white/80"
+        className="min-h-[150px] flex-1 resize-none rounded-2xl border border-black/10 bg-white p-4 text-[15px] leading-relaxed text-ink outline-none transition focus:border-bottle/50"
       />
       <div className="flex flex-wrap gap-1.5">
         {EXAMPLES.map((e) => (
@@ -247,7 +247,7 @@ function Photo({ busy, onSend }: { busy: boolean; onSend: (s: Send) => void }) {
           setDrag(false);
           void take(e.dataTransfer.files[0]);
         }}
-        className={cn("flex min-h-[220px] flex-1 cursor-pointer flex-col items-center justify-center gap-2 overflow-hidden rounded-2xl border-2 border-dashed p-4 text-center transition", drag ? "border-wa bg-wa/10" : "border-ink/20 bg-wa-chat hover:border-ink/20")}
+        className={cn("flex min-h-[220px] flex-1 cursor-pointer flex-col items-center justify-center gap-2 overflow-hidden rounded-2xl border border-dashed p-4 text-center transition", drag ? "border-wa bg-wa/10" : "border-ink/20 bg-wa-chat hover:border-ink/20")}
       >
         {img ? (
           // eslint-disable-next-line @next/next/no-img-element
@@ -295,7 +295,7 @@ function Samples({ busy, live, onSend }: { busy: boolean; live: boolean; onSend:
           transition={{ delay: i * 0.05 }}
           whileHover={{ x: 4 }}
           data-cursor="Send"
-          className="flex w-full min-w-0 items-center gap-3 rounded-2xl border border-white/80 bg-white/50 p-3 text-left shadow-[0_8px_20px_-12px_rgba(22,21,20,.35)] backdrop-blur transition hover:bg-white/80 disabled:opacity-50"
+          className="flex w-full min-w-0 items-center gap-3 rounded-2xl border border-black/10 bg-white p-3 text-left transition hover:border-bottle/40 hover:bg-mint/40 disabled:opacity-50"
         >
           <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white/[0.06] font-mono text-[12px] text-ink/70">{s.kind === "text" ? "Aa" : s.kind === "photo" ? "▣" : "◉"}</span>
           <span className="min-w-0">
