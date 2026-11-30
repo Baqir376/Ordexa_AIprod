@@ -9,6 +9,16 @@
  * Flat colour, ink outlines, hard offset shadows. No glows, no purple gradients.
  */
 @theme {
+  /* the 2026 Ordexa system (all pages): bone paper, obsidian ink, Rx emerald, apothecary brass */
+  --color-bone: #f2f1ec;
+  --color-bone-2: #e9e7df;
+  --color-raised: #fbfaf7;
+  --color-obsidian: #0a0b0a;
+  --color-emerald: #0e5a3a;
+  --color-emerald-2: #0a4429;
+  --color-brass: #b08d57;
+  --color-hair: rgba(10, 11, 10, 0.12);
+
   --color-paper: #f3eee3;
   --color-paper-2: #e8e0cf;
   --color-paper-3: #dcd2bd;
@@ -67,6 +77,15 @@
   50% { transform: rotate(2deg); }
 }
 
+/* shared tokens, also used by plain CSS */
+:root {
+  --bg-primary: #f2f1ec;
+  --text-primary: #0a0b0a;
+  --accent-emerald: #0e5a3a;
+  --accent-gold: #b08d57;
+  --ease-luxury: cubic-bezier(0.75, 0, 0.25, 1);
+}
+
 html {
   background: var(--color-paper);
   color: var(--color-ink);
@@ -104,7 +123,7 @@ html.has-cursor, html.has-cursor * { cursor: none !important; }
   inset: -50%;
   pointer-events: none;
   z-index: 60;
-  opacity: 0.06;
+  opacity: 0.035;
   mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
@@ -134,3 +153,11 @@ html.has-cursor, html.has-cursor * { cursor: none !important; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; }
 }
+
+/* dual-layer rolling text: the label slides up and an identical copy rolls in from below (hover/focus) */
+.roll { display: inline-flex; flex-direction: column; overflow: hidden; height: 1.25em; line-height: 1.25em; vertical-align: bottom; }
+.roll > span { display: block; transition: transform 0.55s var(--ease-luxury); }
+.group:hover .roll > span, .group:focus-visible .roll > span { transform: translateY(-100%); }
+.mono { font-family: var(--font-mono); letter-spacing: 0.02em; }
+.hairline { border-color: var(--color-hair); }
+@media (pointer: coarse) { .roll > span { transition: none; } }

@@ -19,7 +19,7 @@ const PART_COLORS = ["#0e5a3a", "#e2402b", "#f1b21a", "#f1b21a"];
  * float around it as stickers; scrolling spins it once, pulls the orders into the O and an approved bill comes out.
  * Click the mark to spin it.
  */
-export default function HeroScene({ scroll, active, lite }: { scroll: ScrollRef; active: boolean; lite: boolean }) {
+export default function HeroScene({ scroll, active, lite, centered = false }: { scroll: ScrollRef; active: boolean; lite: boolean; centered?: boolean }) {
   const [dpr, setDpr] = useState(lite ? 1 : 1.7);
   return (
     <Canvas
@@ -32,7 +32,7 @@ export default function HeroScene({ scroll, active, lite }: { scroll: ScrollRef;
       <PerformanceMonitor onDecline={() => setDpr(1)} onIncline={() => setDpr(lite ? 1 : 1.7)} />
       <ambientLight intensity={0.7} />
       <directionalLight position={[3, 5, 4]} intensity={1.6} />
-      <Rig scroll={scroll} lite={lite} />
+      <Rig scroll={scroll} lite={lite} centered={centered} />
       <Environment resolution={64} frames={1}>
         <Lightformer intensity={2} position={[0, 5, 2]} scale={[10, 3, 1]} color="#ffffff" />
         <Lightformer intensity={1.2} position={[-5, 1, 1]} rotation-y={Math.PI / 2} scale={[6, 2, 1]} color="#fff3d6" />
@@ -42,14 +42,14 @@ export default function HeroScene({ scroll, active, lite }: { scroll: ScrollRef;
   );
 }
 
-function Rig({ scroll, lite }: { scroll: ScrollRef; lite: boolean }) {
+function Rig({ scroll, lite, centered }: { scroll: ScrollRef; lite: boolean; centered: boolean }) {
   const group = useRef<THREE.Group>(null);
   const mark = useRef<THREE.Group>(null);
   const spin = useRef(0);
   const { viewport, pointer } = useThree();
   const parts = useMemo(() => markParts(0.42), []);
   const small = viewport.width < 5;
-  const baseY = small ? -1.5 : -1.5;
+  const baseY = centered ? -0.25 : small ? -1.5 : -1.5;
 
   useFrame((state, dt) => {
     const t = state.clock.elapsedTime;
@@ -67,7 +67,7 @@ function Rig({ scroll, lite }: { scroll: ScrollRef; lite: boolean }) {
       mark.current.rotation.z += spin.current * dt;
       // a little hop when idle, like a toy on the counter
       mark.current.position.y = Math.abs(Math.sin(t * 1.6)) * 0.06;
-      mark.current.scale.setScalar(small ? 0.38 : 0.55);
+      mark.current.scale.setScalar(centered ? 0.62 : small ? 0.38 : 0.55);
     }
   });
 
@@ -89,7 +89,7 @@ function Rig({ scroll, lite }: { scroll: ScrollRef; lite: boolean }) {
         <Orbiters scroll={scroll} small={small} lite={lite} />
       </group>
       <BillOut scroll={scroll} small={small} />
-      <ContactShadows position={[0, small ? -2.25 : -2.3, 0]} opacity={0.7} scale={9} blur={2.4} far={3} resolution={lite ? 256 : 512} color="#000000" />
+      <ContactShadows position={[0, centered ? -1.45 : small ? -2.25 : -2.3, 0]} opacity={0.7} scale={9} blur={2.4} far={3} resolution={lite ? 256 : 512} color="#000000" />
     </>
   );
 }

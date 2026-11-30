@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { asset, cn, DOWNLOAD, EASE } from "@/lib";
 
 import { Mark } from "../Mark";
-import { sfx, SoundToggle } from "../Sound";
+import { sfx } from "../Sound";
 import { API, checkLive, type Input, type Kind, type Result, runLive, sampleResult, type Status, TryError } from "./api";
 import { Backdrop } from "./Backdrop";
 import { Bill } from "./Bill";
@@ -91,28 +91,25 @@ export function Workspace() {
   }, []);
 
   return (
-    <div className="relative isolate min-h-svh font-[family-name:var(--font-jakarta)] text-ink">
+    <div className="relative isolate min-h-svh text-obsidian">
       <Backdrop />
-      <header className="sticky top-0 z-40 border-b border-white/60 bg-white/35 backdrop-blur-2xl backdrop-saturate-150">
-        <div className="mx-auto flex max-w-[1500px] items-center gap-3 px-4 py-3 md:px-6">
-          <a href={asset("")} className="flex items-center gap-2 font-semibold" data-cursor="Home">
-            <Mark className="h-6 w-6" /> Ordexa
-          </a>
-          <span className="hidden text-ink/30 sm:inline">/</span>
-          <span className="hidden text-[14px] text-ink/70 sm:inline">Workspace</span>
-          <StatusPill s={status} />
-          <div className="ml-auto flex items-center gap-1">
-            <button onClick={() => setGuide(true)} aria-label="How it works" className="whitespace-nowrap rounded-full px-3 py-1.5 text-[13px] text-ink/75 hover:bg-ink/5 hover:text-ink">
-              <span className="hidden sm:inline">How it works</span>
-              <span className="sm:hidden">?</span>
+      <div className="mx-auto max-w-[1500px] px-3 pt-24 md:px-6 md:pt-28">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <div className="mono text-[11px] uppercase tracking-[0.16em] text-obsidian/55">[ Console · the real order desk ]</div>
+            <h1 className="mt-2 text-[clamp(2rem,4vw,3.4rem)] font-medium leading-none tracking-[-0.045em]">
+              Send an order. <span className="font-serif italic text-emerald">Approve the bill.</span>
+            </h1>
+          </div>
+          <div className="flex items-center gap-2">
+            <StatusPill s={status} />
+            <button onClick={() => setGuide(true)} className="group min-h-10 whitespace-nowrap rounded-full border hairline bg-raised px-4 text-[13px] hover:border-obsidian">
+              How it works
             </button>
-            <SoundToggle />
-            <a href={DOWNLOAD} className="hidden rounded-full border-2 border-ink bg-turmeric px-4 py-1.5 text-[13px] font-bold text-ink sm:inline-block">
-              Download app
-            </a>
           </div>
         </div>
-      </header>
+        <Telemetry status={status} run={run} runs={session.length} />
+      </div>
 
       <main inert={guide} className="mx-auto grid gap-4 max-w-[1500px] gap-4 p-3 md:p-6 lg:grid-cols-[minmax(320px,0.9fr)_minmax(320px,1fr)_minmax(380px,1.2fr)]">
         <Panel n={1} title="Send an order, as a shop" hint="Type it, say it, or snap a photo">
@@ -204,7 +201,7 @@ function Panel({ n, title, hint, light, glow, short, children }: { n: number; ti
         <AnimatePresence>
           {glow && (
             <motion.div
-              className="absolute left-1/2 top-1/2 h-[200%] w-[200%] -translate-x-1/2 -translate-y-1/2 [animation:spin-slow_3.5s_linear_infinite] [background:conic-gradient(from_0deg,#0e5a3a,#a9cbea,#f1b21a,#e2402b,#0e5a3a)]"
+              className="absolute left-1/2 top-1/2 h-[200%] w-[200%] -translate-x-1/2 -translate-y-1/2 [animation:spin-slow_3.5s_linear_infinite] [background:conic-gradient(from_0deg,transparent_0deg,#0e5a3a_100deg,#b08d57_160deg,transparent_220deg)]"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -214,7 +211,7 @@ function Panel({ n, title, hint, light, glow, short, children }: { n: number; ti
       </div>
       <div className="relative flex h-full flex-col overflow-hidden rounded-[26px] bg-white/45 shadow-[0_30px_80px_-30px_rgba(22,21,20,.45),inset_0_1px_0_rgba(255,255,255,.9)] backdrop-blur-2xl backdrop-saturate-150">
         <motion.div className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100" style={{ background: spot }} />
-        <div className={cn("relative flex items-center gap-3 border-b border-white/70 px-5 py-4", light ? "bg-turmeric/75" : "bg-white/35")}>
+        <div className={cn("relative flex items-center gap-3 border-b border-white/70 px-5 py-4", light ? "bg-emerald/[0.08]" : "bg-white/35")}>
           <span className="grid h-8 w-8 place-items-center rounded-full bg-ink font-mono text-[12px] font-bold text-paper shadow-[0_6px_14px_-4px_rgba(22,21,20,.5)]">{n}</span>
           <div>
             <div className="text-[15px] font-semibold leading-tight">{title}</div>
@@ -355,18 +352,18 @@ function Guide({ onClose }: { onClose: () => void }) {
         animate={{ y: 0, scale: 1, opacity: 1 }}
         exit={{ y: 20, opacity: 0 }}
         transition={{ type: "spring", stiffness: 300, damping: 28 }}
-        className="w-full max-w-md rounded-[28px] border border-2 border-ink bg-paper p-7 shadow-[8px_8px_0_0_#161514]"
+        className="w-full max-w-md rounded-[28px] border hairline bg-raised p-7 shadow-[0_30px_80px_-30px_rgba(10,11,10,.45)]"
       >
         <div className="mb-6 flex gap-1.5">
           {GUIDE.map((_, k) => (
             <span key={k} className="h-1 flex-1 overflow-hidden rounded-full bg-ink/5">
-              <motion.span className="block h-full bg-turmeric" initial={false} animate={{ width: k <= i ? "100%" : "0%" }} />
+              <motion.span className="block h-full bg-emerald" initial={false} animate={{ width: k <= i ? "100%" : "0%" }} />
             </span>
           ))}
         </div>
         <AnimatePresence mode="wait">
           <motion.div key={i} initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} transition={{ duration: 0.25 }}>
-            <div className="mb-3 grid h-10 w-10 place-items-center rounded-full bg-paper font-mono text-sm font-bold text-ink">{i + 1}</div>
+            <div className="mono mb-3 grid h-10 w-10 place-items-center rounded-full bg-obsidian text-sm text-bone">{i + 1}</div>
             <div className="text-xl font-semibold tracking-tight">{GUIDE[i][0]}</div>
             <p className="mt-2 text-[15px] leading-relaxed text-ink/75">{GUIDE[i][1]}</p>
           </motion.div>
@@ -375,11 +372,40 @@ function Guide({ onClose }: { onClose: () => void }) {
           <button onClick={onClose} className="text-[14px] text-ink/75 hover:text-ink">
             Skip
           </button>
-          <button onClick={() => (i < GUIDE.length - 1 ? setI(i + 1) : onClose())} className="rounded-full bg-turmeric px-5 py-2.5 text-[14px] font-semibold text-ink">
+          <button onClick={() => (i < GUIDE.length - 1 ? setI(i + 1) : onClose())} className="min-h-11 rounded-full bg-obsidian px-5 text-[14px] font-medium text-bone hover:bg-emerald">
             {i < GUIDE.length - 1 ? "Next" : "Start"}
           </button>
         </div>
       </motion.div>
     </motion.div>
+  );
+}
+
+/** mono system telemetry: where reads go, what answered, how fast */
+function Telemetry({ status, run, runs }: { status: Status; run: Run | null; runs: number }) {
+  const [clock, setClock] = useState("");
+  useEffect(() => {
+    const id = setInterval(() => setClock(new Date().toLocaleTimeString("en-GB", { timeZone: "Asia/Karachi", hour12: false })), 1000);
+    return () => clearInterval(id);
+  }, []);
+  const r = run?.result;
+  const cells: [string, string][] = [
+    ["Mode", status.state === "live" ? "LIVE AI" : status.state === "waking" ? "WAKING" : "SAMPLES"],
+    ["Endpoint", API ? API.replace(/^https?:\/\//, "") : "recorded runs"],
+    ["Last model", r ? r.model.replace("groq:", "") || "rules" : "—"],
+    ["Latency", r?.elapsedMs ? `${(r.elapsedMs / 1000).toFixed(1)} s` : r ? "recorded" : "—"],
+    ["Lines · asks", r ? `${r.lines.length} · ${r.questions.length}` : "—"],
+    ["Runs", String(runs).padStart(2, "0")],
+    ["PKT", clock || "--:--:--"],
+  ];
+  return (
+    <div className="mono mt-6 grid grid-cols-2 overflow-hidden rounded-[18px] border hairline bg-raised/70 text-[10.5px] uppercase tracking-[0.12em] backdrop-blur sm:grid-cols-4 lg:grid-cols-7">
+      {cells.map(([k, v], i) => (
+        <div key={k} className={cn("px-4 py-3", i > 0 && "border-l hairline")}>
+          <div className="text-obsidian/45">{k}</div>
+          <div className="mt-1 truncate text-obsidian/85">{v}</div>
+        </div>
+      ))}
+    </div>
   );
 }
