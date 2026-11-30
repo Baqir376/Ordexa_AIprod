@@ -1,79 +1,27 @@
 "use client";
 
-import { motion, useMotionTemplate, useMotionValue, useSpring } from "motion/react";
-import { useEffect } from "react";
-
 /**
- * The workspace's room: soft colour clouds in the brand colours drifting behind frosted glass, a faint dot grid that
- * leans with the pointer (parallax), and medicine shapes floating at different depths. Decorative, fixed, no events.
+ * The workspace's room: a still colour mesh in the brand colours (nothing drifts, nothing to make you dizzy) under
+ * the frosted glass, and a fine 8-pt grid that gives the bento layout its rhythm.
  */
 export function Backdrop() {
-  const mx = useSpring(useMotionValue(0), { stiffness: 40, damping: 20 });
-  const my = useSpring(useMotionValue(0), { stiffness: 40, damping: 20 });
-  useEffect(() => {
-    const move = (e: PointerEvent) => {
-      mx.set((e.clientX / innerWidth - 0.5) * 2);
-      my.set((e.clientY / innerHeight - 0.5) * 2);
-    };
-    addEventListener("pointermove", move, { passive: true });
-    return () => removeEventListener("pointermove", move);
-  }, [mx, my]);
-  const gridPos = useMotionTemplate`${mx}px ${my}px`;
-  const far = { x: useMotionTemplate`calc(${mx} * -14px)`, y: useMotionTemplate`calc(${my} * -14px)` };
-  const near = { x: useMotionTemplate`calc(${mx} * 30px)`, y: useMotionTemplate`calc(${my} * 30px)` };
-
   return (
-    <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-paper">
-      {/* colour clouds */}
-      <motion.div style={far} className="absolute inset-0">
-        <div className="absolute -left-[10vw] -top-[15vh] h-[60vh] w-[60vh] rounded-full bg-mint opacity-90 blur-[90px] [animation:drift-a_18s_ease-in-out_infinite]" />
-        <div className="absolute right-[-12vw] top-[5vh] h-[55vh] w-[55vh] rounded-full bg-sky opacity-80 blur-[100px] [animation:drift-b_22s_ease-in-out_infinite]" />
-        <div className="absolute bottom-[-20vh] left-[30vw] h-[60vh] w-[60vh] rounded-full bg-turmeric opacity-45 blur-[110px] [animation:drift-c_26s_ease-in-out_infinite]" />
-        <div className="absolute bottom-[5vh] right-[10vw] h-[30vh] w-[30vh] rounded-full bg-rx opacity-20 blur-[90px] [animation:drift-a_20s_ease-in-out_infinite_reverse]" />
-      </motion.div>
-      {/* dot grid */}
-      <motion.div
-        className="absolute inset-0 opacity-60"
-        style={{ backgroundImage: "radial-gradient(rgba(22,21,20,.14) 1px, transparent 1.4px)", backgroundSize: "26px 26px", backgroundPosition: gridPos }}
+    <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-[#f6f2ea]">
+      <div
+        className="absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(55% 45% at 0% 0%, rgba(205,230,211,.95), transparent 70%), radial-gradient(50% 45% at 100% 10%, rgba(169,203,234,.85), transparent 70%), radial-gradient(45% 40% at 70% 100%, rgba(241,178,26,.28), transparent 70%), radial-gradient(35% 35% at 10% 95%, rgba(226,64,43,.10), transparent 70%)",
+        }}
       />
-      {/* floating shapes, nearer ones move more */}
-      <motion.div style={near} className="absolute inset-0">
-        <Pill className="left-[3%] top-[22%] rotate-[-28deg]" a="#e2402b" />
-        <Pill className="right-[2%] top-[62%] rotate-[35deg] scale-75" a="#0e5a3a" b="#cde6d3" />
-        <Tablet className="left-[44%] top-[88%]" />
-        <Pill className="left-[30%] top-[4%] rotate-[12deg] scale-50 opacity-70" a="#f1b21a" />
-      </motion.div>
-      <div className="absolute inset-0 [background:radial-gradient(120%_80%_at_50%_0%,transparent_60%,rgba(243,238,227,.7))]" />
+      <div
+        className="absolute inset-0 opacity-[0.35]"
+        style={{
+          backgroundImage: "linear-gradient(rgba(22,21,20,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(22,21,20,.07) 1px, transparent 1px)",
+          backgroundSize: "32px 32px",
+          maskImage: "linear-gradient(180deg, #000 30%, transparent 95%)",
+        }}
+      />
     </div>
-  );
-}
-
-function Pill({ className, a, b = "#ffffff" }: { className: string; a: string; b?: string }) {
-  return (
-    <motion.div className={`absolute ${className}`} animate={{ y: [0, -14, 0] }} transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}>
-      <svg width="130" height="56" viewBox="0 0 130 56" className="drop-shadow-[0_14px_20px_rgba(22,21,20,.18)]">
-        <defs>
-          <linearGradient id={`g${a}`} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#fff" stopOpacity=".55" />
-            <stop offset=".5" stopColor="#fff" stopOpacity="0" />
-          </linearGradient>
-        </defs>
-        <path d="M28 2h37v52H28a26 26 0 0 1 0-52Z" fill={a} />
-        <path d="M65 2h37a26 26 0 0 1 0 52H65Z" fill={b} />
-        <rect x="2" y="2" width="126" height="52" rx="26" fill={`url(#g${a})`} />
-      </svg>
-    </motion.div>
-  );
-}
-
-function Tablet({ className }: { className: string }) {
-  return (
-    <motion.div className={`absolute ${className}`} animate={{ rotate: [0, 20, 0] }} transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}>
-      <svg width="80" height="80" viewBox="0 0 80 80" className="drop-shadow-[0_14px_20px_rgba(22,21,20,.15)]">
-        <circle cx="40" cy="40" r="36" fill="#fff" />
-        <path d="M12 40h56" stroke="#dcd2bd" strokeWidth="3" strokeLinecap="round" />
-        <circle cx="40" cy="40" r="36" fill="none" stroke="#e8e0cf" strokeWidth="2" />
-      </svg>
-    </motion.div>
   );
 }

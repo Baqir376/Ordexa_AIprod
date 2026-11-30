@@ -11,8 +11,14 @@ import { PillBurst } from "./PillBurst";
 
 const urdu = (s: string) => /[؀-ۿ]/.test(s);
 
-export function Bill({ r, onNew }: { r: Result; onNew: () => void }) {
-  const [picks, setPicks] = useState<Record<number, number>>({});
+/** the draft bill; the answers (picks) live in the workspace so the match map can set them too */
+export function Bill({ r, onNew, picks, setPicks, onApproved }: {
+  r: Result;
+  onNew: () => void;
+  picks: Record<number, number>;
+  setPicks: (p: Record<number, number>) => void;
+  onApproved?: (total: number) => void;
+}) {
   const [approved, setApproved] = useState(false);
   const [burst, setBurst] = useState<{ at: { x: number; y: number } | null; n: number }>({ at: null, n: 0 });
   const btn = useRef<HTMLButtonElement>(null);
@@ -22,6 +28,7 @@ export function Bill({ r, onNew }: { r: Result; onNew: () => void }) {
   const approve = () => {
     const b = btn.current?.getBoundingClientRect();
     setApproved(true);
+    onApproved?.(total);
     sfx("stamp");
     setBurst({ at: b ? { x: b.left + b.width / 2, y: b.top } : null, n: burst.n + 1 });
   };

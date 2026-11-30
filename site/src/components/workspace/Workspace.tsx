@@ -11,6 +11,7 @@ import { API, checkLive, type Input, type Kind, type Result, runLive, sampleResu
 import { Backdrop } from "./Backdrop";
 import { Bill } from "./Bill";
 import { Composer, type Send } from "./Composer";
+import { MatchMap, type Session, Stats } from "./Insights";
 
 const STEPS: Record<Kind, string[]> = {
   text: ["Message received", "AI reads the order lines", "Matching against the catalogue", "Checking stock, price and safety"],
@@ -25,6 +26,14 @@ export function Workspace() {
   const [run, setRun] = useState<Run | null>(null);
   const [history, setHistory] = useState<Run[]>([]);
   const [guide, setGuide] = useState(false);
+  const [picks, setPicks] = useState<Record<number, number>>({});
+  const [session, setSession] = useState<Session>([]);
+  const [initialText, setInitialText] = useState("");
+  useEffect(() => {
+    // text typed into the landing page's order box arrives as ?text=
+    const t = new URLSearchParams(location.search).get("text");
+    if (t) setInitialText(t.slice(0, 600));
+  }, []);
 
   // find out whether the live server is on; a free server may need up to a minute to wake
   useEffect(() => {
@@ -63,6 +72,7 @@ export function Workspace() {
     sfx("whoosh");
     const r: Run = { id: Date.now(), input: s.input, phase: "running", t0: performance.now() };
     setRun(r);
+    setPicks({});
     try {
       let result: Result;
       if (s.mode === "sample") {
@@ -74,13 +84,14 @@ export function Workspace() {
       const done: Run = { ...r, phase: "done", result };
       setRun(done);
       setHistory((h) => [done, ...h].slice(0, 8));
+      setSession((s) => [...s, { kind: s.length >= 0 ? done.input.kind : "text", lines: result.lines.length, questions: result.questions.length, approved: false, total: 0 }]);
     } catch (e) {
       setRun({ ...r, phase: "error", error: e instanceof TryError ? e.message : "Could not reach the live server. Try a sample, or try again in a minute." });
     }
   }, []);
 
   return (
-    <div className="relative isolate min-h-svh text-ink">
+    <div className="relative isolate min-h-svh font-[family-name:var(--font-jakarta)] text-ink">
       <Backdrop />
       <header className="sticky top-0 z-40 border-b border-white/60 bg-white/35 backdrop-blur-2xl backdrop-saturate-150">
         <div className="mx-auto flex max-w-[1500px] items-center gap-3 px-4 py-3 md:px-6">
@@ -103,9 +114,9 @@ export function Workspace() {
         </div>
       </header>
 
-      <main inert={guide} className="mx-auto grid max-w-[1500px] gap-4 p-3 md:p-6 lg:grid-cols-[minmax(320px,0.9fr)_minmax(320px,1fr)_minmax(380px,1.2fr)]">
+      <main inert={guide} className="mx-auto grid gap-4 max-w-[1500px] gap-4 p-3 md:p-6 lg:grid-cols-[minmax(320px,0.9fr)_minmax(320px,1fr)_minmax(380px,1.2fr)]">
         <Panel n={1} title="Send an order, as a shop" hint="Type it, say it, or snap a photo">
-          <Composer live={status.state === "live"} busy={run?.phase === "running"} onSend={send} />
+          <Composer live={status.state === "live"} busy={run?.phase === "running"} onSend={send} initialText={initialText} />
           {history.length > 0 && (
             <div className="mt-5 border-t border-ink/20 pt-4">
               <div className="mb-2 font-mono text-[10.5px] uppercase tracking-[0.18em] text-ink/75">Your tries</div>
@@ -130,7 +141,13 @@ export function Workspace() {
           <AnimatePresence mode="wait">
             {run?.phase === "done" && run.result ? (
               <motion.div key={run.id} className="h-full" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.5, ease: EASE }}>
-                <Bill r={run.result} onNew={() => setRun(null)} />
+                <Bill
+                  r={run.result}
+                  onNew={() => setRun(null)}
+                  picks={picks}
+                  setPicks={setPicks}
+                  onApproved={(total) => setSession((s) => s.map((x, i) => (i === s.length - 1 ? { ...x, approved: true, total } : x)))}
+                />
               </motion.div>
             ) : (
               <motion.div key="empty" className="flex h-full min-h-[300px] flex-col items-center justify-center gap-3 p-8 text-center text-ink/75" initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
@@ -142,6 +159,16 @@ export function Workspace() {
           </AnimatePresence>
         </Panel>
       </main>
+      <section aria-label="Session insights" className="mx-auto grid max-w-[1500px] gap-4 px-3 pb-6 md:px-6 lg:grid-cols-12">
+        <div className="lg:col-span-5">
+          <Stats session={session} />
+        </div>
+        <div className="lg:col-span-7">
+          <Panel n={4} title="Match map" hint="What the shop said, wired to what Ordexa considered" short>
+            <MatchMap r={run?.phase === "done" ? run.result ?? null : null} picks={picks} setPicks={setPicks} />
+          </Panel>
+        </div>
+      </section>
       <p className="mx-auto max-w-[1500px] px-4 pb-10 text-[12px] text-ink/75 md:px-6">
         {status.state === "live"
           ? `Live: your messages are read by the real Ordexa server against ${status.business ?? "the demo business"}'s catalogue (prices are placeholders). Nothing you send is stored. Text, audio and photos are processed by Groq's AI.`
@@ -156,7 +183,7 @@ export function Workspace() {
  * A frosted-glass panel: blur of the colour clouds behind, a white rim, a soft light that follows the cursor across it,
  * and (while Ordexa is working on it) a slowly turning glow around the border.
  */
-function Panel({ n, title, hint, light, glow, children }: { n: number; title: string; hint: string; light?: boolean; glow?: boolean; children: React.ReactNode }) {
+function Panel({ n, title, hint, light, glow, short, children }: { n: number; title: string; hint: string; light?: boolean; glow?: boolean; short?: boolean; children: React.ReactNode }) {
   const mx = useMotionValue(-500);
   const my = useMotionValue(-500);
   const spot = useMotionTemplate`radial-gradient(420px circle at ${mx}px ${my}px, rgba(255,255,255,.55), transparent 65%)`;
@@ -170,7 +197,7 @@ function Panel({ n, title, hint, light, glow, children }: { n: number; title: st
         mx.set(e.clientX - r.left);
         my.set(e.clientY - r.top);
       }}
-      className="group relative min-h-[440px] min-w-0 rounded-[28px] p-[2px] lg:min-h-[calc(100svh-150px)]"
+      className={cn("group relative min-w-0 rounded-[28px] p-[2px]", short ? "h-full" : "min-h-[440px] lg:min-h-[640px]")}
     >
       {/* border: a quiet white rim, or a turning glow while working */}
       <div className="absolute inset-0 overflow-hidden rounded-[28px] bg-white/70 p-[2px] [mask:linear-gradient(#000_0_0)_content-box_exclude,linear-gradient(#000_0_0)]">

@@ -26,9 +26,9 @@ const EXAMPLES = [
 ];
 const MAX_REC = 60;
 
-export function Composer({ live, busy, onSend }: { live: boolean; busy: boolean; onSend: (s: Send) => void }) {
+export function Composer({ live, busy, onSend, initialText = "" }: { live: boolean; busy: boolean; onSend: (s: Send) => void; initialText?: string }) {
   const [tab, setTab] = useState<Tab>(live ? "type" : "samples");
-  useEffect(() => setTab((t) => (live ? t : "samples")), [live]);
+  useEffect(() => setTab((t) => (live ? (initialText ? "type" : t) : "samples")), [live, initialText]);
   return (
     <div className="flex h-full min-w-0 flex-col">
       <LayoutGroup id="composer-tabs">
@@ -51,7 +51,7 @@ export function Composer({ live, busy, onSend }: { live: boolean; busy: boolean;
             {!live && tab !== "samples" ? (
               <Offline />
             ) : tab === "type" ? (
-              <TypeIt busy={busy} onSend={onSend} />
+              <TypeIt busy={busy} onSend={onSend} initial={initialText} />
             ) : tab === "voice" ? (
               <Record busy={busy} onSend={onSend} />
             ) : tab === "photo" ? (
@@ -92,8 +92,9 @@ function SendButton({ disabled, busy, onClick, children }: { disabled?: boolean;
   );
 }
 
-function TypeIt({ busy, onSend }: { busy: boolean; onSend: (s: Send) => void }) {
-  const [text, setText] = useState("");
+function TypeIt({ busy, onSend, initial }: { busy: boolean; onSend: (s: Send) => void; initial: string }) {
+  const [text, setText] = useState(initial);
+  useEffect(() => void (initial && setText(initial)), [initial]);
   const send = () => text.trim() && onSend({ mode: "live", input: { kind: "text", text: text.trim() }, body: { kind: "text", text: text.trim() } });
   return (
     <div className="flex h-full flex-col gap-3">

@@ -1,7 +1,8 @@
 import { fireEvent, render, screen } from "@testing-library/react";
+import { useState } from "react";
 import { describe, expect, it } from "vitest";
 
-import { billTotal, type Line, sampleResult, SAMPLES } from "./api";
+import { billTotal, type Line, type Result, sampleResult, SAMPLES } from "./api";
 import { Bill } from "./Bill";
 
 describe("samples", () => {
@@ -42,9 +43,14 @@ describe("billTotal", () => {
   });
 });
 
+function Harness({ r }: { r: Result }) {
+  const [picks, setPicks] = useState<Record<number, number>>({});
+  return <Bill r={r} onNew={() => {}} picks={picks} setPicks={setPicks} />;
+}
+
 describe("<Bill>", () => {
   it("blocks approval until every unclear line is answered, then approves", () => {
-    render(<Bill r={sampleResult("text")} onNew={() => {}} />);
+    render(<Harness r={sampleResult("text")} />);
     const approve = screen.getByRole("button", { name: /answer the questions first/i });
     expect(approve).toBeDisabled();
     expect(screen.getByText("1 to answer")).toBeInTheDocument();
@@ -59,12 +65,12 @@ describe("<Bill>", () => {
   });
 
   it("explains when a message has no medicines instead of drafting an empty bill", () => {
-    render(<Bill r={{ ...sampleResult("text"), lines: [] }} onNew={() => {}} />);
+    render(<Harness r={{ ...sampleResult("text"), lines: [] }} />);
     expect(screen.getByText(/No medicines in this message/)).toBeInTheDocument();
   });
 
   it("shows Urdu as the shop wrote it, with what it was read as", () => {
-    render(<Bill r={sampleResult("urdu")} onNew={() => {}} />);
+    render(<Harness r={sampleResult("urdu")} />);
     expect(screen.getByText("Panadol Extra Tablets")).toBeInTheDocument();
     expect(screen.getByText("panadol extra")).toBeInTheDocument();
   });

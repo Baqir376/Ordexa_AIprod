@@ -49,7 +49,7 @@ function Rig({ scroll, lite }: { scroll: ScrollRef; lite: boolean }) {
   const { viewport, pointer } = useThree();
   const parts = useMemo(() => markParts(0.42), []);
   const small = viewport.width < 5;
-  const baseY = small ? -1.6 : -1.72;
+  const baseY = small ? -1.5 : -1.5;
 
   useFrame((state, dt) => {
     const t = state.clock.elapsedTime;
@@ -89,7 +89,7 @@ function Rig({ scroll, lite }: { scroll: ScrollRef; lite: boolean }) {
         <Orbiters scroll={scroll} small={small} lite={lite} />
       </group>
       <BillOut scroll={scroll} small={small} />
-      <ContactShadows position={[0, small ? -2.25 : -2.3, 0]} opacity={0.35} scale={9} blur={2.6} far={3} resolution={lite ? 256 : 512} color="#161514" />
+      <ContactShadows position={[0, small ? -2.25 : -2.3, 0]} opacity={0.7} scale={9} blur={2.4} far={3} resolution={lite ? 256 : 512} color="#000000" />
     </>
   );
 }

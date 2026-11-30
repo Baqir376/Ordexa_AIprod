@@ -5,7 +5,6 @@ import { useEffect, useRef, useState } from "react";
 
 import { asset, cn, EASE } from "@/lib";
 
-import { Floaters } from "./Floaters";
 import { sfx } from "./Sound";
 
 type Msg = { t: "text" | "urdu" | "voice" | "photo"; s?: string; d?: string; shop: string; lines: number };
@@ -55,7 +54,6 @@ function Bubble({ m }: { m: Msg }) {
 export function Problem() {
   return (
     <section id="problem" className="relative isolate overflow-hidden bg-paper py-24 md:py-32">
-      <Floaters set="warm" className="-z-10" />
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Kicker tone="light">The problem</Kicker>
         <Reveal>

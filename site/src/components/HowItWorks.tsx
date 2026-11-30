@@ -5,7 +5,6 @@ import { useEffect, useRef, useState } from "react";
 
 import { asset, cn, EASE } from "@/lib";
 
-import { Floaters } from "./Floaters";
 import { Kicker } from "./Problem";
 
 const STEPS = [
@@ -41,7 +40,6 @@ export function HowItWorks() {
 
   return (
     <section id="how" ref={ref} className="relative isolate border-t-2 border-ink bg-paper-2 text-ink">
-      <Floaters set="cool" className="-z-10" />
       <div className="mx-auto max-w-7xl px-5 pt-24 md:px-8 md:pt-32">
         <Kicker tone="light">How it works</Kicker>
         <h2 className="display max-w-3xl text-balance text-[clamp(2.3rem,5.4vw,4.4rem)] font-extrabold leading-[0.95]">

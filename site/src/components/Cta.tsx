@@ -6,7 +6,6 @@ import { useEffect, useRef, useState } from "react";
 
 import { asset } from "@/lib";
 
-import { Floaters } from "./Floaters";
 import { Magnetic } from "./Hero";
 import { Kicker } from "./Problem";
 
@@ -22,7 +21,6 @@ export function WorkspaceCta() {
   const glare = useMotionTemplate`radial-gradient(600px circle at ${gx}% ${gy}%, rgba(255,255,255,.10), transparent 60%)`;
   return (
     <section id="try" className="relative isolate overflow-hidden border-y-2 border-ink bg-turmeric py-24 text-ink md:py-36">
-      <Floaters set="cool" className="-z-10" />
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 md:px-8 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
           <Kicker tone="ink">Your turn</Kicker>

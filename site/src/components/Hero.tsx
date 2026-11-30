@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useMotionValueEvent, useScroll, useSpring, useTransform } from "motion/react";
+import { motion, useMotionTemplate, useMotionValue, useMotionValueEvent, useScroll, useSpring, useTransform } from "motion/react";
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 
@@ -42,6 +42,9 @@ export function Hero() {
   const outro = useTransform(progress, [0.55, 0.75], [0, 1]);
   const outroY = useTransform(progress, [0.55, 0.75], [40, 0]);
 
+  const sx = useMotionValue(-999);
+  const sy = useMotionValue(-999);
+  const lamp = useMotionTemplate`radial-gradient(500px circle at ${sx}px ${sy}px, rgba(241,178,26,.09), transparent 70%)`;
   const [can3d, setCan3d] = useState<boolean | null>(null);
   const [lite, setLite] = useState(false);
   const [active, setActive] = useState(true);
@@ -71,7 +74,29 @@ export function Hero() {
   return (
     <>
       <section id="top" ref={ref} className="relative h-[240svh]">
-        <div className="ledger sticky top-0 h-svh overflow-hidden">
+        <div
+          className="sticky top-0 h-svh overflow-hidden bg-[#0f0e0d] text-paper"
+          onPointerMove={(e) => {
+            sx.set(e.clientX);
+            sy.set(e.clientY);
+          }}
+        >
+          {/* a still colour mesh: pharmacy green from below, a warm counter lamp from above. Nothing drifts. */}
+          <div
+            aria-hidden
+            className="pointer-events-none absolute inset-0"
+            style={{
+              background:
+                "radial-gradient(70% 55% at 50% 105%, rgba(14,90,58,.75), transparent 70%), radial-gradient(45% 40% at 82% 8%, rgba(241,178,26,.22), transparent 70%), radial-gradient(35% 35% at 10% 20%, rgba(226,64,43,.14), transparent 70%)",
+            }}
+          />
+          <div
+            aria-hidden
+            className="pointer-events-none absolute inset-0 opacity-[0.07]"
+            style={{ backgroundImage: "linear-gradient(#f3eee3 1px, transparent 1px), linear-gradient(90deg, #f3eee3 1px, transparent 1px)", backgroundSize: "64px 64px", maskImage: "radial-gradient(ellipse 70% 60% at 50% 40%, #000 20%, transparent 75%)" }}
+          />
+          {/* the only light that moves is the one you hold: it follows the pointer */}
+          <motion.div aria-hidden className="pointer-events-none absolute inset-0" style={{ background: lamp }} />
           {/* soft stage light behind the glass */}
           <motion.div
             className="absolute inset-0"
@@ -83,7 +108,7 @@ export function Hero() {
               <HeroScene scroll={scroll} active={active} lite={lite} />
             ) : can3d === false ? (
               <div className="flex h-full items-end justify-center pb-[12svh]">
-                <Mark className="h-56 w-56 text-bottle" />
+                <Mark className="h-56 w-56 text-paper" />
               </div>
             ) : null}
           </motion.div>
@@ -93,22 +118,22 @@ export function Hero() {
             className="pointer-events-none relative z-20 mx-auto flex max-w-5xl flex-col items-center px-5 pt-[13svh] text-center md:pt-[14svh]"
           >
             <motion.div
-              className="mb-6 inline-flex items-center gap-2 rounded-full border-2 border-ink bg-white py-1 pl-1 pr-3.5 text-[13px] font-medium text-ink shadow-[2px_2px_0_0_#161514]"
+              className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] py-1 pl-1 pr-3.5 text-[13px] font-medium text-paper backdrop-blur"
               initial={{ opacity: 0, y: 12 }}
               animate={ready ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, ease: EASE }}
             >
-              <span className="rounded-full bg-bottle px-2 py-0.5 text-[11px] font-bold text-paper">AI order desk + ERP</span>
+              <span className="rounded-full bg-turmeric px-2 py-0.5 text-[11px] font-bold text-ink">AI order desk + ERP</span>
               <span className="whitespace-nowrap">for Pakistan&apos;s medicine distributors</span>
             </motion.div>
             <h1 className="display text-[clamp(2.5rem,8.2vw,7rem)] font-extrabold leading-[0.92]">
               <span className="block">{LINE1.map((w, i) => word(w, i, 0.1))}</span>
               <span className="block">
                 {LINE2.map((w, i) => (
-                  <span key={w} className={i === 0 ? "serif-i relative pr-[0.08em] text-bottle" : undefined}>
+                  <span key={w} className={i === 0 ? "serif-i relative pr-[0.08em] text-turmeric" : undefined}>
                     {word(w, i, 0.35)}
                     {i === 0 && (
-                      <svg viewBox="0 0 300 20" preserveAspectRatio="none" className="absolute -bottom-[0.02em] left-0 h-[0.16em] w-[90%] text-turmeric" aria-hidden>
+                      <svg viewBox="0 0 300 20" preserveAspectRatio="none" className="absolute -bottom-[0.02em] left-0 h-[0.16em] w-[90%] text-rx" aria-hidden>
                         <motion.path
                           d="M2 14 C 80 4, 200 4, 298 10" fill="none" stroke="currentColor" strokeWidth="9" strokeLinecap="round"
                           initial={{ pathLength: 0 }}
@@ -122,7 +147,7 @@ export function Hero() {
               </span>
             </h1>
             <motion.p
-              className="mt-6 max-w-xl text-pretty text-[16px] leading-relaxed text-ink/70 md:text-[18px]"
+              className="mt-6 max-w-xl text-pretty text-[16px] leading-relaxed text-paper/75 md:text-[18px]"
               initial={{ opacity: 0, y: 16, filter: "blur(6px)" }}
               animate={ready ? { opacity: 1, y: 0, filter: "blur(0px)" } : {}}
               transition={{ duration: 0.8, ease: EASE, delay: 0.7 }}
@@ -150,11 +175,11 @@ export function Hero() {
             style={{ opacity: outro, y: outroY }}
             className="pointer-events-none absolute inset-x-0 top-[14svh] z-10 px-5 text-center"
           >
-            <div className="font-mono text-[12px] font-semibold uppercase tracking-[0.22em] text-rx">Read · matched · asked · approved</div>
+            <div className="font-mono text-[12px] font-semibold uppercase tracking-[0.22em] text-turmeric">Read · matched · asked · approved</div>
             <div className="display mt-3 text-[clamp(2.2rem,6vw,5rem)] font-extrabold leading-[0.95]">
               Every order, one bill.
               <br />
-              <span className="serif-i font-normal text-bottle">Nothing typed by hand.</span>
+              <span className="serif-i font-normal text-turmeric">Nothing typed by hand.</span>
             </div>
           </motion.div>
 
@@ -198,12 +223,12 @@ function ScrollHint({ ready, progress }: { ready: boolean; progress: ReturnType<
         initial={{ opacity: 0 }}
         animate={ready ? { opacity: 1 } : {}}
         transition={{ delay: 1.6 }}
-        className="flex flex-col items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-ink/75"
+        className="flex flex-col items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-paper/70"
       >
         scroll
-        <span className="relative h-9 w-[2px] overflow-hidden bg-ink/10">
+        <span className="relative h-9 w-[2px] overflow-hidden bg-white/15">
           <motion.span
-            className="absolute inset-x-0 top-0 h-3 bg-rx"
+            className="absolute inset-x-0 top-0 h-3 bg-turmeric"
             animate={{ y: [-12, 36] }}
             transition={{ duration: 1.4, repeat: Infinity, ease: "easeInOut" }}
           />

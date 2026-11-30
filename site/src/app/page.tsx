@@ -8,6 +8,7 @@ import { LaptopScrub } from "@/components/LaptopScrub";
 import { Problem, Ticker } from "@/components/Problem";
 import { ScrollRail } from "@/components/ScrollRail";
 import { Bento, Download, Evidence, Footer, Safety } from "@/components/Sections";
+import { PlayMatcher, ScrollWords } from "@/components/Signature";
 import { SoundEngine } from "@/components/Sound";
 
 export default function Home() {
@@ -20,8 +21,10 @@ export default function Home() {
       <ScrollRail />
       <main>
         <Hero />
+        <ScrollWords />
         <Ticker />
         <Problem />
+        <PlayMatcher />
         <HowItWorks />
         <LaptopScrub />
         <WorkspaceCta />
