@@ -154,7 +154,7 @@ function OfflineDemo() {
             className="flex justify-between rounded-lg bg-paper-2 px-3 py-1.5"
           >
             <span>T1-00018{i + 1}</span>
-            <span className={cn(i < 4 - queued && online ? "text-wa" : "text-paper/80")}>{i < 4 - queued && online ? "synced ✓" : "queued"}</span>
+            <span className={cn(i < 4 - queued && online ? "font-semibold text-bottle" : "text-ink/60")}>{i < 4 - queued && online ? "synced ✓" : "queued"}</span>
           </motion.div>
         ))}
       </div>
@@ -377,15 +377,15 @@ export function Download() {
   return (
     <section id="download" className="relative isolate overflow-hidden py-24 md:py-32">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
-        <div className="relative overflow-hidden rounded-[32px] bg-[#0f0f0e] p-6 text-white shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] md:p-12">
-          <Mark className="pointer-events-none absolute -right-20 -top-16 h-96 w-96 text-white/[0.05]" />
-          <Kicker tone="paper">Use it yourself</Kicker>
+        <div className="relative overflow-hidden rounded-[32px] border border-black/10 bg-white p-6 text-ink shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] md:p-12">
+          <Mark className="pointer-events-none absolute -right-20 -top-16 h-96 w-96 text-black/[0.03]" />
+          <Kicker tone="light">Use it yourself</Kicker>
           <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr]">
             <div>
               <h2 className="display text-balance text-[clamp(2.3rem,5vw,4rem)] font-semibold leading-[1.02]">
                 The whole system, <span className="serif-i text-bottle">on your Windows laptop.</span>
               </h2>
-              <p className="mt-5 max-w-lg text-[16px] leading-relaxed text-paper/80">
+              <p className="mt-5 max-w-lg text-[16px] leading-relaxed text-ink/70">
                 One installer carries the app, its own database and the Ordexa server. No cloud account, no setup: open it,
                 press Activate, and the demo business with 852 medicines and five shops is ready.
               </p>
@@ -395,7 +395,7 @@ export function Download() {
                 </Magnetic>
                 <Magnetic href={asset("samples/ordexa-sample-inputs.zip")}>Sample inputs (.zip)</Magnetic>
               </div>
-              <p className="mt-4 text-[13px] text-paper/80">Windows 10/11, 64-bit · about 220 MB · unsigned build: choose More info → Run anyway.</p>
+              <p className="mt-4 text-[13px] text-ink/70">Windows 10/11, 64-bit · about 220 MB · unsigned build: choose More info → Run anyway.</p>
             </div>
             <div className="space-y-3">
               <div className="grid gap-3 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3">
@@ -413,7 +413,7 @@ export function Download() {
                   playsInline
                 />
               </div>
-              <div className="text-[13px] text-paper/80">The 2-minute product demo: a shop orders, the AI drafts, a person approves.</div>
+              <div className="text-[13px] text-ink/70">The 2-minute product demo: a shop orders, the AI drafts, a person approves.</div>
             </div>
           </div>
         </div>
@@ -429,27 +429,27 @@ export function Footer() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end end"] });
   const y = useTransform(scrollYProgress, [0, 1], ["60%", "0%"]);
   return (
-    <footer ref={ref} className="relative overflow-hidden bg-ink pt-16 text-paper">
+    <footer ref={ref} className="relative overflow-hidden border-t border-black/10 bg-paper-2 pt-16 text-ink">
       <div className="mx-auto flex max-w-7xl flex-wrap justify-between gap-8 px-5 md:px-8">
         <div className="max-w-xs">
           <div className="flex items-center gap-2 font-semibold">
-            <Mark className="h-6 w-6" /> Ordexa
+            <Mark className="h-6 w-6 text-ink" /> Ordexa
           </div>
-          <p className="mt-3 text-sm leading-relaxed text-paper/80">
+          <p className="mt-3 text-sm leading-relaxed text-ink/70">
             AI order desk and ERP for Pakistan&apos;s medicine distributors. Made in Pakistan, for its medicine trade.
           </p>
         </div>
-        <div className="grid grid-cols-2 gap-x-14 gap-y-2 text-sm text-paper/80">
-          <a href="#how" className="hover:text-paper">How it works</a>
-          <a href={REPO} className="hover:text-paper">Source on GitHub</a>
-          <a href="#try" className="hover:text-paper">Try it</a>
-          <a href={`${REPO}/blob/main/docs/adr/0007-ai-guardrails.md`} className="hover:text-paper">AI guardrails</a>
-          <a href="#evidence" className="hover:text-paper">Evidence</a>
-          <a href={DOWNLOAD} className="hover:text-paper">Download</a>
+        <div className="grid grid-cols-2 gap-x-14 gap-y-2 text-sm text-ink/70">
+          <a href="#how" className="hover:text-ink">How it works</a>
+          <a href={REPO} className="hover:text-ink">Source on GitHub</a>
+          <a href="#try" className="hover:text-ink">Try it</a>
+          <a href={`${REPO}/blob/main/docs/adr/0007-ai-guardrails.md`} className="hover:text-ink">AI guardrails</a>
+          <a href="#evidence" className="hover:text-ink">Evidence</a>
+          <a href={DOWNLOAD} className="hover:text-ink">Download</a>
         </div>
       </div>
       <div className="mt-16 overflow-hidden" aria-hidden>
-        <motion.div style={{ y }} className="select-none whitespace-nowrap text-center text-[clamp(5rem,22vw,22rem)] font-semibold leading-[0.8] tracking-[-0.06em] text-white/[0.07]">
+        <motion.div style={{ y }} className="select-none whitespace-nowrap text-center text-[clamp(5rem,22vw,22rem)] font-semibold leading-[0.8] tracking-[-0.06em] text-black/[0.05]">
           ORDEXA
         </motion.div>
       </div>

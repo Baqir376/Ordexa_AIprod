@@ -67,24 +67,24 @@ export function WorkspaceCta() {
         >
           <motion.a href={asset("app/")} style={{ rotateX: rx, rotateY: ry }} className="relative block [transform-style:preserve-3d]">
             <span className="sr-only">Open the workspace</span>
-            <div aria-hidden className="grid grid-cols-[0.9fr_1fr_1.2fr] gap-3 rounded-[28px] border border-black/10 bg-ink p-3 text-paper shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)]">
-              <div className="space-y-2 rounded-2xl bg-ink-3 p-3 [transform:translateZ(40px)]">
+            <div aria-hidden className="grid grid-cols-[0.9fr_1fr_1.2fr] gap-3 rounded-[28px] border border-black/10 bg-paper-2 p-3 text-ink shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)]">
+              <div className="space-y-2 rounded-2xl bg-white p-3 [transform:translateZ(40px)]">
                 <div className="h-2 w-16 rounded bg-white/20" />
                 <div className="rounded-xl bg-wa-out text-ink p-2 text-[10px] leading-snug">bhai 10 dabbe Augmentin 625 aur 5 patte Risek 20mg…</div>
                 <div className="flex items-center gap-1.5 rounded-xl bg-wa-out text-ink p-2">
                   <span className="h-4 w-4 rounded-full bg-wa" />
                   <span className="flex h-3 flex-1 items-center gap-[2px]">
                     {Array.from({ length: 14 }, (_, i) => (
-                      <span key={i} className="w-[2px] rounded bg-white/60" style={{ height: `${30 + ((i * 41) % 70)}%` }} />
+                      <span key={i} className="w-[2px] rounded bg-ink/40" style={{ height: `${30 + ((i * 41) % 70)}%` }} />
                     ))}
                   </span>
                 </div>
                 <div className="mx-auto mt-3 grid h-10 w-10 place-items-center rounded-full bg-wa text-ink">●</div>
               </div>
-              <div className="space-y-2 rounded-2xl bg-ink-3 p-3 [transform:translateZ(70px)]">
+              <div className="space-y-2 rounded-2xl bg-white p-3 [transform:translateZ(70px)]">
                 {["Voice note received", "Cleaning street noise", "Speech to text", "Reading the lines", "Matching"].map((s, i) => (
                   <div key={s} className="flex items-center gap-1.5 text-[9.5px]">
-                    <span className={`h-3 w-3 rounded-full ${i < 4 ? "bg-wa" : "border border-white/40"}`} />
+                    <span className={`h-3 w-3 rounded-full ${i < 4 ? "bg-wa" : "border border-black/30"}`} />
                     {s}
                   </div>
                 ))}
