@@ -37,18 +37,18 @@ export function HowItWorks() {
   const beam = useSpring(scrollYProgress, { stiffness: 120, damping: 30 });
 
   return (
-    <section id="how" ref={ref} className="relative bg-paper text-ink">
+    <section id="how" ref={ref} className="relative border-t-2 border-ink bg-paper-2 text-ink">
       <div className="mx-auto max-w-7xl px-5 pt-24 md:px-8 md:pt-32">
         <Kicker tone="light">How it works</Kicker>
-        <h2 className="max-w-3xl text-balance text-[clamp(2rem,5vw,4rem)] font-semibold leading-[1.02] tracking-[-0.04em]">
-          From a noisy voice note to an approved bill.
+        <h2 className="display max-w-3xl text-balance text-[clamp(2.3rem,5.4vw,4.4rem)] font-extrabold leading-[0.95]">
+          From a noisy voice note <span className="serif-i font-normal text-bottle">to an approved bill.</span>
         </h2>
       </div>
       <div className="mx-auto grid max-w-7xl gap-10 px-5 pb-24 md:px-8 lg:grid-cols-[1fr_1.1fr] lg:pb-40">
         <div className="relative min-w-0 pl-10 md:pl-14">
           {/* tracing beam */}
           <div className="absolute bottom-0 left-3 top-0 w-px bg-ink/10 md:left-5">
-            <motion.div className="absolute inset-x-0 top-0 h-full origin-top bg-gradient-to-b from-green via-marigold to-indigo" style={{ scaleY: beam }} />
+            <motion.div className="absolute inset-x-0 top-0 h-full origin-top bg-gradient-to-b from-wa via-turmeric to-bottle" style={{ scaleY: beam }} />
           </div>
           {STEPS.map((s, i) => (
             <StepBlock key={s.n} i={i} step={s} active={active === i} onActive={() => setActive(i)} />
@@ -75,20 +75,20 @@ function StepBlock({ i, step, active, onActive }: { i: number; step: (typeof STE
       <motion.span
         className={cn(
           "absolute -left-[30px] grid h-5 w-5 place-items-center rounded-full border-2 transition-colors duration-500 md:-left-[46px]",
-          active ? "border-ink bg-marigold" : "border-ink/20 bg-paper",
+          active ? "border-ink bg-turmeric" : "border-ink/20 bg-paper",
         )}
         animate={{ scale: active ? 1.15 : 1 }}
       />
-      <div className={cn("font-mono text-sm transition-colors duration-500", active ? "text-ink" : "text-ink/35")}>{step.n}</div>
+      <div className={cn("font-mono text-sm transition-colors duration-500", active ? "text-ink" : "text-ink/75")}>{step.n}</div>
       <h3
         className={cn(
           "mt-2 max-w-md text-balance text-2xl font-semibold leading-tight tracking-tight transition-colors duration-500 md:text-[2rem]",
-          active ? "text-ink" : "text-ink/35",
+          active ? "text-ink" : "text-ink/75",
         )}
       >
         {step.title}
       </h3>
-      <p className={cn("mt-4 max-w-md text-[16.5px] leading-relaxed transition-colors duration-500", active ? "text-ink/70" : "text-ink/30")}>
+      <p className={cn("mt-4 max-w-md text-[16.5px] leading-relaxed transition-colors duration-500", active ? "text-ink/70" : "text-ink/70")}>
         {step.body}
       </p>
       <div className="mt-8 min-w-0 lg:hidden">
@@ -102,7 +102,7 @@ function StepBlock({ i, step, active, onActive }: { i: number; step: (typeof STE
 
 function Stage({ active }: { active: number }) {
   return (
-    <div className="relative h-full overflow-hidden rounded-[28px] bg-ink p-6 text-paper shadow-[0_40px_80px_-30px_rgba(15,16,22,.6)] md:p-8">
+    <div className="relative h-full overflow-hidden rounded-[28px] border-2 border-ink bg-ink p-6 text-paper shadow-[8px_8px_0_0_#0e5a3a] md:p-8">
       <div
         className="pointer-events-none absolute inset-0 opacity-60"
         style={{ backgroundImage: "radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px)", backgroundSize: "18px 18px" }}
@@ -138,16 +138,16 @@ function Arrive() {
   ];
   return (
     <div>
-      <div className="mb-4 font-mono text-xs uppercase tracking-[0.2em] text-paper/40">WhatsApp orders · today</div>
+      <div className="mb-4 font-mono text-xs uppercase tracking-[0.2em] text-paper/80">WhatsApp orders · today</div>
       <div className="space-y-2.5">
         {rows.map(([shop, text, kind, n], i) => (
           <motion.div key={shop} {...item(i)} className="flex items-center gap-3 rounded-2xl border border-white/[0.07] bg-ink-2 p-3.5">
-            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-teal text-xs font-bold">{shop.split(" ").map((w) => w[0]).slice(0, 2).join("")}</span>
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-bottle text-xs font-bold">{shop.split(" ").map((w) => w[0]).slice(0, 2).join("")}</span>
             <div className="min-w-0 flex-1">
               <div className="text-sm font-semibold">{shop}</div>
-              <div className={cn("truncate text-[13px] text-paper/55", kind === "urdu" && "urdu text-right text-[13px] leading-[2]")}>{text}</div>
+              <div className={cn("truncate text-[13px] text-paper/80", kind === "urdu" && "urdu text-right text-[13px] leading-[2]")}>{text}</div>
             </div>
-            <span className="grid h-5 min-w-5 place-items-center rounded-full bg-green px-1.5 text-[11px] font-bold text-ink">{n}</span>
+            <span className="grid h-5 min-w-5 place-items-center rounded-full bg-wa px-1.5 text-[11px] font-bold text-ink">{n}</span>
           </motion.div>
         ))}
       </div>
@@ -163,30 +163,30 @@ function Read() {
   ] as const;
   return (
     <div>
-      <div className="flex items-center gap-3 rounded-2xl bg-[#005c4b] p-3">
-        <span className="grid h-8 w-8 place-items-center rounded-full bg-green text-ink">▶</span>
+      <div className="flex items-center gap-3 rounded-2xl bg-wa-out text-ink p-3">
+        <span className="grid h-8 w-8 place-items-center rounded-full bg-wa text-ink">▶</span>
         <Wave />
         <span className="font-mono text-[11px] text-white/60">street noise</span>
       </div>
       <motion.div {...item(1)} className="mt-4 rounded-2xl border border-white/10 bg-ink-2 p-4">
-        <div className="mb-1 font-mono text-[11px] uppercase tracking-[0.18em] text-paper/40">Ordexa heard</div>
+        <div className="mb-1 font-mono text-[11px] uppercase tracking-[0.18em] text-paper/80">Ordexa heard</div>
         <div className="text-[17px]">“glue ko phage 30 box, concord 10 box aur lowprint 7 box chahie”</div>
       </motion.div>
       <div className="mt-4 space-y-2">
         {map.map(([heard, prod, score, qty, ok], i) => (
           <motion.div key={heard} {...item(i + 2)} className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1.4fr)] items-center gap-2 text-[13px] md:gap-3 md:text-[13.5px]">
-            <span className="truncate rounded-lg bg-marigold/15 px-2.5 py-1.5 font-mono text-marigold">{heard}</span>
+            <span className="truncate rounded-lg bg-turmeric/15 px-2.5 py-1.5 font-mono text-turmeric">{heard}</span>
             <motion.span
-              className="text-paper/40"
+              className="text-paper/80"
               initial={{ scaleX: 0 }}
               animate={{ scaleX: 1 }}
               transition={{ delay: 0.6 + i * 0.12, duration: 0.4 }}
             >
               ⟶
             </motion.span>
-            <span className={cn("flex items-center justify-between gap-2 rounded-lg px-2.5 py-1.5", ok ? "bg-green/15" : "bg-white/5")}>
+            <span className={cn("flex items-center justify-between gap-2 rounded-lg px-2.5 py-1.5", ok ? "bg-wa/15" : "bg-white/5")}>
               <span className="truncate font-medium">{prod}</span>
-              <span className="font-mono text-[11px] text-paper/50">{score}</span>
+              <span className="font-mono text-[11px] text-paper/80">{score}</span>
             </span>
           </motion.div>
         ))}
@@ -218,11 +218,11 @@ function Ask() {
     return () => clearTimeout(t);
   }, []);
   return (
-    <div className="mx-auto w-full max-w-sm overflow-hidden rounded-[24px] border border-white/10 bg-[#0b141a]">
-      <div className="bg-teal px-4 py-2.5 text-sm font-semibold">City Care Pharmacy</div>
+    <div className="mx-auto w-full max-w-sm overflow-hidden rounded-[24px] border border-white/10 bg-wa-chat">
+      <div className="bg-wa-deep px-4 py-2.5 text-sm font-semibold">City Care Pharmacy</div>
       <div className="flex flex-col gap-2 p-3 text-[13px]">
-        <motion.div {...item(0)} className="self-start rounded-xl rounded-tl-sm bg-[#202c33] px-3 py-2">
-          <span className="font-medium text-green">Ordexa</span>
+        <motion.div {...item(0)} className="self-start rounded-xl rounded-tl-sm bg-white text-ink px-3 py-2">
+          <span className="font-medium text-wa">Ordexa</span>
           <br />
           &apos;concord (conc)&apos; mein se konsa chahiye? Number likh dein:
           <span className="mt-1 block font-mono text-[12px] text-white/75">
@@ -234,7 +234,7 @@ function Ask() {
         <AnimatePresence>
           {picked && (
             <motion.div
-              className="self-end rounded-xl rounded-tr-sm bg-[#005c4b] px-3 py-2"
+              className="self-end rounded-xl rounded-tr-sm bg-wa-out text-ink px-3 py-2"
               initial={{ opacity: 0, y: 12, scale: 0.9 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{ type: "spring", stiffness: 400, damping: 25 }}
@@ -249,7 +249,7 @@ function Ask() {
           transition={{ delay: 0.5 }}
         >
           <span className="font-mono text-[12px]">{picked ? "CONCOR 5MG TAB · 10 box" : "concord · 10 box"}</span>
-          <span className={cn("rounded-full px-2 py-0.5 text-[10px] font-bold uppercase", picked ? "bg-teal text-white" : "bg-marigold/40 text-[#7a5300]")}>
+          <span className={cn("rounded-full px-2 py-0.5 text-[10px] font-bold uppercase", picked ? "bg-bottle text-white" : "bg-turmeric/40 text-[#7a5300]")}>
             {picked ? "resolved" : "asking"}
           </span>
         </motion.div>
@@ -278,9 +278,9 @@ function Approve() {
             transition={{ delay: 0.3 + i * 0.18, type: "spring", stiffness: 300, damping: 24 }}
             className="flex items-center gap-3 rounded-xl border border-white/10 bg-ink-2/90 px-3.5 py-2.5 text-[13px] backdrop-blur-md"
           >
-            <span className="w-20 font-mono text-[11px] uppercase tracking-wider text-marigold">{k}</span>
+            <span className="w-20 font-mono text-[11px] uppercase tracking-wider text-turmeric">{k}</span>
             <span>{v}</span>
-            <span className="ml-auto text-green">✓</span>
+            <span className="ml-auto text-wa">✓</span>
           </motion.div>
         ))}
       </div>

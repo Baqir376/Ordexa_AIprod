@@ -1,7 +1,17 @@
 import demo from "@/data/demo.json";
 
-/** The live Ordexa server (Render). Empty = the workspace runs in sample mode only. */
-export const API = (process.env.NEXT_PUBLIC_API_URL ?? "").replace(/\/$/, "");
+/**
+ * The live Ordexa server (Render). Empty = the workspace runs in sample mode only.
+ * Tests on this PC can point it elsewhere with ?api=… (localhost pages only, so a link can never redirect the public site).
+ */
+function apiBase(): string {
+  if (typeof window !== "undefined" && ["localhost", "127.0.0.1"].includes(location.hostname)) {
+    const q = new URLSearchParams(location.search).get("api");
+    if (q) return q.replace(/\/$/, "");
+  }
+  return (process.env.NEXT_PUBLIC_API_URL ?? "").replace(/\/$/, "");
+}
+export const API = apiBase();
 
 export type Option = { name: string; score: number; price: number | null };
 export type Line = {
@@ -60,6 +70,18 @@ export async function runLive(body: { kind: "text" | "image" | "audio"; text?: s
     lines: j.lines ?? [],
     elapsedMs: j.elapsed_ms,
   };
+}
+
+/** what the bill adds up to, given the shop's / staff's picks for unclear lines (unanswered lines count as 0) */
+export function billTotal(lines: Line[], picks: Record<number, number>): { total: number; open: number } {
+  let total = 0;
+  let open = 0;
+  lines.forEach((l, i) => {
+    const c = l.ambiguous ? (picks[i] !== undefined ? l.options[picks[i]] : null) : l.product ? { price: l.price } : null;
+    if (!c) open++;
+    else total += (c.price ?? 0) * l.qty;
+  });
+  return { total, open };
 }
 
 export function sampleResult(id: string): Result {

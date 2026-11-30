@@ -51,14 +51,14 @@ export function HeroMachine({ start }: { start: boolean }) {
 
       {/* ---------- WhatsApp phone ---------- */}
       <motion.div
-        className="absolute left-0 top-0 w-[82%] overflow-hidden rounded-[28px] sm:left-[3%] sm:w-[40%] border border-white/10 bg-[#0b141a] shadow-[0_40px_80px_-20px_rgba(0,0,0,.7)]"
+        className="absolute left-0 top-0 w-[82%] overflow-hidden rounded-[28px] border-2 border-ink bg-wa-chat shadow-[6px_6px_0_0_#161514] sm:left-[3%] sm:w-[40%]"
         initial={{ opacity: 0, y: 40, rotateY: 14 }}
         animate={start ? { opacity: 1, y: 0, rotateY: 6 } : {}}
         transition={{ duration: 1.1, ease: EASE, delay: 0.2 }}
         style={{ transformPerspective: 1200 }}
       >
-        <div className="flex items-center gap-2.5 bg-teal px-3.5 py-2.5">
-          <div className="grid h-7 w-7 place-items-center rounded-full bg-paper/90 text-[11px] font-bold text-teal">SP</div>
+        <div className="flex items-center gap-2.5 border-b-2 border-ink bg-wa-deep px-3.5 py-2.5 text-white">
+          <div className="grid h-7 w-7 place-items-center rounded-full bg-turmeric text-[11px] font-bold text-ink">SP</div>
           <div className="leading-tight">
             <div className="text-[12.5px] font-semibold">Shifa Pharmacy</div>
             <div className="text-[10px] text-white/70">{at("ask") && !at("reply") ? "Ordexa is typing…" : "shop 102 · online"}</div>
@@ -66,21 +66,21 @@ export function HeroMachine({ start }: { start: boolean }) {
         </div>
         <div
           className="flex h-[400px] flex-col justify-end gap-2 p-3 text-[12px] leading-snug md:h-[470px] md:text-[13px]"
-          style={{ backgroundImage: "radial-gradient(rgba(255,255,255,.035) 1px, transparent 1px)", backgroundSize: "14px 14px" }}
+          style={{ backgroundImage: "radial-gradient(rgba(22,21,20,.06) 1px, transparent 1px)", backgroundSize: "14px 14px" }}
         >
           <AnimatePresence mode="popLayout">
             {typed > 0 && (
               <Bubble key={`m${loop}`} side="out">
                 <Highlighted text={MSG.slice(0, typed)} on={at("read")} />
-                {typed < MSG.length && <span className="ml-0.5 inline-block h-3 w-[2px] translate-y-0.5 animate-blink bg-green" />}
+                {typed < MSG.length && <span className="ml-0.5 inline-block h-3 w-[2px] translate-y-0.5 animate-blink bg-wa-deep" />}
               </Bubble>
             )}
             {at("ask") && (
               <Bubble key={`q${loop}`} side="in">
-                <span className="font-medium text-green">Ordexa</span>
+                <span className="font-bold text-wa-deep">Ordexa</span>
                 <br />
                 &apos;Risek 20mg&apos; mein se konsa chahiye? Number likh dein:
-                <span className="mt-1 block font-mono text-[10.5px] text-white/75">
+                <span className="mt-1 block font-mono text-[10.5px] text-ink/70">
                   1) RISEK SACHET 20MG
                   <br />
                   2) Risek 20mg Capsules
@@ -99,10 +99,10 @@ export function HeroMachine({ start }: { start: boolean }) {
             {at("stamp") && (
               <Bubble key={`p${loop}`} side="in">
                 <span className="flex items-center gap-2">
-                  <span className="grid h-8 w-7 place-items-center rounded bg-coral text-[8px] font-bold">PDF</span>
+                  <span className="grid h-8 w-7 place-items-center rounded bg-rx text-[8px] font-bold text-white">PDF</span>
                   <span>
                     Bill W-000001.pdf
-                    <span className="block text-[10px] text-white/60">Rs 9,900 · 3 items</span>
+                    <span className="block text-[10px] text-ink/75">Rs 9,900 · 3 items</span>
                   </span>
                 </span>
               </Bubble>
@@ -113,7 +113,7 @@ export function HeroMachine({ start }: { start: boolean }) {
 
       {/* ---------- Draft bill in Ordexa ---------- */}
       <motion.div
-        className="absolute bottom-0 right-0 w-[88%] rounded-2xl border sm:bottom-auto sm:right-[3%] sm:top-[14%] sm:w-[47%] border-white/10 bg-paper p-4 text-ink shadow-[0_50px_100px_-20px_rgba(0,0,0,.8)] md:p-5"
+        className="absolute bottom-0 right-0 w-[88%] rounded-2xl border-2 border-ink bg-white p-4 text-ink shadow-[6px_6px_0_0_#161514] sm:bottom-auto sm:right-[3%] sm:top-[14%] sm:w-[47%] md:p-5"
         initial={{ opacity: 0, y: 60, rotateY: -12 }}
         animate={start ? { opacity: 1, y: 0, rotateY: -5 } : {}}
         transition={{ duration: 1.1, ease: EASE, delay: 0.35 }}
@@ -121,7 +121,7 @@ export function HeroMachine({ start }: { start: boolean }) {
       >
         <div className="mb-3 flex items-center justify-between">
           <div>
-            <div className="text-[10px] font-medium uppercase tracking-[0.18em] text-ink/50">Draft bill · AO-000001</div>
+            <div className="text-[10px] font-medium uppercase tracking-[0.18em] text-ink/75">Draft bill · AO-000001</div>
             <div className="text-[13px] font-semibold">Shifa Pharmacy</div>
           </div>
           <StatusPill step={step} at={at} />
@@ -141,14 +141,14 @@ export function HeroMachine({ start }: { start: boolean }) {
         </div>
         <div className="mt-3 flex items-end justify-between border-t border-dashed border-ink/20 pt-3">
           <div>
-            <div className="text-[10px] uppercase tracking-[0.18em] text-ink/50">Total</div>
+            <div className="text-[10px] uppercase tracking-[0.18em] text-ink/75">Total</div>
             <Total value={at("resolve") ? 9900 : at("lines") ? 8400 : 0} />
           </div>
           <motion.div
             aria-hidden
             className={cn(
               "relative overflow-hidden rounded-xl px-3.5 py-2 text-[12px] font-semibold text-white transition-colors",
-              at("resolve") ? "bg-indigo" : "bg-ink/25",
+              at("resolve") ? "bg-bottle" : "bg-ink/25",
             )}
             animate={at("press") && !at("stamp") ? { scale: [1, 0.92, 1] } : { scale: 1 }}
             transition={{ duration: 0.35 }}
@@ -168,7 +168,7 @@ export function HeroMachine({ start }: { start: boolean }) {
           {at("stamp") && (
             <motion.div
               key={`s${loop}`}
-              className="pointer-events-none absolute bottom-[74px] right-5 rounded-lg border-[3px] border-teal bg-paper/70 px-3 py-1 font-mono text-[13px] font-bold uppercase tracking-wider text-teal"
+              className="pointer-events-none absolute bottom-[74px] right-5 rounded-lg border-[3px] border-rx bg-white/80 px-3 py-1 font-mono text-[13px] font-black uppercase tracking-wider text-rx"
               initial={{ scale: 2.4, opacity: 0, rotate: -18 }}
               animate={{ scale: 1, opacity: 1, rotate: -9 }}
               exit={{ opacity: 0 }}
@@ -192,7 +192,7 @@ export function HeroMachine({ start }: { start: boolean }) {
         }
         transition={{ duration: 1.1, ease: EASE }}
       >
-        <path d="M4 2l16 9-7 1.6L9.5 20z" fill="#f5f1e8" stroke="#0f1016" strokeWidth="1.4" strokeLinejoin="round" />
+        <path d="M4 2l16 9-7 1.6L9.5 20z" fill="#ffffff" stroke="#161514" strokeWidth="1.4" strokeLinejoin="round" />
       </motion.svg>
     </div>
   );
@@ -208,7 +208,7 @@ function Bubble({ side, children }: { side: "in" | "out"; children: React.ReactN
       transition={{ type: "spring", stiffness: 380, damping: 30 }}
       className={cn(
         "max-w-[86%] rounded-xl px-2.5 py-1.5 shadow-sm",
-        side === "out" ? "self-end rounded-tr-sm bg-[#005c4b]" : "self-start rounded-tl-sm bg-[#202c33]",
+        side === "out" ? "self-end rounded-tr-sm bg-wa-out text-ink" : "self-start rounded-tl-sm bg-white text-ink",
       )}
     >
       {children}
@@ -228,7 +228,7 @@ function Highlighted({ text, on }: { text: string; on: boolean }) {
     parts.push(
       <span key={k++} className="relative">
         <motion.span
-          className="absolute -inset-x-0.5 inset-y-0 -z-0 origin-left rounded bg-marigold/90"
+          className="absolute -inset-x-0.5 inset-y-0 -z-0 origin-left rounded bg-turmeric"
           initial={{ scaleX: 0 }}
           animate={{ scaleX: on ? 1 : 0 }}
           transition={{ delay: on ? i * 0.18 : 0, duration: 0.35, ease: EASE }}
@@ -249,7 +249,7 @@ function Line(p: { show: boolean; delay: number; name: string; qty: string; amou
     <motion.div
       className={cn(
         "grid grid-cols-[1fr_auto] items-center gap-x-3 rounded-lg px-2 py-1.5 transition-colors duration-500",
-        p.warn ? "bg-marigold/25" : "bg-ink/[0.04]",
+        p.warn ? "bg-turmeric/35" : "bg-ink/[0.04]",
       )}
       initial={false}
       animate={p.show ? { opacity: 1, x: 0, filter: "blur(0px)" } : { opacity: 0, x: -24, filter: "blur(6px)" }}
@@ -263,8 +263,8 @@ function Line(p: { show: boolean; delay: number; name: string; qty: string; amou
         </AnimatePresence>
       </span>
       <span className="text-right tabular-nums">{p.amount}</span>
-      <span className="text-ink/55">{p.qty}</span>
-      <span className={cn("text-right text-[9.5px] uppercase tracking-wider", p.warn ? "text-[#9a6a00]" : "text-teal")}>{p.tag}</span>
+      <span className="text-ink/75">{p.qty}</span>
+      <span className={cn("text-right text-[9.5px] uppercase tracking-wider", p.warn ? "text-[#8a5a00]" : "text-bottle")}>{p.tag}</span>
     </motion.div>
   );
 }
@@ -281,14 +281,14 @@ function Total({ value }: { value: number }) {
 
 function StatusPill({ step, at }: { step: Step; at: (k: keyof typeof T) => boolean }) {
   const [label, cls] = at("stamp")
-    ? ["Billed", "bg-teal text-white"]
+    ? ["Billed", "bg-bottle text-white"]
     : at("resolve")
-      ? ["Ready to approve", "bg-indigo/15 text-indigo"]
+      ? ["Ready to approve", "bg-mint text-bottle"]
       : at("ask")
-        ? ["Waiting for shop", "bg-marigold/30 text-[#7a5300]"]
+        ? ["Waiting for shop", "bg-turmeric/40 text-[#6a4500]"]
         : at("read")
           ? ["Reading…", "bg-ink/10 text-ink/70"]
-          : ["New message", "bg-ink/10 text-ink/50"];
+          : ["New message", "bg-ink/10 text-ink/75"];
   return (
     <AnimatePresence mode="wait" initial={false}>
       <motion.span
@@ -312,12 +312,12 @@ function Beam({ on }: { on: boolean }) {
     <svg viewBox="0 0 1000 600" preserveAspectRatio="none" className="pointer-events-none absolute inset-0 z-[5] hidden h-full w-full sm:block" aria-hidden>
       <defs>
         <linearGradient id="beam" x1="0" x2="1">
-          <stop offset="0" stopColor="#25d366" />
-          <stop offset="1" stopColor="#ffb800" />
+          <stop offset="0" stopColor="#075e54" />
+          <stop offset="1" stopColor="#e2402b" />
         </linearGradient>
       </defs>
       <motion.path
-        d={d} fill="none" stroke="url(#beam)" strokeWidth="1.5" strokeDasharray="3 5"
+        d={d} fill="none" stroke="url(#beam)" strokeWidth="2.5" strokeDasharray="4 6"
         initial={{ pathLength: 0, opacity: 0 }}
         animate={on ? { pathLength: 1, opacity: 0.8 } : {}}
         transition={{ duration: 0.8, ease: EASE }}
@@ -325,7 +325,7 @@ function Beam({ on }: { on: boolean }) {
       {on &&
         [0, 1, 2].map((i) => (
           <motion.circle
-            key={i} r="4" fill={i === 1 ? "#ffb800" : "#25d366"}
+            key={i} r="5" fill={i === 1 ? "#e2402b" : "#f1b21a"} stroke="#161514" strokeWidth="1.5"
             style={{ offsetPath: `path("${d}")`, filter: "drop-shadow(0 0 6px currentColor)" }}
             initial={{ offsetDistance: "0%", opacity: 0 }}
             animate={{ offsetDistance: "100%", opacity: [0, 1, 1, 0] }}

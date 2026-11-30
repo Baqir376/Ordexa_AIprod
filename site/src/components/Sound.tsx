@@ -195,7 +195,7 @@ export function SoundToggle() {
       onClick={toggle}
       aria-label={off ? "Turn sound on" : "Turn sound off"}
       data-cursor={off ? "Sound on" : "Mute"}
-      className="grid h-9 w-9 place-items-center rounded-full text-paper/70 transition hover:bg-white/5 hover:text-paper"
+      className="grid h-9 w-9 place-items-center rounded-full text-ink/70 transition hover:bg-ink/5 hover:text-ink"
     >
       <span className="flex h-3.5 items-end gap-[2px]">
         {[0, 1, 2, 3].map((i) => (

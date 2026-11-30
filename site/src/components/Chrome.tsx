@@ -41,42 +41,36 @@ export function SmoothScroll() {
 }
 
 const LINKS = [
+  ["The problem", "#problem"],
   ["How it works", "#how"],
   ["Evidence", "#evidence"],
   ["Download", "#download"],
 ];
 
-/** Floating glass pill: hides while scrolling down, returns on the way up. */
+/** Floating sticker bar: hides while scrolling down, returns on the way up. */
 export function Nav() {
   const ready = useIntroDone();
   const { scrollY } = useScroll();
   const [hidden, setHidden] = useState(false);
-  const [solid, setSolid] = useState(false);
   useMotionValueEvent(scrollY, "change", (y) => {
     const prev = scrollY.getPrevious() ?? 0;
     setHidden(y > 400 && y > prev);
-    setSolid(y > 24);
   });
   return (
     <motion.header
-      className="fixed inset-x-0 top-3 z-50 flex justify-center px-4"
+      className="fixed inset-x-0 top-3 z-50 flex justify-center px-3"
       initial={{ y: -80, opacity: 0 }}
       animate={ready ? { y: hidden ? -90 : 0, opacity: 1 } : {}}
-      transition={{ duration: 0.6, ease: EASE, delay: ready && !solid ? 0.5 : 0 }}
+      transition={{ duration: 0.6, ease: EASE }}
     >
-      <nav
-        className={cn(
-          "flex w-full max-w-5xl items-center gap-2 rounded-full border py-2 pl-4 pr-2 transition-colors duration-500",
-          solid ? "border-white/10 bg-ink-2/70 backdrop-blur-xl" : "border-transparent bg-transparent",
-        )}
-      >
-        <a href="#top" className="mr-auto flex items-center gap-2 font-semibold tracking-tight">
-          <Mark className="h-6 w-6 text-paper" />
+      <nav className="sticker flex w-full max-w-5xl items-center gap-1 rounded-full bg-paper/90 py-1.5 pl-4 pr-1.5 backdrop-blur">
+        <a href="#top" className="display mr-auto flex items-center gap-2 text-lg font-bold">
+          <Mark className="h-6 w-6 text-ink" />
           Ordexa
         </a>
         <div className="hidden items-center md:flex">
           {LINKS.map(([label, href]) => (
-            <a key={href} href={href} className="rounded-full px-3.5 py-1.5 text-sm text-paper/70 transition hover:bg-white/5 hover:text-paper">
+            <a key={href} href={href} className="rounded-full px-3.5 py-1.5 text-sm font-medium text-ink/70 transition hover:bg-ink/5 hover:text-ink">
               {label}
             </a>
           ))}
@@ -85,9 +79,9 @@ export function Nav() {
         <a
           href={asset("app/")}
           data-cursor="Open"
-          className="rounded-full bg-paper px-4 py-2 text-sm font-medium text-ink transition hover:bg-white active:scale-95"
+          className="rounded-full border-2 border-ink bg-turmeric px-4 py-1.5 text-sm font-bold text-ink transition hover:bg-[#ffc23a] active:translate-y-px"
         >
-          Open workspace
+          Try it live
         </a>
       </nav>
     </motion.header>

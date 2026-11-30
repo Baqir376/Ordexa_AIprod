@@ -79,40 +79,40 @@ export function Workspace() {
   }, []);
 
   return (
-    <div className="min-h-svh bg-ink">
-      <header className="sticky top-0 z-40 border-b border-white/[0.06] bg-ink/80 backdrop-blur-xl">
+    <div className="min-h-svh bg-paper text-ink">
+      <header className="sticky top-0 z-40 border-b-2 border-ink bg-paper/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-[1500px] items-center gap-3 px-4 py-3 md:px-6">
           <a href={asset("")} className="flex items-center gap-2 font-semibold" data-cursor="Home">
             <Mark className="h-6 w-6" /> Ordexa
           </a>
-          <span className="hidden text-paper/30 sm:inline">/</span>
-          <span className="hidden text-[14px] text-paper/70 sm:inline">Workspace</span>
+          <span className="hidden text-ink/30 sm:inline">/</span>
+          <span className="hidden text-[14px] text-ink/70 sm:inline">Workspace</span>
           <StatusPill s={status} />
           <div className="ml-auto flex items-center gap-1">
-            <button onClick={() => setGuide(true)} aria-label="How it works" className="whitespace-nowrap rounded-full px-3 py-1.5 text-[13px] text-paper/60 hover:bg-white/5 hover:text-paper">
+            <button onClick={() => setGuide(true)} aria-label="How it works" className="whitespace-nowrap rounded-full px-3 py-1.5 text-[13px] text-ink/75 hover:bg-ink/5 hover:text-ink">
               <span className="hidden sm:inline">How it works</span>
               <span className="sm:hidden">?</span>
             </button>
             <SoundToggle />
-            <a href={DOWNLOAD} className="hidden rounded-full bg-paper px-4 py-2 text-[13px] font-medium text-ink sm:inline-block">
+            <a href={DOWNLOAD} className="hidden rounded-full border-2 border-ink bg-turmeric px-4 py-1.5 text-[13px] font-bold text-ink sm:inline-block">
               Download app
             </a>
           </div>
         </div>
       </header>
 
-      <main className="mx-auto grid max-w-[1500px] gap-4 p-3 md:p-6 lg:grid-cols-[minmax(320px,0.9fr)_minmax(320px,1fr)_minmax(380px,1.2fr)]">
+      <main inert={guide} className="mx-auto grid max-w-[1500px] gap-4 p-3 md:p-6 lg:grid-cols-[minmax(320px,0.9fr)_minmax(320px,1fr)_minmax(380px,1.2fr)]">
         <Panel n={1} title="Send an order, as a shop" hint="Type it, say it, or snap a photo">
           <Composer live={status.state === "live"} busy={run?.phase === "running"} onSend={send} />
           {history.length > 0 && (
-            <div className="mt-5 border-t border-white/[0.06] pt-4">
-              <div className="mb-2 font-mono text-[10.5px] uppercase tracking-[0.18em] text-paper/35">Your tries</div>
+            <div className="mt-5 border-t border-ink/20 pt-4">
+              <div className="mb-2 font-mono text-[10.5px] uppercase tracking-[0.18em] text-ink/75">Your tries</div>
               <div className="space-y-1.5">
                 {history.map((h) => (
-                  <button key={h.id} onClick={() => setRun(h)} className="flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-left text-[12.5px] text-paper/60 hover:bg-white/5 hover:text-paper">
-                    <span className="font-mono text-[10px] text-paper/35">{h.input.kind}</span>
+                  <button key={h.id} onClick={() => setRun(h)} className="flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-left text-[12.5px] text-ink/75 hover:bg-ink/5 hover:text-ink">
+                    <span className="font-mono text-[10px] text-ink/75">{h.input.kind}</span>
                     <span className="truncate">{h.input.label ?? h.input.text ?? (h.input.kind === "photo" ? "Photo" : "Voice note")}</span>
-                    <span className="ml-auto shrink-0 font-mono text-[10px] text-paper/35">{h.result?.lines.length ?? 0} lines</span>
+                    <span className="ml-auto shrink-0 font-mono text-[10px] text-ink/75">{h.result?.lines.length ?? 0} lines</span>
                   </button>
                 ))}
               </div>
@@ -131,7 +131,7 @@ export function Workspace() {
                 <Bill r={run.result} onNew={() => setRun(null)} />
               </motion.div>
             ) : (
-              <motion.div key="empty" className="flex h-full min-h-[300px] flex-col items-center justify-center gap-3 p-8 text-center text-ink/50" initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
+              <motion.div key="empty" className="flex h-full min-h-[300px] flex-col items-center justify-center gap-3 p-8 text-center text-ink/75" initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
                 <Ghost />
                 <div className="text-[15px] font-medium text-ink/70">{run?.phase === "running" ? "Drafting the bill…" : "The draft bill appears here"}</div>
                 <div className="max-w-xs text-[13px]">Ordexa only proposes. Nothing is billed until a person approves.</div>
@@ -140,7 +140,7 @@ export function Workspace() {
           </AnimatePresence>
         </Panel>
       </main>
-      <p className="mx-auto max-w-[1500px] px-4 pb-10 text-[12px] text-paper/35 md:px-6">
+      <p className="mx-auto max-w-[1500px] px-4 pb-10 text-[12px] text-ink/75 md:px-6">
         {status.state === "live"
           ? `Live: your messages are read by the real Ordexa server against ${status.business ?? "the demo business"}'s catalogue (prices are placeholders). Nothing you send is stored. Text, audio and photos are processed by Groq's AI.`
           : "Sample mode: the five samples show Ordexa's real recorded output. Download the app to run everything on your own laptop."}
@@ -156,13 +156,13 @@ function Panel({ n, title, hint, light, children }: { n: number; title: string; 
       initial={{ opacity: 0, y: 24 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.7, ease: EASE, delay: n * 0.08 }}
-      className={cn("flex min-h-[440px] min-w-0 flex-col overflow-hidden rounded-[26px] border lg:min-h-[calc(100svh-150px)]", light ? "border-transparent bg-paper text-ink" : "border-white/[0.08] bg-ink-2")}
+      className={cn("flex min-h-[440px] min-w-0 flex-col overflow-hidden rounded-[26px] border-2 lg:min-h-[calc(100svh-150px)]", light ? "border-ink bg-white text-ink shadow-[6px_6px_0_0_#161514]" : "border-ink bg-white text-ink shadow-[6px_6px_0_0_#161514]")}
     >
-      <div className={cn("flex items-center gap-3 border-b px-5 py-4", light ? "border-ink/10" : "border-white/[0.06]")}>
-        <span className={cn("grid h-7 w-7 place-items-center rounded-full font-mono text-[12px] font-bold", light ? "bg-ink text-paper" : "bg-paper text-ink")}>{n}</span>
+      <div className={cn("flex items-center gap-3 border-b-2 px-5 py-4", light ? "border-ink bg-turmeric" : "border-ink bg-paper-2")}>
+        <span className={cn("grid h-7 w-7 place-items-center rounded-full font-mono text-[12px] font-bold", "bg-ink text-paper")}>{n}</span>
         <div>
           <div className="text-[15px] font-semibold leading-tight">{title}</div>
-          <div className={cn("text-[12px]", light ? "text-ink/45" : "text-paper/45")}>{hint}</div>
+          <div className="text-[12px] text-ink/90">{hint}</div>
         </div>
       </div>
       <div className={cn("min-w-0 flex-1", light ? "" : "p-4 md:p-5")}>{children}</div>
@@ -173,12 +173,12 @@ function Panel({ n, title, hint, light, children }: { n: number; title: string; 
 function StatusPill({ s }: { s: Status }) {
   const [label, cls, dot] =
     s.state === "live"
-      ? [`Live AI · ${s.products ?? ""} medicines`, "bg-green/12 text-green", "bg-green"]
+      ? [`Live AI · ${s.products ?? ""} medicines`, "bg-mint text-bottle", "bg-wa"]
       : s.state === "waking"
-        ? ["Waking the live server… (free server, up to a minute)", "bg-marigold/12 text-marigold", "bg-marigold"]
+        ? ["Waking the live server… (free server, up to a minute)", "bg-turmeric/35 text-ink", "bg-turmeric"]
         : s.state === "checking"
-          ? ["Connecting…", "bg-white/5 text-paper/60", "bg-paper/50"]
-          : ["Sample mode", "bg-white/5 text-paper/60", "bg-paper/40"];
+          ? ["Connecting…", "bg-ink/5 text-ink/75", "bg-ink/40"]
+          : ["Sample mode", "bg-ink/5 text-ink/75", "bg-ink/30"];
   return (
     <span className={cn("flex min-w-0 items-center gap-1.5 truncate rounded-full px-2.5 py-1 text-[12px] font-medium", cls)}>
       <span className="relative flex h-2 w-2 shrink-0">
@@ -207,48 +207,48 @@ function Reader({ run }: { run: Run | null }) {
     return (
       <div className="flex h-full min-h-[300px] flex-col items-center justify-center gap-4 text-center">
         <motion.div animate={{ rotate: [0, 8, -8, 0] }} transition={{ duration: 6, repeat: Infinity }}>
-          <Mark className="h-16 w-16 text-paper/20" />
+          <Mark className="h-16 w-16 text-ink/15" />
         </motion.div>
-        <div className="text-[15px] font-medium text-paper/70">Waiting for an order</div>
-        <div className="max-w-xs text-[13px] text-paper/40">Send something from the left. You&apos;ll see each step Ordexa takes, as it happens.</div>
+        <div className="text-[15px] font-medium text-ink/70">Waiting for an order</div>
+        <div className="max-w-xs text-[13px] text-ink/75">Send something from the left. You&apos;ll see each step Ordexa takes, as it happens.</div>
       </div>
     );
 
   return (
     <div className="flex flex-col gap-3">
       {/* what the shop sent */}
-      <motion.div initial={{ opacity: 0, y: 14, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }} className="max-w-[92%] self-end rounded-2xl rounded-tr-sm bg-[#005c4b] p-3 text-[14.5px]">
+      <motion.div initial={{ opacity: 0, y: 14, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }} className="max-w-[92%] self-end rounded-2xl rounded-tr-sm bg-wa-out text-ink p-3 text-[14.5px]">
         {run.input.kind === "text" && <span dir="auto" className={cn(/[؀-ۿ]/.test(run.input.text ?? "") && "urdu block text-[16px]")}>{run.input.text}</span>}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         {run.input.kind === "photo" && <img src={run.input.imageUrl} alt="Order photo" className="max-h-56 rounded-lg" />}
         {run.input.kind === "voice" && <audio src={run.input.audioUrl} controls className="h-9 w-64 max-w-full" />}
       </motion.div>
 
-      <ol className="mt-1 space-y-2.5 rounded-2xl border border-white/[0.06] bg-ink/40 p-4">
+      <ol className="mt-1 space-y-2.5 rounded-2xl border border-ink/20 bg-paper p-4">
         {steps.map((label, i) => {
           const ok = done || i < active;
           const now = !done && i === active && run.phase === "running";
           return (
             <motion.li key={label} className="flex items-center gap-3 text-[14px]" initial={{ opacity: 0, x: -10 }} animate={{ opacity: i <= active || done ? 1 : 0.3, x: 0 }} transition={{ delay: i * 0.05 }}>
-              <span className={cn("grid h-6 w-6 shrink-0 place-items-center rounded-full border-2 text-[11px] transition-colors", ok ? "border-green bg-green text-ink" : now ? "border-paper" : "border-white/20")}>
-                {ok ? "✓" : now ? <span className="h-2 w-2 animate-ping rounded-full bg-paper" /> : ""}
+              <span className={cn("grid h-6 w-6 shrink-0 place-items-center rounded-full border-2 text-[11px] transition-colors", ok ? "border-ink bg-wa text-ink" : now ? "border-ink" : "border-ink/20")}>
+                {ok ? "✓" : now ? <span className="h-2 w-2 animate-ping rounded-full bg-ink" /> : ""}
               </span>
               <span className={cn(now && "shimmer-text font-medium")}>{label}</span>
             </motion.li>
           );
         })}
         {done && (
-          <motion.li initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="pl-9 font-mono text-[11.5px] text-paper/45">
+          <motion.li initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="pl-9 font-mono text-[11.5px] text-ink/75">
             {run.result?.live ? `done in ${secs ?? "—"} s · ${run.result.model.replace("groq:", "")}` : "recorded run · " + run.result?.model.replace("groq:", "")}
           </motion.li>
         )}
       </ol>
 
-      {run.phase === "error" && <div className="rounded-xl border border-coral/40 bg-coral/10 p-3 text-[13.5px] text-coral">{run.error}</div>}
+      {run.phase === "error" && <div className="rounded-xl border border-rx/40 bg-rx/10 p-3 text-[13.5px] text-rx">{run.error}</div>}
 
       {done && run.result?.transcript && (
-        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="rounded-2xl border border-white/10 bg-ink-3/60 p-4">
-          <div className="mb-1 font-mono text-[10.5px] uppercase tracking-[0.18em] text-paper/40">What Ordexa heard</div>
+        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="rounded-2xl border border-ink/20 bg-paper-2 p-4">
+          <div className="mb-1 font-mono text-[10.5px] uppercase tracking-[0.18em] text-ink/75">What Ordexa heard</div>
           <div dir="auto" className={cn("text-[15px]", /[؀-ۿ]/.test(run.result.transcript) && "urdu text-[17px]")}>
             {run.result.transcript.split(" ").map((w, i) => (
               <motion.span key={i} initial={{ opacity: 0, filter: "blur(6px)" }} animate={{ opacity: 1, filter: "blur(0px)" }} transition={{ delay: i * 0.06 }}>
@@ -260,8 +260,8 @@ function Reader({ run }: { run: Run | null }) {
       )}
       {done &&
         run.result?.questions.map((q, i) => (
-          <motion.div key={i} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4 + i * 0.25 }} className="max-w-[92%] self-start whitespace-pre-line rounded-2xl rounded-tl-sm bg-[#202c33] p-3 text-[13px] leading-relaxed">
-            <span className="font-medium text-green">Ordexa asks the shop on WhatsApp</span>
+          <motion.div key={i} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4 + i * 0.25 }} className="max-w-[92%] self-start whitespace-pre-line rounded-2xl rounded-tl-sm bg-white text-ink p-3 text-[13px] leading-relaxed">
+            <span className="font-medium text-wa-deep">Ordexa asks the shop on WhatsApp</span>
             {"\n"}
             {q}
           </motion.div>
@@ -298,12 +298,12 @@ function Guide({ onClose }: { onClose: () => void }) {
         animate={{ y: 0, scale: 1, opacity: 1 }}
         exit={{ y: 20, opacity: 0 }}
         transition={{ type: "spring", stiffness: 300, damping: 28 }}
-        className="w-full max-w-md rounded-[28px] border border-white/10 bg-ink-2 p-7"
+        className="w-full max-w-md rounded-[28px] border border-2 border-ink bg-paper p-7 shadow-[8px_8px_0_0_#161514]"
       >
         <div className="mb-6 flex gap-1.5">
           {GUIDE.map((_, k) => (
-            <span key={k} className="h-1 flex-1 overflow-hidden rounded-full bg-white/10">
-              <motion.span className="block h-full bg-marigold" initial={false} animate={{ width: k <= i ? "100%" : "0%" }} />
+            <span key={k} className="h-1 flex-1 overflow-hidden rounded-full bg-ink/5">
+              <motion.span className="block h-full bg-turmeric" initial={false} animate={{ width: k <= i ? "100%" : "0%" }} />
             </span>
           ))}
         </div>
@@ -311,14 +311,14 @@ function Guide({ onClose }: { onClose: () => void }) {
           <motion.div key={i} initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} transition={{ duration: 0.25 }}>
             <div className="mb-3 grid h-10 w-10 place-items-center rounded-full bg-paper font-mono text-sm font-bold text-ink">{i + 1}</div>
             <div className="text-xl font-semibold tracking-tight">{GUIDE[i][0]}</div>
-            <p className="mt-2 text-[15px] leading-relaxed text-paper/60">{GUIDE[i][1]}</p>
+            <p className="mt-2 text-[15px] leading-relaxed text-ink/75">{GUIDE[i][1]}</p>
           </motion.div>
         </AnimatePresence>
         <div className="mt-7 flex justify-between">
-          <button onClick={onClose} className="text-[14px] text-paper/50 hover:text-paper">
+          <button onClick={onClose} className="text-[14px] text-ink/75 hover:text-ink">
             Skip
           </button>
-          <button onClick={() => (i < GUIDE.length - 1 ? setI(i + 1) : onClose())} className="rounded-full bg-marigold px-5 py-2.5 text-[14px] font-semibold text-ink">
+          <button onClick={() => (i < GUIDE.length - 1 ? setI(i + 1) : onClose())} className="rounded-full bg-turmeric px-5 py-2.5 text-[14px] font-semibold text-ink">
             {i < GUIDE.length - 1 ? "Next" : "Start"}
           </button>
         </div>

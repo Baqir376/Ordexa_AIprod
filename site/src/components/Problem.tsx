@@ -1,105 +1,198 @@
 "use client";
 
-import { motion, useInView, useMotionTemplate, useMotionValue, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
+import { AnimatePresence, motion, useInView, useScroll, useTransform } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
 import { asset, cn, EASE } from "@/lib";
 
-type Msg = { t: "text" | "urdu" | "voice" | "photo"; s?: string; d?: string };
-const ROW1: Msg[] = [
-  { t: "text", s: "bhai 10 dabbe Augmentin 625 aur 5 patte Risek 20mg bhej do, 3 botal Gaviscon bhi" },
-  { t: "voice", d: "0:07" },
-  { t: "urdu", s: "السلام علیکم، دس ڈبے پیناڈول ایکسٹرا اور پانچ بوتل کالپول بھیج دیں" },
-  { t: "text", s: "glucophage 30 box concor 10 loprin 7 kal subah tak" },
-  { t: "photo" },
-  { t: "text", s: "same as last week + calpol 5" },
+import { sfx } from "./Sound";
+
+type Msg = { t: "text" | "urdu" | "voice" | "photo"; s?: string; d?: string; shop: string; lines: number };
+const DESK: Msg[] = [
+  { t: "text", s: "bhai 10 dabbe Augmentin 625 aur 5 patte Risek 20mg bhej do, 3 botal Gaviscon bhi", shop: "Shifa Pharmacy", lines: 3 },
+  { t: "voice", d: "0:07", shop: "City Care Pharmacy", lines: 3 },
+  { t: "urdu", s: "السلام علیکم، دس ڈبے پیناڈول ایکسٹرا اور پانچ بوتل کالپول بھیج دیں", shop: "Madina Medical", lines: 2 },
+  { t: "photo", shop: "Al-Rehman Chemist", lines: 5 },
+  { t: "text", s: "same as last week + calpol 5", shop: "Fazal Din Medicos", lines: 4 },
+  { t: "text", s: "Risek wali capsule nahi, sachet bhejna", shop: "Shifa Pharmacy", lines: 1 },
+  { t: "voice", d: "0:12", shop: "Al-Noor Medicos", lines: 2 },
+  { t: "text", s: "panadol extra 12 box, flagyl 400 4 box", shop: "Karachi Chemist", lines: 2 },
+  { t: "urdu", s: "آگمنٹن کے دس ڈبے اور رائزیک پانچ", shop: "Bismillah Store", lines: 2 },
+  { t: "text", s: "augmentin 1g 6 dabbe URGENT", shop: "Hayat Pharmacy", lines: 1 },
 ];
-const ROW2: Msg[] = [
-  { t: "text", s: "Risek wali capsule nahi, sachet bhejna" },
-  { t: "photo" },
-  { t: "text", s: "panadol extra 12 box, flagyl 400 4 box" },
-  { t: "voice", d: "0:12" },
-  { t: "text", s: "brufen 400 ka rate kya hai bhai?" },
-  { t: "urdu", s: "آگمنٹن کے دس ڈبے اور رائزیک پانچ" },
-  { t: "text", s: "augmentin 1g 6 dabbe URGENT" },
+// hand-placed mess (percent of the desk) and tilt; deterministic so server and client agree
+const MESS = [
+  { l: 3, t: 6, r: -6 }, { l: 38, t: 3, r: 4 }, { l: 66, t: 9, r: -3 }, { l: 14, t: 38, r: 7 }, { l: 46, t: 33, r: -8 },
+  { l: 72, t: 42, r: 5 }, { l: 2, t: 70, r: 3 }, { l: 30, t: 64, r: -4 }, { l: 56, t: 72, r: 8 }, { l: 78, t: 76, r: -6 },
 ];
 
 function Bubble({ m }: { m: Msg }) {
   return (
-    <div className="mx-2 flex w-max max-w-[340px] shrink-0 items-center gap-2.5 rounded-2xl rounded-tl-sm border border-white/[0.06] bg-[#1f2c33] px-3.5 py-2.5 text-[14px] text-paper/85">
+    <div className="w-max max-w-[260px] rounded-2xl rounded-tl-sm border-2 border-ink bg-wa-out px-3 py-2 text-[13.5px] text-ink shadow-[4px_4px_0_0_#161514]">
+      <div className="mb-0.5 text-[10.5px] font-bold text-wa-deep">{m.shop}</div>
       {m.t === "text" && <span>{m.s}</span>}
-      {m.t === "urdu" && <span className="urdu text-[15px] leading-[2.2]">{m.s}</span>}
+      {m.t === "urdu" && <span className="urdu block text-[14px] leading-[2.1]">{m.s}</span>}
       {m.t === "voice" && (
-        <>
-          <span className="grid h-7 w-7 place-items-center rounded-full bg-green text-ink">▶</span>
+        <span className="flex items-center gap-2">
+          <span className="grid h-7 w-7 place-items-center rounded-full bg-wa-deep text-[11px] text-white">▶</span>
           <span className="flex h-6 items-center gap-[2px]">
-            {Array.from({ length: 26 }, (_, i) => (
-              <span key={i} className="w-[2.5px] rounded bg-paper/50" style={{ height: `${25 + ((i * 37) % 70)}%` }} />
+            {Array.from({ length: 20 }, (_, i) => (
+              <span key={i} className="w-[2.5px] rounded bg-ink/55" style={{ height: `${25 + ((i * 37) % 70)}%` }} />
             ))}
           </span>
-          <span className="font-mono text-[11px] text-paper/50">{m.d}</span>
-        </>
+          <span className="font-mono text-[11px] text-ink/75">{m.d}</span>
+        </span>
       )}
       {m.t === "photo" && (
-        <>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={asset("samples/photo-order-list.png")} alt="" className="h-12 w-16 rounded-md object-cover opacity-80" />
-          <span className="text-paper/60">Photo</span>
-        </>
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={asset("samples/photo-order-list.png")} alt="" className="h-20 w-28 rounded-md object-cover" />
       )}
-    </div>
-  );
-}
-
-function Row({ items, reverse, dur }: { items: Msg[]; reverse?: boolean; dur: string }) {
-  return (
-    <div className="mask-fade-x flex overflow-hidden py-2">
-      <div
-        className={cn("flex", reverse ? "animate-marquee-rev" : "animate-marquee")}
-        style={{ ["--dur" as string]: dur }}
-      >
-        {[...items, ...items].map((m, i) => (
-          <Bubble key={i} m={m} />
-        ))}
-      </div>
     </div>
   );
 }
 
 export function Problem() {
-  const ref = useRef<HTMLElement>(null);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
-  const scale = useTransform(scrollYProgress, [0, 0.45], [0.9, 1]);
-
   return (
-    <section ref={ref} className="relative overflow-hidden py-24 md:py-36">
+    <section id="problem" className="relative overflow-hidden bg-paper py-24 md:py-32">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
-        <Kicker>The problem</Kicker>
+        <Kicker tone="light">The problem</Kicker>
         <Reveal>
-          <h2 className="max-w-4xl text-balance text-[clamp(2rem,5vw,4rem)] font-semibold leading-[1.02] tracking-[-0.04em]">
+          <h2 className="display max-w-4xl text-balance text-[clamp(2.3rem,5.6vw,4.6rem)] font-extrabold leading-[0.95]">
             Hundreds of orders a day.{" "}
-            <span className="text-paper/40">Three languages, two scripts, every one retyped by hand.</span>
+            <span className="serif-i font-normal text-rx">Every one retyped by hand.</span>
           </h2>
         </Reveal>
+        <Reveal delay={0.1}>
+          <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-ink/75">
+            Roman Urdu, Urdu script, English, voice notes over traffic, photos of handwritten lists. This is a distributor&apos;s
+            order desk at 9 pm. Drag the messages around, then let Ordexa tidy them.
+          </p>
+        </Reveal>
       </div>
-
-      <motion.div className="mt-14" style={{ scale }}>
-        <FlashWall />
-      </motion.div>
-
-      <div className="mx-auto mt-20 grid max-w-7xl gap-10 px-5 md:grid-cols-2 md:items-center md:px-8">
+      <MessyDesk />
+      <div className="mx-auto mt-24 grid max-w-7xl gap-10 px-5 md:grid-cols-2 md:items-center md:px-8">
         <Reveal>
-          <p className="text-2xl font-medium leading-snug tracking-tight md:text-3xl">
-            One look-alike name, one wrong box.
-            <span className="mt-3 block text-lg font-normal text-paper/55 md:text-xl">
-              Risek 20mg and Rovista 20mg sit next to each other in the catalogue. A tired person typing at 9 pm picks the
-              wrong one, and the distributor pays in returns and lost trust.
+          <p className="display text-3xl font-bold leading-tight md:text-4xl">
+            One look-alike name, <span className="serif-i font-normal text-rx">one wrong box.</span>
+            <span className="mt-4 block font-sans text-lg font-normal leading-relaxed text-ink/75 md:text-xl">
+              Risek 20mg and Rovista 20mg sit next to each other in the catalogue. A tired person typing at 9 pm picks the wrong
+              one, and the distributor pays in returns and lost trust.
             </span>
           </p>
         </Reveal>
         <SlotRoll />
       </div>
     </section>
+  );
+}
+
+/**
+ * The 9 pm order desk: WhatsApp messages scattered like stickers. Drag them about; "Tidy it with Ordexa" files
+ * each one into a neat column of draft bills (with how many lines Ordexa read), and back again.
+ */
+function MessyDesk() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [size, setSize] = useState({ w: 1200, h: 620 });
+  const [tidy, setTidy] = useState(false);
+  const [round, setRound] = useState(0); // resets dragged positions
+  const inView = useInView(ref, { amount: 0.35, once: true });
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => setSize({ w: el.clientWidth, h: el.clientHeight }));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  const narrow = size.w < 700;
+  const toggle = () => {
+    sfx(tidy ? "whoosh" : "stamp");
+    setTidy(!tidy);
+    setRound((r) => r + 1);
+  };
+
+  return (
+    <div className="mx-auto mt-10 max-w-[1400px] px-3 md:px-6">
+      <div
+        ref={ref}
+        className="ledger relative h-[760px] overflow-hidden rounded-[28px] border-2 border-ink shadow-[8px_8px_0_0_#161514] md:h-[620px]"
+      >
+        {DESK.map((m, i) => {
+          const spot = MESS[i];
+          // tidy target: a neat column (two on wide screens) of "draft bill" rows
+          const cols = narrow ? 1 : 2;
+          const col = i % cols;
+          const row = Math.floor(i / cols);
+          const tx = (narrow ? 16 : 40 + col * (size.w / 2 - 20)) - (spot.l / 100) * size.w;
+          const ty = (narrow ? 70 + row * 62 : 90 + row * 92) - (spot.t / 100) * size.h;
+          return (
+            <motion.div
+              key={`${i}-${round}`}
+              className="absolute z-10"
+              style={{ left: `${spot.l}%`, top: `${spot.t}%` }}
+              drag={!tidy}
+              dragConstraints={ref}
+              dragElastic={0.2}
+              whileDrag={{ scale: 1.06, rotate: 0, zIndex: 30 }}
+              onDragStart={() => sfx("pop")}
+              data-cursor={tidy ? undefined : "Drag"}
+              initial={{ opacity: 0, y: -80, rotate: spot.r * 3 }}
+              animate={
+                !inView
+                  ? { opacity: 0 }
+                  : tidy
+                    ? { opacity: 1, x: tx, y: ty, rotate: 0, scale: narrow ? 0.82 : 0.9 }
+                    : { opacity: 1, x: 0, y: 0, rotate: spot.r, scale: 1 }
+              }
+              transition={{ type: "spring", stiffness: 170, damping: 19, delay: tidy ? i * 0.05 : inView && round === 0 ? 0.1 + i * 0.07 : i * 0.03 }}
+            >
+              {tidy ? <Filed m={m} i={i} /> : <Bubble m={m} />}
+            </motion.div>
+          );
+        })}
+
+        <AnimatePresence>
+          {tidy && (
+            <motion.div
+              className="absolute right-4 top-4 z-20 hidden rounded-xl border-2 border-ink bg-turmeric px-4 py-2 text-sm font-bold md:block"
+              initial={{ scale: 0, rotate: -20 }}
+              animate={{ scale: 1, rotate: -4 }}
+              exit={{ scale: 0 }}
+              transition={{ type: "spring", stiffness: 400, damping: 18, delay: 0.6 }}
+            >
+              10 messages → 10 draft bills · 25 lines · 0 typed
+            </motion.div>
+          )}
+        </AnimatePresence>
+
+        <div className="absolute inset-x-0 bottom-5 z-20 flex justify-center">
+          <motion.button
+            onClick={toggle}
+            whileTap={{ scale: 0.94 }}
+            data-cursor={tidy ? "Mess" : "Tidy"}
+            className={cn(
+              "rounded-full border-2 border-ink px-6 py-3 text-[15px] font-bold shadow-[4px_4px_0_0_#161514] transition-colors",
+              tidy ? "bg-white text-ink" : "bg-bottle text-paper",
+            )}
+          >
+            {tidy ? "Make a mess again" : "✦ Tidy it with Ordexa"}
+          </motion.button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Filed({ m, i }: { m: Msg; i: number }) {
+  const label = m.t === "voice" ? "Voice note" : m.t === "photo" ? "Photo" : m.t === "urdu" ? "Urdu text" : "Text";
+  return (
+    <div className="flex w-[min(560px,80vw)] items-center gap-3 rounded-xl border-2 border-ink bg-white px-3 py-2.5 shadow-[3px_3px_0_0_#161514]">
+      <span className="font-mono text-[11px] text-ink/75">AO-{String(i + 1).padStart(4, "0")}</span>
+      <span className="min-w-0 flex-1 truncate font-semibold">{m.shop}</span>
+      <span className="hidden rounded-full bg-paper-2 px-2 py-0.5 text-[11px] sm:inline">{label}</span>
+      <span className="rounded-full bg-mint px-2 py-0.5 text-[11px] font-bold text-bottle">{m.lines} lines ✓</span>
+    </div>
   );
 }
 
@@ -112,34 +205,38 @@ function SlotRoll() {
   const [stamp, setStamp] = useState(false);
   useEffect(() => {
     if (!inView) return;
-    const t = setTimeout(() => setStamp(true), 1900);
+    const t = setTimeout(() => {
+      setStamp(true);
+      sfx("stamp");
+    }, 1900);
     return () => clearTimeout(t);
   }, [inView]);
   const reel = [...NAMES, ...NAMES, ...NAMES, "Rovista 20mg"];
   return (
-    <div ref={ref} className="relative mx-auto w-full max-w-md rounded-2xl border border-white/10 bg-ink-2 p-5">
-      <div className="mb-3 flex justify-between font-mono text-[11px] uppercase tracking-[0.18em] text-paper/40">
+    <div ref={ref} className="relative mx-auto w-full max-w-md rounded-2xl border-2 border-ink bg-white p-5 shadow-[6px_6px_0_0_#161514]">
+      <div className="mb-3 flex justify-between font-mono text-[11px] uppercase tracking-[0.18em] text-ink/75">
         <span>Typed by hand · line 2</span>
         <span>qty 5</span>
       </div>
-      <div className="relative h-14 overflow-hidden rounded-xl bg-ink-3">
+      <div className="relative h-14 overflow-hidden rounded-xl border-2 border-ink bg-paper">
         <motion.div
-          className="font-mono text-xl font-medium md:text-2xl"
+          className="font-mono text-xl font-semibold md:text-2xl"
           initial={{ y: 0 }}
-          animate={inView ? { y: -(reel.length - 1) * 56 } : {}}
+          animate={inView ? { y: -(reel.length - 1) * 52 } : {}}
           transition={{ duration: 1.8, ease: [0.15, 0.6, 0.15, 1] }}
         >
           {reel.map((n, i) => (
-            <div key={i} className="flex h-14 items-center px-4">
+            <div key={i} className="flex h-[52px] items-center px-4">
               {n}
             </div>
           ))}
         </motion.div>
-        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(#171923,transparent_30%,transparent_70%,#171923)]" />
       </div>
-      <div className="mt-3 text-sm text-paper/50">The shop asked for: <span className="text-paper">Risek 20mg</span></div>
+      <div className="mt-3 text-sm text-ink/75">
+        The shop asked for: <span className="font-semibold text-ink">Risek 20mg</span>
+      </div>
       <motion.div
-        className="absolute -right-3 -top-4 rounded-lg border-[3px] border-coral bg-ink px-3 py-1 font-mono text-sm font-bold uppercase tracking-wider text-coral"
+        className="absolute -right-3 -top-4 rounded-lg border-[3px] border-rx bg-white px-3 py-1 font-mono text-sm font-black uppercase tracking-wider text-rx"
         initial={{ scale: 2.2, opacity: 0, rotate: -20 }}
         animate={stamp ? { scale: 1, opacity: 1, rotate: 8 } : {}}
         transition={{ type: "spring", stiffness: 520, damping: 16 }}
@@ -150,10 +247,12 @@ function SlotRoll() {
   );
 }
 
-export function Kicker({ children, tone = "dark" }: { children: React.ReactNode; tone?: "dark" | "light" }) {
+/** small section label; the colour depends on the section behind it, so it always meets WCAG AA contrast */
+const KICKER = { dark: "text-turmeric", light: "text-rx-ink", ink: "text-ink", paper: "text-paper" };
+export function Kicker({ children, tone = "dark" }: { children: React.ReactNode; tone?: keyof typeof KICKER }) {
   return (
-    <div className={cn("mb-5 flex items-center gap-3 font-mono text-[12px] uppercase tracking-[0.22em]", tone === "dark" ? "text-marigold" : "text-[#9a6a00]")}>
-      <span className="h-px w-8 bg-current" />
+    <div className={cn("mb-5 flex items-center gap-3 font-mono text-[12px] font-semibold uppercase tracking-[0.22em]", KICKER[tone])}>
+      <span className="h-[2px] w-8 bg-current" />
       {children}
     </div>
   );
@@ -163,109 +262,34 @@ export function Reveal({ children, delay = 0, className }: { children: React.Rea
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y: 28, filter: "blur(8px)" }}
-      whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+      initial={{ opacity: 0, y: 28 }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.4 }}
-      transition={{ duration: 0.9, ease: EASE, delay }}
+      transition={{ duration: 0.8, ease: EASE, delay }}
     >
       {children}
     </motion.div>
   );
 }
 
-/* ------------------------------------------------------------------ flashlight wall */
-
-const WALL: Msg[] = [...ROW1, ...ROW2, ...ROW1.slice(0, 5), ...ROW2.slice(0, 4)];
-// a loose, hand-placed scatter (percent of the wall); deterministic so server and client agree
-const SPOTS = WALL.map((_, i) => {
-  const col = i % 5;
-  const row = Math.floor(i / 5);
-  return { left: 2 + col * 19.5 + ((i * 37) % 7), top: 4 + row * 19 + ((i * 53) % 9), rot: ((i * 29) % 9) - 4 };
-});
-
-/**
- * The order desk at 9 pm: dark. The cursor is a torch that lights up the pile of orders underneath, and the
- * bubbles lean away from it. On touch screens the torch sweeps by itself.
- */
-function FlashWall() {
+/** a red marquee band of real-style orders between sections */
+export function Ticker() {
   const ref = useRef<HTMLDivElement>(null);
-  const [size, setSize] = useState({ w: 1200, h: 560 });
-  const [touched, setTouched] = useState(false);
-  const mx = useMotionValue(-999);
-  const my = useMotionValue(-999);
-  const sx = useSpring(mx, { stiffness: 260, damping: 30 });
-  const sy = useSpring(my, { stiffness: 260, damping: 30 });
-  const mask = useMotionTemplate`radial-gradient(circle 260px at ${sx}px ${sy}px, transparent 0%, transparent 40%, rgba(15,16,22,.93) 100%)`;
-  const glow = useMotionTemplate`radial-gradient(circle 180px at ${sx}px ${sy}px, rgba(255,184,0,.10), transparent 70%)`;
-  const inView = useInView(ref, { amount: 0.3 });
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const ro = new ResizeObserver(() => setSize({ w: el.clientWidth, h: el.clientHeight }));
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, []);
-
-  // no mouse: the torch sweeps across the wall on its own
-  useEffect(() => {
-    if (!inView || touched || matchMedia("(pointer: fine)").matches) return;
-    let raf = 0;
-    const t0 = performance.now();
-    const tick = (t: number) => {
-      const k = (t - t0) / 1000;
-      mx.set(size.w * (0.5 + 0.38 * Math.sin(k * 0.7)));
-      my.set(size.h * (0.5 + 0.3 * Math.sin(k * 1.1 + 1)));
-      raf = requestAnimationFrame(tick);
-    };
-    raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
-  }, [inView, touched, size, mx, my]);
-
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
+  const x = useTransform(scrollYProgress, [0, 1], ["0%", "-12%"]);
+  const items = ["10 dabbe Augmentin 625", "پانچ بوتل کالپول", "5 patte Risek 20mg", "3 botal Gaviscon", "glucophage 30 box", "دس ڈبے پیناڈول", "flagyl 400 4 box"];
   return (
-    <div
-      ref={ref}
-      data-cursor="Torch"
-      className="relative mx-auto h-[620px] max-w-[1400px] overflow-hidden md:h-[560px]"
-      onPointerMove={(e) => {
-        if (e.pointerType !== "mouse") setTouched(true);
-        const r = e.currentTarget.getBoundingClientRect();
-        mx.set(e.clientX - r.left);
-        my.set(e.clientY - r.top);
-      }}
-      onPointerLeave={() => {
-        mx.set(-999);
-        my.set(-999);
-      }}
-    >
-      {WALL.map((m, i) => (
-        <Repel key={i} m={m} spot={SPOTS[i]} size={size} mx={sx} my={sy} />
-      ))}
-      <motion.div className="pointer-events-none absolute inset-0" style={{ background: mask }} />
-      <motion.div className="pointer-events-none absolute inset-0 mix-blend-screen" style={{ background: glow }} />
-      <div className="pointer-events-none absolute inset-x-0 bottom-4 text-center font-mono text-[11px] uppercase tracking-[0.2em] text-paper/35">
-        Move the torch across the order desk
-      </div>
+    <div ref={ref} className="relative z-10 -rotate-1 overflow-hidden border-y-2 border-ink bg-rx py-3 text-paper">
+      <motion.div style={{ x }}>
+        <div className="flex w-max animate-marquee gap-8 whitespace-nowrap" style={{ ["--dur" as string]: "38s" }}>
+          {[...items, ...items, ...items, ...items].map((t, i) => (
+            <span key={i} className={cn("display flex items-center gap-8 text-2xl font-bold md:text-3xl", /[؀-ۿ]/.test(t) && "font-urdu text-xl md:text-2xl")}>
+              {t}
+              <span className="text-turmeric">✦</span>
+            </span>
+          ))}
+        </div>
+      </motion.div>
     </div>
-  );
-}
-
-function Repel({ m, spot, size, mx, my }: { m: Msg; spot: { left: number; top: number; rot: number }; size: { w: number; h: number }; mx: MotionValue<number>; my: MotionValue<number> }) {
-  const cx = (spot.left / 100) * size.w + 120;
-  const cy = (spot.top / 100) * size.h + 24;
-  const push = (axis: "x" | "y") =>
-    useTransform(() => {
-      const dx = cx - mx.get();
-      const dy = cy - my.get();
-      const d = Math.hypot(dx, dy) || 1;
-      const f = Math.max(0, 1 - d / 230) ** 2 * 70;
-      return ((axis === "x" ? dx : dy) / d) * f;
-    });
-  const x = push("x");
-  const y = push("y");
-  return (
-    <motion.div className="absolute" style={{ left: `${spot.left}%`, top: `${spot.top}%`, x, y, rotate: spot.rot }}>
-      <Bubble m={m} />
-    </motion.div>
   );
 }

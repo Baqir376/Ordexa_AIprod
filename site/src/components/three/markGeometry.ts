@@ -49,16 +49,20 @@ export function markShapes(): THREE.Shape[] {
   return [ring, blade, x1, x2];
 }
 
-export function markGeometry(depth = 0.32): THREE.ExtrudeGeometry {
-  const g = new THREE.ExtrudeGeometry(markShapes(), {
-    depth,
-    bevelEnabled: true,
-    bevelThickness: 0.05,
-    bevelSize: 0.03,
-    bevelSegments: 6,
-    curveSegments: 48,
+const EXTRUDE = { bevelEnabled: true, bevelThickness: 0.05, bevelSize: 0.03, bevelSegments: 6, curveSegments: 48 };
+
+/** one extruded piece per part (ring, blade, X stroke, X leg), centred together so they can carry their own colours */
+export function markParts(depth = 0.32): THREE.ExtrudeGeometry[] {
+  const parts = markShapes().map((sh) => new THREE.ExtrudeGeometry(sh, { depth, ...EXTRUDE }));
+  const box = new THREE.Box3();
+  parts.forEach((g) => {
+    g.computeBoundingBox();
+    box.union(g.boundingBox!);
   });
-  g.center();
-  g.computeVertexNormals();
-  return g;
+  const c = box.getCenter(new THREE.Vector3());
+  parts.forEach((g) => {
+    g.translate(-c.x, -c.y, -c.z);
+    g.computeVertexNormals();
+  });
+  return parts;
 }

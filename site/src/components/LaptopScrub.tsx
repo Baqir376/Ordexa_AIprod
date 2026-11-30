@@ -75,10 +75,10 @@ export function LaptopScrub() {
   useMotionValueEvent(play, "change", draw);
 
   return (
-    <section ref={ref} className="relative h-[420svh] bg-ink">
+    <section ref={ref} className="relative h-[420svh] bg-bottle text-paper">
       <div className="sticky top-0 flex h-svh flex-col items-center justify-center overflow-hidden px-4">
         <div className="mb-6 text-center md:mb-10">
-          <Kicker>The order desk</Kicker>
+          <Kicker tone="paper">The order desk</Kicker>
         </div>
         <motion.div style={{ scale, rotateY: turn, rotateX: tilt, transformPerspective: 2200 }} className="relative w-[min(92vw,1000px)] [transform-style:preserve-3d]">
           {/* lid with the screen */}
@@ -116,8 +116,8 @@ function Captions({ p }: { p: ReturnType<typeof useSpring> }) {
           animate={j === i ? { opacity: 1, y: 0, filter: "blur(0px)" } : { opacity: 0, y: j < i ? -20 : 20, filter: "blur(8px)" }}
           transition={{ duration: 0.5 }}
         >
-          <div className="text-[clamp(1.3rem,2.6vw,2rem)] font-semibold tracking-tight">{c.title}</div>
-          <div className="mt-2 text-[15px] text-paper/55">{c.body}</div>
+          <div className="display text-[clamp(1.5rem,3vw,2.4rem)] font-extrabold">{c.title}</div>
+          <div className="mt-2 text-[15px] text-paper/75">{c.body}</div>
         </motion.div>
       ))}
     </div>

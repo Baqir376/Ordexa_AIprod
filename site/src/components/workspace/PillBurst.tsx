@@ -5,11 +5,11 @@ import { useEffect, useRef } from "react";
 import { sfx } from "../Sound";
 
 const COLORS = [
-  ["#ffb800", "#f5f1e8"],
-  ["#25d366", "#f5f1e8"],
-  ["#6c6cff", "#f5f1e8"],
-  ["#ff4d3a", "#f5f1e8"],
-  ["#075e54", "#ffb800"],
+  ["#f1b21a", "#ffffff"],
+  ["#0e5a3a", "#ffffff"],
+  ["#e2402b", "#ffffff"],
+  ["#a9cbea", "#ffffff"],
+  ["#0e5a3a", "#f1b21a"],
 ];
 
 /** Approve -> a burst of two-tone capsules from the button, with gravity and spin. Canvas, about 1.8 s. */
@@ -17,8 +17,9 @@ export function PillBurst({ at, fire }: { at: { x: number; y: number } | null; f
   const ref = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
     if (!fire || !at || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const c = ref.current!;
-    const g = c.getContext("2d")!;
+    const c = ref.current;
+    const g = c?.getContext("2d");
+    if (!c || !g) return; // no 2D canvas (very old or locked-down browsers): approval still works, just no confetti
     const dpr = Math.min(devicePixelRatio, 2);
     c.width = innerWidth * dpr;
     c.height = innerHeight * dpr;

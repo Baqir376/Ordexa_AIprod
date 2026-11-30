@@ -53,7 +53,7 @@ export function Intro({ children }: { children: React.ReactNode }) {
             {[top, bottom].map((clip, i) => (
               <motion.div
                 key={i}
-                className="absolute inset-0 bg-ink"
+                className="absolute inset-0 bg-paper"
                 style={{ clipPath: clip }}
                 animate={phase === "split" ? { x: i ? "28%" : "-28%", y: i ? "40%" : "-40%", opacity: 0.0 } : { x: 0, y: 0 }}
                 transition={{ duration: 0.95, ease: [0.76, 0, 0.24, 1] }}
@@ -67,7 +67,7 @@ export function Intro({ children }: { children: React.ReactNode }) {
               transition={{ duration: 0.6, times: [0, 0.25, 1] }}
             >
               <svg className="h-full w-full" preserveAspectRatio="none" viewBox="0 0 100 100">
-                <line x1="62" y1="0" x2="38" y2="100" stroke="#ffb800" strokeWidth="0.25" vectorEffect="non-scaling-stroke" />
+                <line x1="62" y1="0" x2="38" y2="100" stroke="#e2402b" strokeWidth="0.35" vectorEffect="non-scaling-stroke" />
               </svg>
             </motion.div>
             <motion.div
@@ -75,8 +75,8 @@ export function Intro({ children }: { children: React.ReactNode }) {
               animate={phase === "split" ? { opacity: 0, scale: 1.08, filter: "blur(8px)" } : {}}
               transition={{ duration: 0.35, ease: EASE }}
             >
-              <Mark draw={!quick} className="h-24 w-24 text-paper md:h-28 md:w-28" />
-              <div className="flex gap-[0.55em] font-medium text-paper text-sm tracking-[0.5em] md:text-base" aria-label="Ordexa">
+              <Mark draw={!quick} className="h-24 w-24 text-ink md:h-28 md:w-28" />
+              <div className="flex gap-[0.55em] display font-bold text-ink text-sm tracking-[0.5em] md:text-base" aria-label="Ordexa">
                 {LETTERS.map((l, i) => (
                   <motion.span
                     key={i}

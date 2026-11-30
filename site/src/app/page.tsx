@@ -5,7 +5,7 @@ import { Hero } from "@/components/Hero";
 import { HowItWorks } from "@/components/HowItWorks";
 import { Intro } from "@/components/Intro";
 import { LaptopScrub } from "@/components/LaptopScrub";
-import { Problem } from "@/components/Problem";
+import { Problem, Ticker } from "@/components/Problem";
 import { Bento, Download, Evidence, Footer, Safety } from "@/components/Sections";
 import { SoundEngine } from "@/components/Sound";
 
@@ -18,6 +18,7 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
+        <Ticker />
         <Problem />
         <HowItWorks />
         <LaptopScrub />

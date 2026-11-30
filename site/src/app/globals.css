@@ -1,30 +1,48 @@
 @import "tailwindcss";
 
-/* Ordexa palette: the colours of the trade, not a gradient generator.
-   ink = the app's midnight sidebar · paper = bill paper · green = WhatsApp · marigold = pharmacy signage
-   indigo = the app's accent · coral = the wrong-medicine warning · teal = WhatsApp header */
+/*
+ * Ordexa "Counter" palette: taken from a Pakistani chemist's counter, not from a gradient generator.
+ *   paper    the bill paper and the shop's ledger          ink      ballpoint, receipt print
+ *   bottle   pharmacy green (the cross on every shop sign)  mint     blister-pack plastic
+ *   rx       the red of a rubber stamp and an Rx box         turmeric haldi yellow, shop signboards
+ *   sky      blister foil blue                               wa / wa-deep  WhatsApp itself, only for chats
+ * Flat colour, ink outlines, hard offset shadows. No glows, no purple gradients.
+ */
 @theme {
-  --color-ink: #0f1016;
-  --color-ink-2: #171923;
-  --color-ink-3: #232634;
-  --color-line: #2c2f3d;
-  --color-paper: #f5f1e8;
-  --color-paper-2: #ebe5d6;
-  --color-mute: #8b8fa3;
-  --color-green: #25d366;
-  --color-teal: #075e54;
-  --color-marigold: #ffb800;
-  --color-indigo: #6c6cff;
-  --color-coral: #ff4d3a;
+  --color-paper: #f3eee3;
+  --color-paper-2: #e8e0cf;
+  --color-paper-3: #dcd2bd;
+  --color-ink: #161514;
+  --color-ink-2: #2a2723;
+  --color-ink-3: #4a453d;
+  --color-mute: #6f6a60;
+  --color-bottle: #0e5a3a;
+  --color-bottle-2: #0a4429;
+  --color-mint: #cde6d3;
+  --color-rx: #e2402b;
+  --color-rx-ink: #b3301d; /* the stamp red, darkened for small text on paper (WCAG AA) */
+  --color-turmeric: #f1b21a;
+  --color-sky: #a9cbea;
+  --color-wa: #25d366;
+  --color-wa-deep: #075e54;
+  --color-wa-chat: #efeae2;
+  --color-wa-out: #d9fdd3;
 
   --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-geist), sans-serif;
+  --font-serif: var(--font-instrument), Georgia, serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
   --font-urdu: var(--font-nastaliq), "Noto Nastaliq Urdu", serif;
 
-  --animate-marquee: marquee var(--dur, 60s) linear infinite;
-  --animate-marquee-rev: marquee var(--dur, 60s) linear infinite reverse;
+  --shadow-hard: 4px 4px 0 0 var(--color-ink);
+  --shadow-hard-lg: 8px 8px 0 0 var(--color-ink);
+  --shadow-hard-sm: 2px 2px 0 0 var(--color-ink);
+
+  --animate-marquee: marquee var(--dur, 40s) linear infinite;
+  --animate-marquee-rev: marquee var(--dur, 40s) linear infinite reverse;
   --animate-shimmer: shimmer 2.4s linear infinite;
   --animate-blink: blink 1s step-end infinite;
+  --animate-wobble: wobble 3.2s ease-in-out infinite;
 }
 
 @keyframes marquee {
@@ -37,13 +55,16 @@
 @keyframes blink {
   50% { opacity: 0; }
 }
+@keyframes wobble {
+  0%, 100% { transform: rotate(-2deg); }
+  50% { transform: rotate(2deg); }
+}
 
 html {
-  background: var(--color-ink);
-  color: var(--color-paper);
+  background: var(--color-paper);
+  color: var(--color-ink);
   -webkit-tap-highlight-color: transparent;
   overflow-x: clip;
-  scrollbar-color: #2c2f3d transparent;
 }
 html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-smooth { scroll-behavior: auto !important; }
@@ -51,42 +72,57 @@ html.lenis, html.lenis body { height: auto; }
 
 body {
   font-family: var(--font-sans);
-  font-feature-settings: "ss01", "cv11";
   overflow-x: clip;
 }
-::selection { background: var(--color-marigold); color: var(--color-ink); }
+::selection { background: var(--color-turmeric); color: var(--color-ink); }
 
-.urdu {
-  font-family: var(--font-urdu);
-  direction: rtl;
-  line-height: 2.1;
+/* the custom cursor replaces the system one (mouse only; see Cursor.tsx) */
+html.has-cursor, html.has-cursor * { cursor: none !important; }
+
+.display { font-family: var(--font-display); font-variation-settings: "wdth" 85; letter-spacing: -0.035em; }
+.serif-i { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.urdu { font-family: var(--font-urdu); direction: rtl; line-height: 2.1; }
+
+/* ledger paper: faint ruled lines and a red margin, like the distributor's khata */
+.ledger {
+  background-color: var(--color-paper);
+  background-image:
+    linear-gradient(90deg, transparent 47px, rgba(226, 64, 43, 0.28) 47px, rgba(226, 64, 43, 0.28) 49px, transparent 49px),
+    repeating-linear-gradient(180deg, transparent 0 31px, rgba(22, 21, 20, 0.06) 31px 32px);
 }
-
-/* film grain: a fixed SVG noise layer, so flat ink never looks like a template */
+/* paper fibre: a fixed SVG noise at very low strength, so flat colour never looks like a template */
 .grain::after {
   content: "";
   position: fixed;
   inset: -50%;
   pointer-events: none;
   z-index: 60;
-  opacity: 0.05;
+  opacity: 0.06;
+  mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-/* the custom cursor replaces the system one (mouse only; see Cursor.tsx) */
-html.has-cursor, html.has-cursor * { cursor: none !important; }
+/* stickers: ink outline + hard shadow; they press down when clicked */
+.sticker {
+  border: 2px solid var(--color-ink);
+  box-shadow: var(--shadow-hard);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.sticker-press:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 0 var(--color-ink); }
+.sticker-press:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 0 var(--color-ink); }
 
 .text-balance { text-wrap: balance; }
-.mask-fade-x { mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
-.mask-fade-b { mask-image: linear-gradient(180deg, #000 60%, transparent); }
+.mask-fade-x { mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
 
 .shimmer-text {
-  background: linear-gradient(90deg, var(--color-mute) 0%, var(--color-paper) 45%, var(--color-mute) 60%) 0 0 / 200% 100%;
+  background: linear-gradient(90deg, var(--color-mute) 0%, var(--color-ink) 45%, var(--color-mute) 60%) 0 0 / 200% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
   animation: var(--animate-shimmer);
 }
+
+:focus-visible { outline: 3px solid var(--color-turmeric); outline-offset: 2px; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; }

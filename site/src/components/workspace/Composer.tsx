@@ -37,9 +37,9 @@ export function Composer({ live, busy, onSend }: { live: boolean; busy: boolean;
             <button
               key={k}
               onClick={() => setTab(k)}
-              className={cn("relative flex-1 rounded-full px-2 py-2 text-[13px] font-medium transition-colors", tab === k ? "text-ink" : "text-paper/60 hover:text-paper")}
+              className={cn("relative flex-1 rounded-full px-2 py-2 text-[13px] font-medium transition-colors", tab === k ? "text-paper" : "text-ink/75 hover:text-ink")}
             >
-              {tab === k && <motion.span layoutId="ctab" className="absolute inset-0 rounded-full bg-paper" transition={{ type: "spring", stiffness: 420, damping: 32 }} />}
+              {tab === k && <motion.span layoutId="ctab" className="absolute inset-0 rounded-full bg-ink" transition={{ type: "spring", stiffness: 420, damping: 32 }} />}
               <span className="relative">{label}</span>
             </button>
           ))}
@@ -68,9 +68,9 @@ export function Composer({ live, busy, onSend }: { live: boolean; busy: boolean;
 
 function Offline() {
   return (
-    <div className="flex h-full flex-col items-center justify-center gap-3 rounded-2xl border border-dashed border-white/15 p-6 text-center">
+    <div className="flex h-full flex-col items-center justify-center gap-3 rounded-2xl border border-dashed border-ink/20 p-6 text-center">
       <div className="text-[15px] font-semibold">The live AI server is not on right now</div>
-      <p className="max-w-xs text-[13.5px] leading-relaxed text-paper/55">
+      <p className="max-w-xs text-[13.5px] leading-relaxed text-ink/75">
         Typing, recording and photos need the live server. The five samples still work: they show what Ordexa really read from
         them. Or download the app and run everything on your laptop.
       </p>
@@ -85,7 +85,7 @@ function SendButton({ disabled, busy, onClick, children }: { disabled?: boolean;
       onClick={onClick}
       whileTap={{ scale: 0.95 }}
       data-cursor={disabled || busy ? undefined : "Send"}
-      className={cn("inline-flex items-center gap-2 rounded-full px-5 py-3 text-[14px] font-semibold transition", disabled || busy ? "bg-white/10 text-paper/40" : "bg-green text-ink hover:brightness-110")}
+      className={cn("inline-flex items-center gap-2 rounded-full px-5 py-3 text-[14px] font-semibold transition", disabled || busy ? "border-2 border-ink/20 bg-ink/5 text-ink/75" : "border-2 border-ink bg-wa text-ink shadow-[3px_3px_0_0_#161514] hover:brightness-105")}
     >
       {busy ? "Ordexa is reading…" : children}
     </motion.button>
@@ -103,17 +103,17 @@ function TypeIt({ busy, onSend }: { busy: boolean; onSend: (s: Send) => void }) 
         onKeyDown={(e) => e.key === "Enter" && (e.metaKey || e.ctrlKey) && send()}
         dir="auto"
         placeholder="Type an order like a chemist shop would, in English, Roman Urdu or Urdu…"
-        className="min-h-[150px] flex-1 resize-none rounded-2xl border border-white/10 bg-[#0b141a] p-4 text-[15px] leading-relaxed text-paper outline-none transition focus:border-green/60"
+        className="min-h-[150px] flex-1 resize-none rounded-2xl border border-ink/20 bg-wa-chat p-4 text-[15px] leading-relaxed text-ink outline-none transition focus:border-wa/60"
       />
       <div className="flex flex-wrap gap-1.5">
         {EXAMPLES.map((e) => (
-          <button key={e} onClick={() => setText(e)} className={cn("max-w-full truncate rounded-full border border-white/10 px-3 py-1.5 text-[12px] text-paper/65 transition hover:border-white/30 hover:text-paper", /[؀-ۿ]/.test(e) && "font-urdu")}>
+          <button key={e} onClick={() => setText(e)} className={cn("max-w-full truncate rounded-full border border-ink/20 px-3 py-1.5 text-[12px] text-ink/75 transition hover:border-ink/20 hover:text-ink", /[؀-ۿ]/.test(e) && "font-urdu")}>
             {e.length > 38 ? e.slice(0, 38) + "…" : e}
           </button>
         ))}
       </div>
       <div className="flex items-center justify-between">
-        <span className="font-mono text-[11px] text-paper/35">{text.length}/600</span>
+        <span className="font-mono text-[11px] text-ink/75">{text.length}/600</span>
         <SendButton busy={busy} disabled={!text.trim()} onClick={send}>
           Send on WhatsApp ↗
         </SendButton>
@@ -182,23 +182,23 @@ function Record({ busy, onSend }: { busy: boolean; onSend: (s: Send) => void }) 
   };
 
   return (
-    <div className="flex h-full flex-col items-center justify-center gap-5 rounded-2xl bg-[#0b141a] p-5 text-center">
+    <div className="flex h-full flex-col items-center justify-center gap-5 rounded-2xl bg-wa-chat p-5 text-center">
       <div className="flex h-16 w-full max-w-xs items-center justify-center gap-[3px]">
         {levels.map((v, i) => (
-          <motion.span key={i} className={cn("w-[4px] rounded-full", state === "rec" ? "bg-green" : "bg-white/25")} animate={{ height: `${Math.round(v * 100)}%` }} transition={{ duration: 0.08 }} />
+          <motion.span key={i} className={cn("w-[4px] rounded-full", state === "rec" ? "bg-wa" : "bg-ink/25")} animate={{ height: `${Math.round(v * 100)}%` }} transition={{ duration: 0.08 }} />
         ))}
       </div>
-      <div className="font-mono text-sm text-paper/60">
+      <div className="font-mono text-sm text-ink/75">
         {state === "rec" ? `0:${String(Math.floor(secs)).padStart(2, "0")} / 1:00` : state === "done" ? "Recorded" : state === "denied" ? "Microphone blocked: allow it in the browser" : "Say an order, in Urdu, Roman Urdu or English"}
       </div>
       <motion.button
         onClick={state === "rec" ? stop : start}
         whileTap={{ scale: 0.9 }}
         data-cursor={state === "rec" ? "Stop" : "Record"}
-        className={cn("relative grid h-20 w-20 place-items-center rounded-full text-ink shadow-[0_0_0_8px_rgba(37,211,102,.12)]", state === "rec" ? "bg-coral" : "bg-green")}
+        className={cn("relative grid h-20 w-20 place-items-center rounded-full text-ink shadow-[0_0_0_8px_rgba(37,211,102,.12)]", state === "rec" ? "bg-rx" : "bg-wa")}
         aria-label={state === "rec" ? "Stop recording" : "Start recording"}
       >
-        {state === "rec" && <motion.span className="absolute inset-0 rounded-full border-2 border-coral" animate={{ scale: [1, 1.5], opacity: [0.8, 0] }} transition={{ duration: 1.2, repeat: Infinity }} />}
+        {state === "rec" && <motion.span className="absolute inset-0 rounded-full border-2 border-rx" animate={{ scale: [1, 1.5], opacity: [0.8, 0] }} transition={{ duration: 1.2, repeat: Infinity }} />}
         {state === "rec" ? <span className="h-6 w-6 rounded-md bg-ink" /> : <MicIcon />}
       </motion.button>
       {clip && (
@@ -209,7 +209,7 @@ function Record({ busy, onSend }: { busy: boolean; onSend: (s: Send) => void }) 
           </SendButton>
         </div>
       )}
-      <div className="text-[12px] text-paper/40">e.g. “Bhai das dabbe Augmentin aur paanch dabbe Risek bhej dein”</div>
+      <div className="text-[12px] text-ink/75">e.g. “Bhai das dabbe Augmentin aur paanch dabbe Risek bhej dein”</div>
     </div>
   );
 }
@@ -246,7 +246,7 @@ function Photo({ busy, onSend }: { busy: boolean; onSend: (s: Send) => void }) {
           setDrag(false);
           void take(e.dataTransfer.files[0]);
         }}
-        className={cn("flex min-h-[220px] flex-1 cursor-pointer flex-col items-center justify-center gap-2 overflow-hidden rounded-2xl border-2 border-dashed p-4 text-center transition", drag ? "border-green bg-green/10" : "border-white/15 bg-[#0b141a] hover:border-white/30")}
+        className={cn("flex min-h-[220px] flex-1 cursor-pointer flex-col items-center justify-center gap-2 overflow-hidden rounded-2xl border-2 border-dashed p-4 text-center transition", drag ? "border-wa bg-wa/10" : "border-ink/20 bg-wa-chat hover:border-ink/20")}
       >
         {img ? (
           // eslint-disable-next-line @next/next/no-img-element
@@ -255,13 +255,13 @@ function Photo({ busy, onSend }: { busy: boolean; onSend: (s: Send) => void }) {
           <>
             <span className="text-3xl">▣</span>
             <span className="text-[15px] font-medium">Drop a photo of a handwritten order list</span>
-            <span className="text-[12.5px] text-paper/45">or tap to choose one, or take one with your phone&apos;s camera</span>
+            <span className="text-[12.5px] text-ink/75">or tap to choose one, or take one with your phone&apos;s camera</span>
           </>
         )}
         <input type="file" accept="image/*" capture="environment" className="sr-only" onChange={(e) => void take(e.target.files?.[0])} />
       </label>
       <div className="flex items-center justify-between">
-        <button onClick={async () => take(new File([await (await fetch(asset("samples/photo-order-list.png"))).blob()], "list.png", { type: "image/png" }))} className="text-[12.5px] text-paper/55 underline-offset-4 hover:text-paper hover:underline">
+        <button onClick={async () => take(new File([await (await fetch(asset("samples/photo-order-list.png"))).blob()], "list.png", { type: "image/png" }))} className="text-[12.5px] text-ink/75 underline-offset-4 hover:text-ink hover:underline">
           Use the sample list
         </button>
         <SendButton busy={busy} disabled={!img} onClick={send}>
@@ -294,17 +294,17 @@ function Samples({ busy, live, onSend }: { busy: boolean; live: boolean; onSend:
           transition={{ delay: i * 0.05 }}
           whileHover={{ x: 4 }}
           data-cursor="Send"
-          className="flex w-full min-w-0 items-center gap-3 rounded-2xl border border-white/[0.08] bg-[#0b141a] p-3 text-left transition hover:border-white/25 disabled:opacity-50"
+          className="flex w-full min-w-0 items-center gap-3 rounded-2xl border border-ink/20 bg-wa-chat p-3 text-left transition hover:border-ink/20 disabled:opacity-50"
         >
-          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white/[0.06] font-mono text-[12px] text-paper/70">{s.kind === "text" ? "Aa" : s.kind === "photo" ? "▣" : "◉"}</span>
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white/[0.06] font-mono text-[12px] text-ink/70">{s.kind === "text" ? "Aa" : s.kind === "photo" ? "▣" : "◉"}</span>
           <span className="min-w-0">
             <span className="block text-[14px] font-medium">{s.label}</span>
-            <span className={cn("block truncate text-[12.5px] text-paper/45", s.id === "urdu" && "font-urdu")}>{s.text ?? (s.kind === "photo" ? "A photo of a handwritten list" : "A real noisy voice note")}</span>
+            <span className={cn("block truncate text-[12.5px] text-ink/75", s.id === "urdu" && "font-urdu")}>{s.text ?? (s.kind === "photo" ? "A photo of a handwritten list" : "A real noisy voice note")}</span>
           </span>
-          <span className="ml-auto text-paper/40">↗</span>
+          <span className="ml-auto text-ink/75">↗</span>
         </motion.button>
       ))}
-      <p className="mt-1 text-[12px] text-paper/40">
+      <p className="mt-1 text-[12px] text-ink/75">
         {live ? "Samples are sent to the live AI, like any message." : "Sample mode: these show Ordexa's real recorded output for each file."}
       </p>
     </div>
