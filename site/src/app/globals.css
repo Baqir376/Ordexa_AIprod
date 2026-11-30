@@ -9,20 +9,20 @@
  * Flat colour, ink outlines, hard offset shadows. No glows, no purple gradients.
  */
 @theme {
-  --color-paper: #fafaf8;
-  --color-paper-2: #f4f4f1;
-  --color-paper-3: #e7e6e1;
-  --color-ink: #141413;
-  --color-ink-2: #262624;
-  --color-ink-3: #45443f;
-  --color-mute: #6b6a64;
-  --color-bottle: #0f5d3e;
-  --color-bottle-2: #0b4a31;
-  --color-mint: #e8f3ed;
-  --color-rx: #b42318;
-  --color-rx-ink: #b42318; /* the stamp red, darkened for small text on paper (WCAG AA) */
-  --color-turmeric: #b45309;
-  --color-sky: #f4f4f1;
+  --color-paper: #f3eee3;
+  --color-paper-2: #e8e0cf;
+  --color-paper-3: #dcd2bd;
+  --color-ink: #161514;
+  --color-ink-2: #2a2723;
+  --color-ink-3: #4a453d;
+  --color-mute: #6f6a60;
+  --color-bottle: #0e5a3a;
+  --color-bottle-2: #0a4429;
+  --color-mint: #cde6d3;
+  --color-rx: #e2402b;
+  --color-rx-ink: #b3301d; /* the stamp red, darkened for small text on paper (WCAG AA) */
+  --color-turmeric: #f1b21a;
+  --color-sky: #a9cbea;
   --color-wa: #25d366;
   --color-wa-deep: #075e54;
   --color-wa-chat: #efeae2;
@@ -81,20 +81,21 @@ body {
   font-family: var(--font-sans);
   overflow-x: clip;
 }
-::selection { background: var(--color-mint); color: var(--color-ink); }
+::selection { background: var(--color-turmeric); color: var(--color-ink); }
 
 /* the custom cursor replaces the system one (mouse only; see Cursor.tsx) */
 html.has-cursor, html.has-cursor * { cursor: none !important; }
 
-/* one typeface, set tight for headings; emphasis is colour, not a second font */
-.display { font-family: var(--font-sans); letter-spacing: -0.035em; }
-.serif-i { font-style: normal; font-weight: inherit; }
+.display { font-family: var(--font-display); font-variation-settings: "wdth" 85; letter-spacing: -0.035em; }
+.serif-i { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
 .urdu { font-family: var(--font-urdu); direction: rtl; line-height: 2.1; }
 
 /* ledger paper: faint ruled lines and a red margin, like the distributor's khata */
 .ledger {
   background-color: var(--color-paper);
-  background-image: none;
+  background-image:
+    linear-gradient(90deg, transparent 47px, rgba(226, 64, 43, 0.28) 47px, rgba(226, 64, 43, 0.28) 49px, transparent 49px),
+    repeating-linear-gradient(180deg, transparent 0 31px, rgba(22, 21, 20, 0.06) 31px 32px);
 }
 /* paper fibre: a fixed SVG noise at very low strength, so flat colour never looks like a template */
 .grain::after {
@@ -103,15 +104,15 @@ html.has-cursor, html.has-cursor * { cursor: none !important; }
   inset: -50%;
   pointer-events: none;
   z-index: 60;
-  opacity: 0;
+  opacity: 0.06;
   mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 /* stickers: ink outline + hard shadow; they press down when clicked */
 .sticker {
-  border: 1px solid rgba(20, 20, 19, 0.1);
-  box-shadow: 0 1px 2px rgba(20, 20, 19, 0.04), 0 12px 32px -16px rgba(20, 20, 19, 0.18);
+  border: 2px solid var(--color-ink);
+  box-shadow: var(--shadow-hard);
   transition: transform 0.15s, box-shadow 0.15s;
 }
 .sticker-press:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 0 var(--color-ink); }
@@ -128,7 +129,7 @@ html.has-cursor, html.has-cursor * { cursor: none !important; }
   animation: var(--animate-shimmer);
 }
 
-:focus-visible { outline: 2px solid var(--color-bottle); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--color-turmeric); outline-offset: 2px; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; }

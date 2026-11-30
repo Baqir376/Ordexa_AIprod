@@ -44,7 +44,7 @@ export function Hero() {
 
   const sx = useMotionValue(-999);
   const sy = useMotionValue(-999);
-  const lamp = useMotionTemplate`radial-gradient(500px circle at ${sx}px ${sy}px, rgba(15,93,62,.06), transparent 70%)`;
+  const lamp = useMotionTemplate`radial-gradient(500px circle at ${sx}px ${sy}px, rgba(241,178,26,.09), transparent 70%)`;
   const [can3d, setCan3d] = useState<boolean | null>(null);
   const [lite, setLite] = useState(false);
   const [active, setActive] = useState(true);
@@ -75,7 +75,7 @@ export function Hero() {
     <>
       <section id="top" ref={ref} className="relative h-[240svh]">
         <div
-          className="sticky top-0 h-svh overflow-hidden bg-paper text-ink"
+          className="sticky top-0 h-svh overflow-hidden bg-[#0f0e0d] text-paper"
           onPointerMove={(e) => {
             sx.set(e.clientX);
             sy.set(e.clientY);
@@ -87,13 +87,13 @@ export function Hero() {
             className="pointer-events-none absolute inset-0"
             style={{
               background:
-                "radial-gradient(60% 50% at 50% 100%, rgba(15,93,62,.10), transparent 70%)",
+                "radial-gradient(70% 55% at 50% 105%, rgba(14,90,58,.75), transparent 70%), radial-gradient(45% 40% at 82% 8%, rgba(241,178,26,.22), transparent 70%), radial-gradient(35% 35% at 10% 20%, rgba(226,64,43,.14), transparent 70%)",
             }}
           />
           <div
             aria-hidden
-            className="pointer-events-none absolute inset-0 opacity-[0.6]"
-            style={{ backgroundImage: "linear-gradient(rgba(20,20,19,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(20,20,19,.05) 1px, transparent 1px)", backgroundSize: "64px 64px", maskImage: "radial-gradient(ellipse 70% 60% at 50% 40%, #000 20%, transparent 75%)" }}
+            className="pointer-events-none absolute inset-0 opacity-[0.07]"
+            style={{ backgroundImage: "linear-gradient(#f3eee3 1px, transparent 1px), linear-gradient(90deg, #f3eee3 1px, transparent 1px)", backgroundSize: "64px 64px", maskImage: "radial-gradient(ellipse 70% 60% at 50% 40%, #000 20%, transparent 75%)" }}
           />
           {/* the only light that moves is the one you hold: it follows the pointer */}
           <motion.div aria-hidden className="pointer-events-none absolute inset-0" style={{ background: lamp }} />
@@ -108,7 +108,7 @@ export function Hero() {
               <HeroScene scroll={scroll} active={active} lite={lite} />
             ) : can3d === false ? (
               <div className="flex h-full items-end justify-center pb-[12svh]">
-                <Mark className="h-56 w-56 text-ink" />
+                <Mark className="h-56 w-56 text-paper" />
               </div>
             ) : null}
           </motion.div>
@@ -118,26 +118,36 @@ export function Hero() {
             className="pointer-events-none relative z-20 mx-auto flex max-w-5xl flex-col items-center px-5 pt-[13svh] text-center md:pt-[14svh]"
           >
             <motion.div
-              className="mb-6 inline-flex items-center gap-2 rounded-full border border-black/10 bg-white py-1 pl-1 pr-3.5 text-[13px] font-medium text-ink/80"
+              className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] py-1 pl-1 pr-3.5 text-[13px] font-medium text-paper backdrop-blur"
               initial={{ opacity: 0, y: 12 }}
               animate={ready ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, ease: EASE }}
             >
-              <span className="rounded-full bg-mint px-2 py-0.5 text-[11px] font-semibold text-bottle">AI order desk + ERP</span>
+              <span className="rounded-full bg-turmeric px-2 py-0.5 text-[11px] font-bold text-ink">AI order desk + ERP</span>
               <span className="whitespace-nowrap">for Pakistan&apos;s medicine distributors</span>
             </motion.div>
-            <h1 className="display text-[clamp(2.4rem,6.8vw,5.8rem)] font-semibold leading-[1.0]">
+            <h1 className="display text-[clamp(2.5rem,8.2vw,7rem)] font-extrabold leading-[0.92]">
               <span className="block">{LINE1.map((w, i) => word(w, i, 0.1))}</span>
               <span className="block">
                 {LINE2.map((w, i) => (
-                  <span key={w} className={i === 0 ? "relative text-bottle" : undefined}>
+                  <span key={w} className={i === 0 ? "serif-i relative pr-[0.08em] text-turmeric" : undefined}>
                     {word(w, i, 0.35)}
+                    {i === 0 && (
+                      <svg viewBox="0 0 300 20" preserveAspectRatio="none" className="absolute -bottom-[0.02em] left-0 h-[0.16em] w-[90%] text-rx" aria-hidden>
+                        <motion.path
+                          d="M2 14 C 80 4, 200 4, 298 10" fill="none" stroke="currentColor" strokeWidth="9" strokeLinecap="round"
+                          initial={{ pathLength: 0 }}
+                          animate={ready ? { pathLength: 1 } : {}}
+                          transition={{ duration: 0.8, ease: EASE, delay: 1.0 }}
+                        />
+                      </svg>
+                    )}
                   </span>
                 ))}
               </span>
             </h1>
             <motion.p
-              className="mt-6 max-w-xl text-pretty text-[16px] leading-relaxed text-ink/65 md:text-[18px]"
+              className="mt-6 max-w-xl text-pretty text-[16px] leading-relaxed text-paper/75 md:text-[18px]"
               initial={{ opacity: 0, y: 16, filter: "blur(6px)" }}
               animate={ready ? { opacity: 1, y: 0, filter: "blur(0px)" } : {}}
               transition={{ duration: 0.8, ease: EASE, delay: 0.7 }}
@@ -165,11 +175,11 @@ export function Hero() {
             style={{ opacity: outro, y: outroY }}
             className="pointer-events-none absolute inset-x-0 top-[14svh] z-10 px-5 text-center"
           >
-            <div className="text-[13px] font-semibold uppercase tracking-[0.18em] text-bottle">Read · matched · asked · approved</div>
-            <div className="display mt-3 text-[clamp(2.2rem,5.4vw,4.6rem)] font-semibold leading-[1.02]">
+            <div className="font-mono text-[12px] font-semibold uppercase tracking-[0.22em] text-turmeric">Read · matched · asked · approved</div>
+            <div className="display mt-3 text-[clamp(2.2rem,6vw,5rem)] font-extrabold leading-[0.95]">
               Every order, one bill.
               <br />
-              <span className="serif-i text-bottle">Nothing typed by hand.</span>
+              <span className="serif-i font-normal text-turmeric">Nothing typed by hand.</span>
             </div>
           </motion.div>
 
@@ -178,11 +188,11 @@ export function Hero() {
       </section>
 
       {/* the full loop, step by step */}
-      <section className="relative border-t border-black/5 bg-paper-2 pb-24 pt-20 md:pb-32 md:pt-28">
+      <section className="relative bg-paper-2 pb-24 pt-20 md:pb-32 md:pt-28">
         <div className="mx-auto max-w-6xl px-4 md:px-8">
           <Kicker tone="light">One order, start to finish</Kicker>
-          <h2 className="display mb-10 max-w-3xl text-balance text-[clamp(2rem,4.8vw,3.8rem)] font-semibold leading-[1.05]">
-            Watch Shifa Pharmacy&apos;s real order become <span className="serif-i text-bottle">bill W-000001.</span>
+          <h2 className="display mb-10 max-w-3xl text-balance text-[clamp(2rem,4.8vw,3.8rem)] font-extrabold leading-[0.98]">
+            Watch Shifa Pharmacy&apos;s real order become <span className="serif-i font-normal text-bottle">bill W-000001.</span>
           </h2>
           <StageTilt>
             <HeroMachine start={ready} />
@@ -194,7 +204,7 @@ export function Hero() {
               ["0", "bills without a person's approval"],
             ].map(([n, l]) => (
               <div key={l}>
-                <dt className="display text-4xl font-semibold md:text-5xl">{n}</dt>
+                <dt className="display text-4xl font-extrabold md:text-5xl">{n}</dt>
                 <dd className="mt-1.5 text-[12.5px] leading-snug text-ink/75 md:text-[13.5px]">{l}</dd>
               </div>
             ))}
@@ -213,12 +223,12 @@ function ScrollHint({ ready, progress }: { ready: boolean; progress: ReturnType<
         initial={{ opacity: 0 }}
         animate={ready ? { opacity: 1 } : {}}
         transition={{ delay: 1.6 }}
-        className="flex flex-col items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-ink/50"
+        className="flex flex-col items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-paper/70"
       >
         scroll
-        <span className="relative h-9 w-px overflow-hidden bg-black/10">
+        <span className="relative h-9 w-[2px] overflow-hidden bg-white/15">
           <motion.span
-            className="absolute inset-x-0 top-0 h-3 bg-bottle"
+            className="absolute inset-x-0 top-0 h-3 bg-turmeric"
             animate={{ y: [-12, 36] }}
             transition={{ duration: 1.4, repeat: Infinity, ease: "easeInOut" }}
           />
@@ -237,7 +247,7 @@ function StageTilt({ children }: { children: React.ReactNode }) {
   return (
     <div ref={ref} style={{ perspective: 1600 }}>
       <motion.div style={{ rotateX, scale }} className="origin-top">
-        <div className="relative rounded-[28px] border border-black/10 bg-white p-3 shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] md:p-8">
+        <div className="relative rounded-[28px] border-2 border-ink bg-white p-3 shadow-[8px_8px_0_0_#161514] md:p-8">
           {children}
         </div>
       </motion.div>
@@ -267,8 +277,8 @@ export function Magnetic({ href, primary, cursor, children }: { href: string; pr
       whileTap={{ scale: 0.96 }}
       className={
         primary
-          ? "group inline-flex items-center gap-2 rounded-full border border-black/10 bg-bottle px-6 py-3.5 text-[15px] font-semibold text-white shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] transition-shadow hover:shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] active:shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)]"
-          : "inline-flex items-center gap-2 rounded-full border border-black/10 bg-white px-6 py-3.5 text-[15px] font-semibold text-ink shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] transition-shadow hover:shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] active:shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)]"
+          ? "group inline-flex items-center gap-2 rounded-full border-2 border-ink bg-turmeric px-6 py-3.5 text-[15px] font-bold text-ink shadow-[4px_4px_0_0_#161514] transition-shadow hover:shadow-[6px_6px_0_0_#161514] active:shadow-[1px_1px_0_0_#161514]"
+          : "inline-flex items-center gap-2 rounded-full border-2 border-ink bg-white px-6 py-3.5 text-[15px] font-semibold text-ink shadow-[4px_4px_0_0_#161514] transition-shadow hover:shadow-[6px_6px_0_0_#161514] active:shadow-[1px_1px_0_0_#161514]"
       }
     >
       {children}

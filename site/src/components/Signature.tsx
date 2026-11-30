@@ -19,7 +19,7 @@ export function ScrollWords() {
   const words = STATEMENT.split(" ");
   return (
     <section className="relative bg-paper px-5 py-28 md:px-8 md:py-40">
-      <div ref={ref} className="display mx-auto max-w-5xl text-[clamp(1.8rem,4.2vw,3.6rem)] font-semibold leading-[1.12]">
+      <div ref={ref} className="display mx-auto max-w-5xl text-[clamp(1.9rem,4.6vw,4rem)] font-extrabold leading-[1.08]">
         {words.map((w, i) => (
           <Word key={i} w={w} p={scrollYProgress} at={i / words.length} accent={["Ordexa", "asks", "approve."].includes(w)} />
         ))}
@@ -32,7 +32,7 @@ function Word({ w, p, at, accent }: { w: string; p: MotionValue<number>; at: num
   const opacity = useTransform(p, [at - 0.04, at + 0.02], [0.12, 1]);
   const y = useTransform(p, [at - 0.04, at + 0.02], [8, 0]);
   return (
-    <motion.span style={{ opacity, y }} className={cn("mr-[0.25em] inline-block", accent && "serif-i text-bottle")}>
+    <motion.span style={{ opacity, y }} className={cn("mr-[0.25em] inline-block", accent && "serif-i font-normal text-bottle")}>
       {w}
     </motion.span>
   );
@@ -143,21 +143,21 @@ export function PlayMatcher() {
   const open = lines.filter((l) => !chosen(l)).length;
 
   return (
-    <section className="relative overflow-hidden border-y border-black/5 bg-paper-2 py-24 text-ink md:py-32">
+    <section className="relative overflow-hidden bg-[#0f0e0d] py-24 text-paper md:py-32">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0"
-        style={{ background: "none" }}
+        style={{ background: "radial-gradient(50% 60% at 15% 100%, rgba(14,90,58,.55), transparent 70%), radial-gradient(40% 50% at 90% 0%, rgba(241,178,26,.14), transparent 70%)" }}
       />
       <div className="relative mx-auto max-w-6xl px-5 md:px-8">
-        <Kicker tone="light">Go on, be the shop</Kicker>
-        <h2 className="display max-w-3xl text-[clamp(2.3rem,5.4vw,4.4rem)] font-semibold leading-[1.02]">
-          Type an order like a chemist would. <span className="serif-i text-bottle">Watch it become a bill.</span>
+        <Kicker>Go on, be the shop</Kicker>
+        <h2 className="display max-w-3xl text-[clamp(2.3rem,5.4vw,4.4rem)] font-extrabold leading-[0.95]">
+          Type an order like a chemist would. <span className="serif-i font-normal text-turmeric">Watch it become a bill.</span>
         </h2>
         <div className="mt-12 grid gap-6 lg:grid-cols-[1.05fr_1fr]">
           {/* the message */}
-          <div className="rounded-[24px] border border-black/10 bg-white p-2 shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)]">
-            <div className="flex items-center gap-2 px-4 pb-2 pt-3 text-[12px] text-ink/60">
+          <div className="rounded-[28px] border border-white/12 bg-white/[0.06] p-2 shadow-[0_30px_80px_-30px_rgba(0,0,0,.8)] backdrop-blur-xl">
+            <div className="flex items-center gap-2 px-4 pb-2 pt-3 text-[12px] text-paper/70">
               <span className="h-2 w-2 rounded-full bg-wa" /> WhatsApp · to Demo Pharma Distributors
             </div>
             <div className="relative rounded-[22px] bg-wa-chat p-4 text-ink">
@@ -172,7 +172,7 @@ export function PlayMatcher() {
                 rows={4}
                 aria-label="Type an order as a chemist shop"
                 placeholder={focus ? "e.g. 10 dabbe augmentin 625 aur 5 patte risek" : ph}
-                className="w-full resize-none rounded-2xl rounded-tr-sm border border-black/10 bg-wa-out p-4 text-[18px] leading-relaxed text-ink shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] outline-none placeholder:text-ink/45"
+                className="w-full resize-none rounded-2xl rounded-tr-sm border-2 border-ink bg-wa-out p-4 text-[18px] leading-relaxed text-ink shadow-[4px_4px_0_0_#161514] outline-none placeholder:text-ink/45"
               />
               <div className="mt-3 flex flex-wrap gap-2">
                 {EXAMPLES.map((e, i) => (
@@ -190,10 +190,10 @@ export function PlayMatcher() {
                 ))}
               </div>
             </div>
-            <div className="px-4 py-3 text-[12px] text-ink/60">
+            <div className="px-4 py-3 text-[12px] text-paper/60">
               {ignored.length > 0 && (
                 <span>
-                  Skipped as chat: <span className="text-ink/80">{ignored.join(", ")}</span> ·{" "}
+                  Skipped as chat: <span className="text-paper/85">{ignored.join(", ")}</span> ·{" "}
                 </span>
               )}
               Preview reader in your browser. The real AI also reads Urdu script, voice notes and photos.
@@ -201,13 +201,13 @@ export function PlayMatcher() {
           </div>
 
           {/* the bill, assembling itself */}
-          <div className="relative rounded-[24px] border border-black/10 bg-white p-5 text-ink shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] md:p-6">
+          <div className="relative rounded-[28px] border-2 border-ink bg-paper p-5 text-ink shadow-[8px_8px_0_0_#f1b21a] md:p-6">
             <div className="mb-4 flex items-center justify-between">
               <div>
                 <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink/75">Draft bill · live</div>
-                <div className="display text-xl font-semibold">Madina Medical Store</div>
+                <div className="display text-2xl font-extrabold">Madina Medical Store</div>
               </div>
-              <span className={cn("rounded-full px-3 py-1 text-[11px] font-bold", !lines.length ? "bg-ink/10" : open ? "bg-amber-100 text-amber-800" : "bg-mint text-bottle")}>
+              <span className={cn("rounded-full px-3 py-1 text-[11px] font-bold", !lines.length ? "bg-ink/10" : open ? "bg-turmeric/50" : "bg-mint text-bottle")}>
                 {!lines.length ? "Waiting…" : open ? `${open} to ask the shop` : "Ready to approve"}
               </span>
             </div>
@@ -224,7 +224,7 @@ export function PlayMatcher() {
                         animate={{ opacity: 1, x: 0, rotate: 0, scale: 1 }}
                         exit={{ opacity: 0, x: 40, scale: 0.9 }}
                         transition={{ type: "spring", stiffness: 380, damping: 28 }}
-                        className={cn("rounded-xl border border-black/10 p-3", c ? "bg-white" : "bg-amber-50")}
+                        className={cn("rounded-xl border-2 border-ink p-3", c ? "bg-white" : "bg-turmeric/40")}
                       >
                         <div className="flex items-center gap-3">
                           <span className="grid h-10 min-w-10 place-items-center rounded-lg bg-ink px-2 font-mono text-[13px] font-bold text-paper">{l.qty}</span>
@@ -245,7 +245,7 @@ export function PlayMatcher() {
                                   setPicks({ ...picks, [l.key]: k });
                                   sfx("pop");
                                 }}
-                                className="rounded-lg border border-black/10 bg-white px-2 py-1 text-[12px] font-medium shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] transition active:translate-y-px"
+                                className="rounded-lg border-2 border-ink bg-white px-2 py-1 text-[12px] font-medium shadow-[2px_2px_0_0_#161514] transition active:translate-y-px"
                               >
                                 {k + 1}) {o.name}
                               </button>
@@ -257,20 +257,20 @@ export function PlayMatcher() {
                   })}
                 </AnimatePresence>
                 {!lines.length && (
-                  <li className="grid h-[180px] place-items-center rounded-xl border border-dashed border-ink/25 text-center text-[14px] text-ink/70">
+                  <li className="grid h-[180px] place-items-center rounded-xl border-2 border-dashed border-ink/25 text-center text-[14px] text-ink/70">
                     Lines appear here as you type
                   </li>
                 )}
               </motion.ul>
             </LayoutGroup>
-            <div className="mt-4 flex items-end justify-between border-t border-dashed border-ink/30 pt-4">
+            <div className="mt-4 flex items-end justify-between border-t-2 border-dashed border-ink/30 pt-4">
               <div>
                 <div className="text-[11px] uppercase tracking-[0.18em] text-ink/75">Total</div>
                 <Money value={total} />
               </div>
               <a
                 href={asset(`app/${text ? `?text=${encodeURIComponent(text)}` : ""}`)}
-                className="rounded-full border border-black/10 bg-bottle px-5 py-3 text-[14px] font-semibold text-white shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] transition hover:-translate-y-0.5"
+                className="rounded-full border-2 border-ink bg-bottle px-5 py-3 text-[14px] font-bold text-paper shadow-[3px_3px_0_0_#161514] transition hover:-translate-y-0.5"
               >
                 Read it with the real AI →
               </a>
@@ -289,5 +289,5 @@ function Money({ value }: { value: number }) {
     const c = animate(mv, value, { duration: 0.6, ease: EASE });
     return () => c.stop();
   }, [value, mv]);
-  return <motion.div className="display text-3xl font-semibold tabular-nums">{text}</motion.div>;
+  return <motion.div className="display text-3xl font-extrabold tabular-nums">{text}</motion.div>;
 }

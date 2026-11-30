@@ -39,18 +39,18 @@ export function HowItWorks() {
   useMotionValueEvent(scrollYProgress, "change", (v) => setActive(Math.min(STEPS.length - 1, Math.max(0, Math.floor(v * STEPS.length)))));
 
   return (
-    <section id="how" ref={ref} className="relative isolate border-t border-black/10 bg-paper-2 text-ink">
+    <section id="how" ref={ref} className="relative isolate border-t-2 border-ink bg-paper-2 text-ink">
       <div className="mx-auto max-w-7xl px-5 pt-24 md:px-8 md:pt-32">
         <Kicker tone="light">How it works</Kicker>
-        <h2 className="display max-w-3xl text-balance text-[clamp(2.3rem,5.4vw,4.4rem)] font-semibold leading-[1.02]">
-          From a noisy voice note <span className="serif-i text-bottle">to an approved bill.</span>
+        <h2 className="display max-w-3xl text-balance text-[clamp(2.3rem,5.4vw,4.4rem)] font-extrabold leading-[0.95]">
+          From a noisy voice note <span className="serif-i font-normal text-bottle">to an approved bill.</span>
         </h2>
       </div>
       <div className="mx-auto grid max-w-7xl gap-10 px-5 pb-24 md:px-8 lg:grid-cols-[1fr_1.1fr] lg:pb-40">
         <div className="relative min-w-0 pl-10 md:pl-14">
           {/* tracing beam */}
           <div className="absolute bottom-0 left-3 top-0 w-px bg-ink/10 md:left-5">
-            <motion.div className="absolute inset-x-0 top-0 h-full origin-top bg-gradient-to-b from-bottle to-bottle" style={{ scaleY: beam }} />
+            <motion.div className="absolute inset-x-0 top-0 h-full origin-top bg-gradient-to-b from-wa via-turmeric to-bottle" style={{ scaleY: beam }} />
           </div>
           {STEPS.map((s, i) => (
             <StepBlock key={s.n} i={i} step={s} active={active === i} />
@@ -72,7 +72,7 @@ function StepBlock({ i, step, active }: { i: number; step: (typeof STEPS)[number
       <motion.span
         className={cn(
           "absolute -left-[30px] grid h-5 w-5 place-items-center rounded-full border-2 transition-colors duration-500 md:-left-[46px]",
-          active ? "border-bottle bg-bottle" : "border-black/15 bg-white",
+          active ? "border-ink bg-turmeric" : "border-ink/20 bg-paper",
         )}
         animate={{ scale: active ? 1.15 : 1 }}
       />
@@ -99,10 +99,10 @@ function StepBlock({ i, step, active }: { i: number; step: (typeof STEPS)[number
 
 function Stage({ active }: { active: number }) {
   return (
-    <div className="relative h-full overflow-hidden rounded-[28px] border border-black/10 bg-white p-6 text-ink shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] md:p-8">
+    <div className="relative h-full overflow-hidden rounded-[28px] border-2 border-ink bg-ink p-6 text-paper shadow-[8px_8px_0_0_#0e5a3a] md:p-8">
       <div
         className="pointer-events-none absolute inset-0 opacity-60"
-        style={{ backgroundImage: "radial-gradient(rgba(20,20,19,.05) 1px, transparent 1px)", backgroundSize: "18px 18px" }}
+        style={{ backgroundImage: "radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px)", backgroundSize: "18px 18px" }}
       />
       <AnimatePresence mode="wait">
         <motion.div
@@ -135,14 +135,14 @@ function Arrive() {
   ];
   return (
     <div>
-      <div className="mb-4 font-mono text-xs uppercase tracking-[0.2em] text-ink/70">WhatsApp orders · today</div>
+      <div className="mb-4 font-mono text-xs uppercase tracking-[0.2em] text-paper/80">WhatsApp orders · today</div>
       <div className="space-y-2.5">
         {rows.map(([shop, text, kind, n], i) => (
-          <motion.div key={shop} {...item(i)} className="flex items-center gap-3 rounded-2xl border border-black/10 bg-paper-2 p-3.5">
+          <motion.div key={shop} {...item(i)} className="flex items-center gap-3 rounded-2xl border border-white/[0.07] bg-ink-2 p-3.5">
             <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-bottle text-xs font-bold">{shop.split(" ").map((w) => w[0]).slice(0, 2).join("")}</span>
             <div className="min-w-0 flex-1">
               <div className="text-sm font-semibold">{shop}</div>
-              <div className={cn("truncate text-[13px] text-ink/70", kind === "urdu" && "urdu text-right text-[13px] leading-[2]")}>{text}</div>
+              <div className={cn("truncate text-[13px] text-paper/80", kind === "urdu" && "urdu text-right text-[13px] leading-[2]")}>{text}</div>
             </div>
             <span className="grid h-5 min-w-5 place-items-center rounded-full bg-wa px-1.5 text-[11px] font-bold text-ink">{n}</span>
           </motion.div>
@@ -165,25 +165,25 @@ function Read() {
         <Wave />
         <span className="font-mono text-[11px] text-white/60">street noise</span>
       </div>
-      <motion.div {...item(1)} className="mt-4 rounded-2xl border border-black/10 bg-paper-2 p-4">
-        <div className="mb-1 font-mono text-[11px] uppercase tracking-[0.18em] text-ink/70">Ordexa heard</div>
+      <motion.div {...item(1)} className="mt-4 rounded-2xl border border-white/10 bg-ink-2 p-4">
+        <div className="mb-1 font-mono text-[11px] uppercase tracking-[0.18em] text-paper/80">Ordexa heard</div>
         <div className="text-[17px]">“glue ko phage 30 box, concord 10 box aur lowprint 7 box chahie”</div>
       </motion.div>
       <div className="mt-4 space-y-2">
         {map.map(([heard, prod, score, qty, ok], i) => (
           <motion.div key={heard} {...item(i + 2)} className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1.4fr)] items-center gap-2 text-[13px] md:gap-3 md:text-[13.5px]">
-            <span className="truncate rounded-lg bg-amber-50 px-2.5 py-1.5 font-mono text-amber-800">{heard}</span>
+            <span className="truncate rounded-lg bg-turmeric/15 px-2.5 py-1.5 font-mono text-turmeric">{heard}</span>
             <motion.span
-              className="text-ink/70"
+              className="text-paper/80"
               initial={{ scaleX: 0 }}
               animate={{ scaleX: 1 }}
               transition={{ delay: 0.6 + i * 0.12, duration: 0.4 }}
             >
               ⟶
             </motion.span>
-            <span className={cn("flex items-center justify-between gap-2 rounded-lg px-2.5 py-1.5", ok ? "bg-mint" : "bg-paper-2")}>
+            <span className={cn("flex items-center justify-between gap-2 rounded-lg px-2.5 py-1.5", ok ? "bg-wa/15" : "bg-white/5")}>
               <span className="truncate font-medium">{prod}</span>
-              <span className="font-mono text-[11px] text-ink/70">{score}</span>
+              <span className="font-mono text-[11px] text-paper/80">{score}</span>
             </span>
           </motion.div>
         ))}
@@ -198,7 +198,7 @@ function Wave() {
       {Array.from({ length: 34 }, (_, i) => (
         <motion.span
           key={i}
-          className="w-[3px] rounded-full bg-ink/50"
+          className="w-[3px] rounded-full bg-white/70"
           initial={{ height: "15%" }}
           animate={{ height: ["15%", `${30 + ((i * 41) % 65)}%`, "20%"] }}
           transition={{ duration: 1.1, repeat: 2, repeatType: "mirror", delay: i * 0.02 }}
@@ -215,11 +215,11 @@ function Ask() {
     return () => clearTimeout(t);
   }, []);
   return (
-    <div className="mx-auto w-full max-w-sm overflow-hidden rounded-[24px] border border-black/10 bg-wa-chat">
+    <div className="mx-auto w-full max-w-sm overflow-hidden rounded-[24px] border border-white/10 bg-wa-chat">
       <div className="bg-wa-deep px-4 py-2.5 text-sm font-semibold">City Care Pharmacy</div>
       <div className="flex flex-col gap-2 p-3 text-[13px]">
         <motion.div {...item(0)} className="self-start rounded-xl rounded-tl-sm bg-white text-ink px-3 py-2">
-          <span className="font-medium text-bottle">Ordexa</span>
+          <span className="font-medium text-wa">Ordexa</span>
           <br />
           &apos;concord (conc)&apos; mein se konsa chahiye? Number likh dein:
           <span className="mt-1 block font-mono text-[12px] text-white/75">
@@ -265,7 +265,7 @@ function Approve() {
   return (
     <div className="relative">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={asset("shots/04-order-detail.png")} alt="Order detail screen in Ordexa" className="rounded-xl border border-black/10 opacity-90" />
+      <img src={asset("shots/04-order-detail.png")} alt="Order detail screen in Ordexa" className="rounded-xl border border-white/10 opacity-90" />
       <div className="absolute -bottom-2 left-4 right-4 space-y-2">
         {chips.map(([k, v], i) => (
           <motion.div
@@ -273,11 +273,11 @@ function Approve() {
             initial={{ opacity: 0, y: 20, scale: 0.95 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ delay: 0.3 + i * 0.18, type: "spring", stiffness: 300, damping: 24 }}
-            className="flex items-center gap-3 rounded-xl border border-black/10 bg-white/95 px-3.5 py-2.5 text-[13px] backdrop-blur-md"
+            className="flex items-center gap-3 rounded-xl border border-white/10 bg-ink-2/90 px-3.5 py-2.5 text-[13px] backdrop-blur-md"
           >
-            <span className="w-20 font-mono text-[11px] uppercase tracking-wider text-bottle">{k}</span>
+            <span className="w-20 font-mono text-[11px] uppercase tracking-wider text-turmeric">{k}</span>
             <span>{v}</span>
-            <span className="ml-auto text-bottle">✓</span>
+            <span className="ml-auto text-wa">✓</span>
           </motion.div>
         ))}
       </div>

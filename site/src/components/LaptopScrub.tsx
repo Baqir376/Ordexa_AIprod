@@ -75,10 +75,10 @@ export function LaptopScrub() {
   useMotionValueEvent(play, "change", draw);
 
   return (
-    <section id="desk" ref={ref} className="relative h-[420svh] border-y border-black/5 bg-paper-2 text-ink">
+    <section id="desk" ref={ref} className="relative h-[420svh] bg-bottle text-paper">
       <div className="sticky top-0 isolate flex h-svh flex-col items-center justify-center overflow-hidden px-4">
         <div className="mb-6 text-center md:mb-10">
-          <Kicker tone="light">The order desk</Kicker>
+          <Kicker tone="paper">The order desk</Kicker>
         </div>
         <motion.div style={{ scale, rotateY: turn, rotateX: tilt, transformPerspective: 2200 }} className="relative w-[min(92vw,1000px)] [transform-style:preserve-3d]">
           {/* lid with the screen */}
@@ -90,7 +90,7 @@ export function LaptopScrub() {
             </div>
           </motion.div>
           {/* base */}
-          <div className="relative mx-[-4%] h-[18px] rounded-b-[18px] bg-gradient-to-b from-[#c9c6be] to-[#8f8c86] shadow-[0_40px_80px_-30px_rgba(20,20,19,.35)] md:h-[22px]">
+          <div className="relative mx-[-4%] h-[18px] rounded-b-[18px] bg-gradient-to-b from-[#c9c6be] to-[#8f8c86] shadow-[0_40px_80px_-20px_rgba(0,0,0,.8)] md:h-[22px]">
             <div className="absolute left-1/2 top-0 h-[6px] w-[16%] -translate-x-1/2 rounded-b-lg bg-black/25" />
           </div>
         </motion.div>
@@ -116,8 +116,8 @@ function Captions({ p }: { p: ReturnType<typeof useSpring> }) {
           animate={j === i ? { opacity: 1, y: 0, filter: "blur(0px)" } : { opacity: 0, y: j < i ? -20 : 20, filter: "blur(8px)" }}
           transition={{ duration: 0.5 }}
         >
-          <div className="display text-[clamp(1.5rem,3vw,2.4rem)] font-semibold">{c.title}</div>
-          <div className="mt-2 text-[15px] text-ink/60">{c.body}</div>
+          <div className="display text-[clamp(1.5rem,3vw,2.4rem)] font-extrabold">{c.title}</div>
+          <div className="mt-2 text-[15px] text-paper/75">{c.body}</div>
         </motion.div>
       ))}
     </div>

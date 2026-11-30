@@ -6,12 +6,12 @@
  */
 export function Backdrop() {
   return (
-    <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-paper-2">
+    <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-[#f6f2ea]">
       <div
         className="absolute inset-0"
         style={{
           background:
-            "radial-gradient(60% 50% at 50% 0%, rgba(15,93,62,.05), transparent 70%)",
+            "radial-gradient(55% 45% at 0% 0%, rgba(205,230,211,.95), transparent 70%), radial-gradient(50% 45% at 100% 10%, rgba(169,203,234,.85), transparent 70%), radial-gradient(45% 40% at 70% 100%, rgba(241,178,26,.28), transparent 70%), radial-gradient(35% 35% at 10% 95%, rgba(226,64,43,.10), transparent 70%)",
         }}
       />
       <div

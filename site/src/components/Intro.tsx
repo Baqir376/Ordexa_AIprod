@@ -67,7 +67,7 @@ export function Intro({ children }: { children: React.ReactNode }) {
               transition={{ duration: 0.6, times: [0, 0.25, 1] }}
             >
               <svg className="h-full w-full" preserveAspectRatio="none" viewBox="0 0 100 100">
-                <line x1="62" y1="0" x2="38" y2="100" stroke="#0f5d3e" strokeWidth="0.35" vectorEffect="non-scaling-stroke" />
+                <line x1="62" y1="0" x2="38" y2="100" stroke="#e2402b" strokeWidth="0.35" vectorEffect="non-scaling-stroke" />
               </svg>
             </motion.div>
             <motion.div

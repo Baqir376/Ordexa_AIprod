@@ -12,7 +12,7 @@ import { markParts } from "./markGeometry";
 export type ScrollRef = { current: number };
 
 // ring = pharmacy green, blade = stamp red, X = turmeric (the "Counter" palette)
-const PART_COLORS = ["#1c1c1a", "#0f5d3e", "#1c1c1a", "#1c1c1a"];
+const PART_COLORS = ["#0e5a3a", "#e2402b", "#f1b21a", "#f1b21a"];
 
 /**
  * Hero 3D: the Ordexa mark as a glossy desk toy standing on the paper, turning toward the pointer. WhatsApp orders
@@ -89,7 +89,7 @@ function Rig({ scroll, lite }: { scroll: ScrollRef; lite: boolean }) {
         <Orbiters scroll={scroll} small={small} lite={lite} />
       </group>
       <BillOut scroll={scroll} small={small} />
-      <ContactShadows position={[0, small ? -2.25 : -2.3, 0]} opacity={0.25} scale={9} blur={2.8} far={3} resolution={lite ? 256 : 512} color="#141413" />
+      <ContactShadows position={[0, small ? -2.25 : -2.3, 0]} opacity={0.7} scale={9} blur={2.4} far={3} resolution={lite ? 256 : 512} color="#000000" />
     </>
   );
 }
@@ -145,7 +145,7 @@ function BillOut({ scroll, small }: { scroll: ScrollRef; small: boolean }) {
   return (
     <group ref={bill}>
       <Html center transform distanceFactor={small ? 2.6 : 3.8} zIndexRange={[4, 0]} style={{ pointerEvents: "none" }}>
-        <div className="relative w-[230px] rounded-md border border-black/10 bg-white p-3 font-mono text-[11px] text-ink shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)]">
+        <div className="relative w-[230px] rounded-md border-2 border-ink bg-white p-3 font-mono text-[11px] text-ink shadow-[5px_5px_0_0_#161514]">
           <div className="flex justify-between font-sans text-[12px] font-bold">
             <span>Bill W-000001</span>
             <span>Shifa Pharmacy</span>
@@ -155,8 +155,8 @@ function BillOut({ scroll, small }: { scroll: ScrollRef; small: boolean }) {
             <div className="flex justify-between"><span>Risek sachet ×5</span><span>1,500</span></div>
             <div className="flex justify-between"><span>Gaviscon ×3</span><span>600</span></div>
           </div>
-          <div className="mt-1.5 flex justify-between border-t border-dashed border-ink/40 pt-1 font-bold"><span>Total</span><span>Rs 9,900</span></div>
-          <div className="absolute -right-3 -top-4 rotate-[-10deg] rounded border-2 border-bottle bg-white/90 px-2 py-0.5 font-sans text-[11px] font-bold uppercase tracking-wider text-bottle">Approved</div>
+          <div className="mt-1.5 flex justify-between border-t-2 border-dashed border-ink/40 pt-1 font-bold"><span>Total</span><span>Rs 9,900</span></div>
+          <div className="absolute -right-3 -top-4 rotate-[-10deg] rounded border-[3px] border-rx bg-white/80 px-2 py-0.5 font-sans text-[11px] font-black uppercase tracking-wider text-rx">Approved</div>
         </div>
       </Html>
     </group>
@@ -164,7 +164,7 @@ function BillOut({ scroll, small }: { scroll: ScrollRef; small: boolean }) {
 }
 
 function Card({ kind }: { kind: string }) {
-  const base = "rounded-2xl rounded-tl-sm border border-black/10 bg-white px-3 py-2 text-[12px] text-ink shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)]";
+  const base = "rounded-2xl rounded-tl-sm border-2 border-ink bg-white px-3 py-2 text-[12px] text-ink shadow-[4px_4px_0_0_#161514]";
   if (kind === "text") return <div className={`${base} w-[210px] bg-wa-out`}>bhai 10 dabbe Augmentin 625 aur 5 patte Risek 20mg bhej do</div>;
   if (kind === "urdu") return <div className={`${base} urdu w-[200px] bg-wa-out text-right text-[13px]`}>دس ڈبے پیناڈول ایکسٹرا بھیج دیں</div>;
   if (kind === "voice")

@@ -66,10 +66,8 @@ function startPad() {
   };
 }
 
-const ENABLED = false; // sound is off on the professional site; kept for a possible opt-in later
-
 export function sfx(kind: Fx) {
-  if (muted || !ENABLED) return;
+  if (muted) return;
   const c = ensure();
   if (!c || !master) return;
   const t = c.currentTime;

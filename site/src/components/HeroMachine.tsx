@@ -51,14 +51,14 @@ export function HeroMachine({ start }: { start: boolean }) {
 
       {/* ---------- WhatsApp phone ---------- */}
       <motion.div
-        className="absolute left-0 top-0 w-[82%] overflow-hidden rounded-[28px] border border-black/10 bg-wa-chat shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] sm:left-[3%] sm:w-[40%]"
+        className="absolute left-0 top-0 w-[82%] overflow-hidden rounded-[28px] border-2 border-ink bg-wa-chat shadow-[6px_6px_0_0_#161514] sm:left-[3%] sm:w-[40%]"
         initial={{ opacity: 0, y: 40, rotateY: 14 }}
         animate={start ? { opacity: 1, y: 0, rotateY: 6 } : {}}
         transition={{ duration: 1.1, ease: EASE, delay: 0.2 }}
         style={{ transformPerspective: 1200 }}
       >
-        <div className="flex items-center gap-2.5 border-b border-black/10 bg-wa-deep px-3.5 py-2.5 text-white">
-          <div className="grid h-7 w-7 place-items-center rounded-full bg-white/90 text-[11px] font-bold text-wa-deep">SP</div>
+        <div className="flex items-center gap-2.5 border-b-2 border-ink bg-wa-deep px-3.5 py-2.5 text-white">
+          <div className="grid h-7 w-7 place-items-center rounded-full bg-turmeric text-[11px] font-bold text-ink">SP</div>
           <div className="leading-tight">
             <div className="text-[12.5px] font-semibold">Shifa Pharmacy</div>
             <div className="text-[10px] text-white/70">{at("ask") && !at("reply") ? "Ordexa is typing…" : "shop 102 · online"}</div>
@@ -113,7 +113,7 @@ export function HeroMachine({ start }: { start: boolean }) {
 
       {/* ---------- Draft bill in Ordexa ---------- */}
       <motion.div
-        className="absolute bottom-0 right-0 w-[88%] rounded-2xl border border-black/10 bg-white p-4 text-ink shadow-[0_1px_2px_rgba(20,20,19,.04),0_12px_32px_-16px_rgba(20,20,19,.18)] sm:bottom-auto sm:right-[3%] sm:top-[14%] sm:w-[47%] md:p-5"
+        className="absolute bottom-0 right-0 w-[88%] rounded-2xl border-2 border-ink bg-white p-4 text-ink shadow-[6px_6px_0_0_#161514] sm:bottom-auto sm:right-[3%] sm:top-[14%] sm:w-[47%] md:p-5"
         initial={{ opacity: 0, y: 60, rotateY: -12 }}
         animate={start ? { opacity: 1, y: 0, rotateY: -5 } : {}}
         transition={{ duration: 1.1, ease: EASE, delay: 0.35 }}
@@ -168,7 +168,7 @@ export function HeroMachine({ start }: { start: boolean }) {
           {at("stamp") && (
             <motion.div
               key={`s${loop}`}
-              className="pointer-events-none absolute bottom-[74px] right-5 rounded-lg border-[3px] border-bottle bg-white/90 px-3 py-1 font-mono text-[13px] font-bold uppercase tracking-wider text-bottle"
+              className="pointer-events-none absolute bottom-[74px] right-5 rounded-lg border-[3px] border-rx bg-white/80 px-3 py-1 font-mono text-[13px] font-black uppercase tracking-wider text-rx"
               initial={{ scale: 2.4, opacity: 0, rotate: -18 }}
               animate={{ scale: 1, opacity: 1, rotate: -9 }}
               exit={{ opacity: 0 }}
@@ -228,7 +228,7 @@ function Highlighted({ text, on }: { text: string; on: boolean }) {
     parts.push(
       <span key={k++} className="relative">
         <motion.span
-          className="absolute -inset-x-0.5 inset-y-0 -z-0 origin-left rounded bg-mint"
+          className="absolute -inset-x-0.5 inset-y-0 -z-0 origin-left rounded bg-turmeric"
           initial={{ scaleX: 0 }}
           animate={{ scaleX: on ? 1 : 0 }}
           transition={{ delay: on ? i * 0.18 : 0, duration: 0.35, ease: EASE }}
@@ -312,8 +312,8 @@ function Beam({ on }: { on: boolean }) {
     <svg viewBox="0 0 1000 600" preserveAspectRatio="none" className="pointer-events-none absolute inset-0 z-[5] hidden h-full w-full sm:block" aria-hidden>
       <defs>
         <linearGradient id="beam" x1="0" x2="1">
-          <stop offset="0" stopColor="#0f5d3e" />
-          <stop offset="1" stopColor="#0f5d3e" />
+          <stop offset="0" stopColor="#075e54" />
+          <stop offset="1" stopColor="#e2402b" />
         </linearGradient>
       </defs>
       <motion.path
@@ -325,7 +325,7 @@ function Beam({ on }: { on: boolean }) {
       {on &&
         [0, 1, 2].map((i) => (
           <motion.circle
-            key={i} r="5" fill="#0f5d3e" stroke="#ffffff" strokeWidth="2"
+            key={i} r="5" fill={i === 1 ? "#e2402b" : "#f1b21a"} stroke="#161514" strokeWidth="1.5"
             style={{ offsetPath: `path("${d}")`, filter: "drop-shadow(0 0 6px currentColor)" }}
             initial={{ offsetDistance: "0%", opacity: 0 }}
             animate={{ offsetDistance: "100%", opacity: [0, 1, 1, 0] }}
