@@ -43,6 +43,13 @@ class Settings(BaseSettings):
     # Login protection: failed attempts per business+username within the window before a temporary lock.
     login_max_failures: int = 10
     login_window_minutes: int = 15
+    # Public "try it" demo on the website (/app): the business whose catalogue it reads against; "" = off.
+    public_try_tenant: str = ""
+    public_try_per_minute: int = 4  # per visitor
+    public_try_per_day: int = 40  # per visitor
+    public_try_site_per_day: int = 600  # everyone together: protects the free AI quota
+    # Browser origins allowed to call the API (comma-separated), e.g. https://baqir376.github.io
+    cors_origins: str = ""
 
     @field_validator("database_url", mode="before")
     @classmethod

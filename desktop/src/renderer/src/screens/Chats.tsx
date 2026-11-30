@@ -24,7 +24,7 @@ const ORDER_STATE: Record<string, string> = {
 }
 
 /** A photo or voice note from the shop, or a bill PDF we sent: shown and played right in the chat. */
-function MediaView({ media }: { media: NonNullable<ChatMessage['media']> }) {
+export function MediaView({ media }: { media: NonNullable<ChatMessage['media']> }) {
   const [url, setUrl] = useState<string | null>(null)
   const [err, setErr] = useState<string | null>(null)
   const [zoom, setZoom] = useState(false)

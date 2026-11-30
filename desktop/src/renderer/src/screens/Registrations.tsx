@@ -5,6 +5,7 @@ import { useState } from 'react'
 import type { CustomerHit } from '../../../core/types'
 import { ordexa } from '../bridge'
 import { ErrorBox, Field, Modal, Page, Table, useAction, useApi } from '../ui'
+import { type ChatMessage, MediaView } from './Chats'
 
 interface Contact {
   id: string
@@ -15,7 +16,7 @@ interface Contact {
   registration_details: string | null
   last_message_at: string | null
 }
-interface Msg { direction: 'in' | 'out'; body: string; status: string; created_at: string }
+interface Msg { direction: 'in' | 'out'; body: string; status: string; created_at: string; media: ChatMessage['media'] }
 
 const STATE: Record<string, string> = {
   new: 'New', awaiting_choice: 'In menu', awaiting_code: 'Entering shop code', awaiting_otp: 'Waiting for code',
@@ -149,7 +150,14 @@ function Simulator() {
       </div>
       <div className="chat">
         {msgs.length === 0 && <div className="muted small">No messages yet. Send "hi" to start.</div>}
-        {msgs.map((m, i) => <div key={i} className={`bubble ${m.direction}`}>{m.body}<span className="muted small"> {new Date(m.created_at).toLocaleTimeString('en-PK')}{m.status === 'failed' ? ' · failed' : ''}</span></div>)}
+        {msgs.map((m, i) => (
+          <div key={i} className={`bubble ${m.direction}`}>
+            {/* a voice note or photo the shop sent (or a bill PDF) is shown and played, like in the Chats screen */}
+            {m.media && <MediaView media={m.media} />}
+            {m.body.replace(/^\[PDF: [^\]]+\]\s*/, '').replace(/^\[(image|audio)\]\s*/, '')}
+            <span className="muted small"> {new Date(m.created_at).toLocaleTimeString('en-PK')}{m.status === 'failed' ? ' · failed' : ''}</span>
+          </div>
+        ))}
       </div>
       <div className="inline-form">
         <input value={text} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && text && void send()} placeholder="Type as the shop… e.g. hi, 1, 101, 10 box panadol" />

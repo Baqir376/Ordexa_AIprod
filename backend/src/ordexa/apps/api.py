@@ -8,6 +8,7 @@ import threading
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from sqlalchemy import text
 
@@ -16,6 +17,7 @@ from ordexa.apps.legal import router as legal
 from ordexa.apps.webhook import router as webhooks
 from ordexa.config import get_settings
 from ordexa.modules.ai.api import router as ai
+from ordexa.modules.ai.public import router as public_try
 from ordexa.modules.catalogue.api import router as catalogue
 from ordexa.modules.channels.api import router as channels
 from ordexa.modules.customers.api import router as customers
@@ -68,6 +70,9 @@ def create_app() -> FastAPI:
     app = FastAPI(title="Ordexa ERP API", version="0.1.0", lifespan=lifespan)
     app.add_exception_handler(OrdexaError, ordexa_error_handler)
     app.add_exception_handler(Exception, unexpected_error)
+    origins = [o.strip().rstrip("/") for o in get_settings().cors_origins.split(",") if o.strip()]
+    if origins:  # the website's workspace calls the public demo from the browser
+        app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST"], allow_headers=["content-type"])
     for router in (
         identity,
         tenants,
@@ -85,6 +90,7 @@ def create_app() -> FastAPI:
         backup,
         webhooks,
         legal,
+        public_try,
     ):
         app.include_router(router)
 

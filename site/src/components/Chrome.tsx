@@ -4,10 +4,11 @@ import Lenis from "lenis";
 import { motion, useMotionValueEvent, useScroll } from "motion/react";
 import { useEffect, useState } from "react";
 
-import { cn, DOWNLOAD, EASE } from "@/lib";
+import { asset, cn, EASE } from "@/lib";
 
 import { useIntroDone } from "./Intro";
 import { Mark } from "./Mark";
+import { SoundToggle } from "./Sound";
 
 /** Lenis smooth scrolling; anchor links glide instead of jumping. Off when the user prefers reduced motion. */
 export function SmoothScroll() {
@@ -41,7 +42,6 @@ export function SmoothScroll() {
 
 const LINKS = [
   ["How it works", "#how"],
-  ["Try it", "#try"],
   ["Evidence", "#evidence"],
   ["Download", "#download"],
 ];
@@ -81,11 +81,13 @@ export function Nav() {
             </a>
           ))}
         </div>
+        <SoundToggle />
         <a
-          href={DOWNLOAD}
+          href={asset("app/")}
+          data-cursor="Open"
           className="rounded-full bg-paper px-4 py-2 text-sm font-medium text-ink transition hover:bg-white active:scale-95"
         >
-          Download
+          Open workspace
         </a>
       </nav>
     </motion.header>

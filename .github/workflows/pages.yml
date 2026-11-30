@@ -28,6 +28,9 @@ jobs:
       - run: npm run build
         env:
           NEXT_PUBLIC_BASE_PATH: /Ordexa_AIprod
+          # repository variables: the live server for /app (sample mode when empty) and an optional Spline scene
+          NEXT_PUBLIC_API_URL: ${{ vars.ORDEXA_SERVER_URL }}
+          NEXT_PUBLIC_SPLINE_SCENE: ${{ vars.SPLINE_SCENE }}
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with: {path: site/out}

@@ -1,6 +1,6 @@
 "use client";
 
-import { animate, motion, useInView, useMotionTemplate, useMotionValue, useScroll, useTransform } from "motion/react";
+import { animate, motion, useInView, useMotionTemplate, useMotionValue, useScroll, useSpring, useTransform } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
 import { asset, cn, DOWNLOAD, EASE, REPO } from "@/lib";
@@ -14,22 +14,33 @@ import { Kicker, Reveal } from "./Problem";
 function Card({ className, children }: { className?: string; children: React.ReactNode }) {
   const mx = useMotionValue(-400);
   const my = useMotionValue(-400);
-  const bg = useMotionTemplate`radial-gradient(380px circle at ${mx}px ${my}px, rgba(255,255,255,.07), transparent 70%)`;
+  const rx = useSpring(0, { stiffness: 200, damping: 20 });
+  const ry = useSpring(0, { stiffness: 200, damping: 20 });
+  const bg = useMotionTemplate`radial-gradient(380px circle at ${mx}px ${my}px, rgba(255,255,255,.09), transparent 70%)`;
   return (
     <motion.div
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.25 }}
       transition={{ duration: 0.8, ease: EASE }}
+      style={{ rotateX: rx, rotateY: ry, transformPerspective: 1100 }}
       onPointerMove={(e) => {
         const r = e.currentTarget.getBoundingClientRect();
         mx.set(e.clientX - r.left);
         my.set(e.clientY - r.top);
+        if (e.pointerType !== "mouse") return;
+        // lean toward the pointer, a few degrees at most
+        ry.set(((e.clientX - r.left) / r.width - 0.5) * 9);
+        rx.set(-((e.clientY - r.top) / r.height - 0.5) * 9);
       }}
-      className={cn("group relative overflow-hidden rounded-[24px] border border-white/[0.08] bg-ink-2 p-6 md:p-7", className)}
+      onPointerLeave={() => {
+        rx.set(0);
+        ry.set(0);
+      }}
+      className={cn("group relative overflow-hidden rounded-[24px] border border-white/[0.08] bg-ink-2 p-6 [transform-style:preserve-3d] md:p-7", className)}
     >
       <motion.div className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100" style={{ background: bg }} />
-      <div className="relative h-full">{children}</div>
+      <div className="relative h-full [transform:translateZ(30px)]">{children}</div>
     </motion.div>
   );
 }

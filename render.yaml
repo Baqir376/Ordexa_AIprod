@@ -21,6 +21,11 @@ services:
         value: "true"
       - key: ORDEXA_AI_PROVIDER
         value: auto
+      # the website's workspace (/app) reads orders against this demo business; nothing is stored
+      - key: ORDEXA_PUBLIC_TRY_TENANT
+        value: demo
+      - key: ORDEXA_CORS_ORIGINS
+        value: https://baqir376.github.io
       - key: GROQ_API_KEY
         sync: false # FREE (console.groq.com, no card): reads text orders, photo orders and voice notes
       - key: ANTHROPIC_API_KEY

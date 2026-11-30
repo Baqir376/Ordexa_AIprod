@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useInView, useScroll, useTransform } from "motion/react";
+import { motion, useInView, useMotionTemplate, useMotionValue, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
 import { asset, cn, EASE } from "@/lib";
@@ -69,7 +69,6 @@ function Row({ items, reverse, dur }: { items: Msg[]; reverse?: boolean; dur: st
 export function Problem() {
   const ref = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
-  const tilt = useTransform(scrollYProgress, [0, 0.5, 1], [10, 0, -6]);
   const scale = useTransform(scrollYProgress, [0, 0.45], [0.9, 1]);
 
   return (
@@ -84,9 +83,8 @@ export function Problem() {
         </Reveal>
       </div>
 
-      <motion.div className="mt-14 space-y-2" style={{ rotateX: tilt, scale, transformPerspective: 1000 }}>
-        <Row items={ROW1} dur="70s" />
-        <Row items={ROW2} dur="80s" reverse />
+      <motion.div className="mt-14" style={{ scale }}>
+        <FlashWall />
       </motion.div>
 
       <div className="mx-auto mt-20 grid max-w-7xl gap-10 px-5 md:grid-cols-2 md:items-center md:px-8">
@@ -171,6 +169,103 @@ export function Reveal({ children, delay = 0, className }: { children: React.Rea
       transition={{ duration: 0.9, ease: EASE, delay }}
     >
       {children}
+    </motion.div>
+  );
+}
+
+/* ------------------------------------------------------------------ flashlight wall */
+
+const WALL: Msg[] = [...ROW1, ...ROW2, ...ROW1.slice(0, 5), ...ROW2.slice(0, 4)];
+// a loose, hand-placed scatter (percent of the wall); deterministic so server and client agree
+const SPOTS = WALL.map((_, i) => {
+  const col = i % 5;
+  const row = Math.floor(i / 5);
+  return { left: 2 + col * 19.5 + ((i * 37) % 7), top: 4 + row * 19 + ((i * 53) % 9), rot: ((i * 29) % 9) - 4 };
+});
+
+/**
+ * The order desk at 9 pm: dark. The cursor is a torch that lights up the pile of orders underneath, and the
+ * bubbles lean away from it. On touch screens the torch sweeps by itself.
+ */
+function FlashWall() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [size, setSize] = useState({ w: 1200, h: 560 });
+  const [touched, setTouched] = useState(false);
+  const mx = useMotionValue(-999);
+  const my = useMotionValue(-999);
+  const sx = useSpring(mx, { stiffness: 260, damping: 30 });
+  const sy = useSpring(my, { stiffness: 260, damping: 30 });
+  const mask = useMotionTemplate`radial-gradient(circle 260px at ${sx}px ${sy}px, transparent 0%, transparent 40%, rgba(15,16,22,.93) 100%)`;
+  const glow = useMotionTemplate`radial-gradient(circle 180px at ${sx}px ${sy}px, rgba(255,184,0,.10), transparent 70%)`;
+  const inView = useInView(ref, { amount: 0.3 });
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => setSize({ w: el.clientWidth, h: el.clientHeight }));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  // no mouse: the torch sweeps across the wall on its own
+  useEffect(() => {
+    if (!inView || touched || matchMedia("(pointer: fine)").matches) return;
+    let raf = 0;
+    const t0 = performance.now();
+    const tick = (t: number) => {
+      const k = (t - t0) / 1000;
+      mx.set(size.w * (0.5 + 0.38 * Math.sin(k * 0.7)));
+      my.set(size.h * (0.5 + 0.3 * Math.sin(k * 1.1 + 1)));
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [inView, touched, size, mx, my]);
+
+  return (
+    <div
+      ref={ref}
+      data-cursor="Torch"
+      className="relative mx-auto h-[620px] max-w-[1400px] overflow-hidden md:h-[560px]"
+      onPointerMove={(e) => {
+        if (e.pointerType !== "mouse") setTouched(true);
+        const r = e.currentTarget.getBoundingClientRect();
+        mx.set(e.clientX - r.left);
+        my.set(e.clientY - r.top);
+      }}
+      onPointerLeave={() => {
+        mx.set(-999);
+        my.set(-999);
+      }}
+    >
+      {WALL.map((m, i) => (
+        <Repel key={i} m={m} spot={SPOTS[i]} size={size} mx={sx} my={sy} />
+      ))}
+      <motion.div className="pointer-events-none absolute inset-0" style={{ background: mask }} />
+      <motion.div className="pointer-events-none absolute inset-0 mix-blend-screen" style={{ background: glow }} />
+      <div className="pointer-events-none absolute inset-x-0 bottom-4 text-center font-mono text-[11px] uppercase tracking-[0.2em] text-paper/35">
+        Move the torch across the order desk
+      </div>
+    </div>
+  );
+}
+
+function Repel({ m, spot, size, mx, my }: { m: Msg; spot: { left: number; top: number; rot: number }; size: { w: number; h: number }; mx: MotionValue<number>; my: MotionValue<number> }) {
+  const cx = (spot.left / 100) * size.w + 120;
+  const cy = (spot.top / 100) * size.h + 24;
+  const push = (axis: "x" | "y") =>
+    useTransform(() => {
+      const dx = cx - mx.get();
+      const dy = cy - my.get();
+      const d = Math.hypot(dx, dy) || 1;
+      const f = Math.max(0, 1 - d / 230) ** 2 * 70;
+      return ((axis === "x" ? dx : dy) / d) * f;
+    });
+  const x = push("x");
+  const y = push("y");
+  return (
+    <motion.div className="absolute" style={{ left: `${spot.left}%`, top: `${spot.top}%`, x, y, rotate: spot.rot }}>
+      <Bubble m={m} />
     </motion.div>
   );
 }
