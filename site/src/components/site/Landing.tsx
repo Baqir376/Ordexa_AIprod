@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { asset, cn, DOWNLOAD } from "@/lib";
 
+import { HeroStage } from "./HeroStage";
 import { LUX, RevealWords, RollButton, Tag, useReady } from "./Shell";
 
 
@@ -52,7 +53,7 @@ export function Hero() {
           animate={ready ? { opacity: 1, y: 0, scale: 1 } : {}}
           transition={{ duration: 1.3, ease: LUX, delay: 0.35 }}
         >
-          <AppWindow />
+          <HeroStage />
         </motion.div>
       </div>
 
@@ -77,102 +78,6 @@ export function Hero() {
         ))}
       </motion.dl>
     </section>
-  );
-}
-
-/* ------------------------------------------------------------------ the app window */
-
-const SCREENS = [
-  { src: "app-shots/app-orders.webp", tab: "WhatsApp orders", note: "Every order from every shop, sorted by what needs you" },
-  { src: "app-shots/app-voice-order.webp", tab: "Voice note", note: "A 7-second Urdu voice note over traffic, read and matched" },
-  { src: "app-shots/app-approved.webp", tab: "Approved bill", note: "One click: bill W-000002 posted and sent back on WhatsApp" },
-  { src: "app-shots/app-dashboard.webp", tab: "Dashboard", note: "Sales, dues and the WhatsApp desk, live" },
-];
-
-/** a desktop window showing the real Windows app, cycling through its screens; the tabs below switch it by hand */
-function AppWindow() {
-  const [i, setI] = useState(0);
-  const [paused, setPaused] = useState(false);
-  const rx = useSpring(0, { stiffness: 120, damping: 20 });
-  const ry = useSpring(0, { stiffness: 120, damping: 20 });
-  useEffect(() => {
-    if (paused) return;
-    const t = setTimeout(() => setI((n) => (n + 1) % SCREENS.length), 4200);
-    return () => clearTimeout(t);
-  }, [i, paused]);
-  return (
-    <div
-      className="[perspective:1600px]"
-      onPointerMove={(e) => {
-        if (e.pointerType !== "mouse") return;
-        const r = e.currentTarget.getBoundingClientRect();
-        ry.set(((e.clientX - r.left) / r.width - 0.5) * 6);
-        rx.set(-((e.clientY - r.top) / r.height - 0.5) * 5);
-      }}
-      onPointerEnter={() => setPaused(true)}
-      onPointerLeave={() => {
-        rx.set(0);
-        ry.set(0);
-        setPaused(false);
-      }}
-    >
-      <motion.figure
-        style={{ rotateX: rx, rotateY: ry }}
-        className="relative overflow-hidden rounded-[14px] border border-obsidian/10 bg-white shadow-[0_50px_100px_-40px_rgba(10,11,10,.45),0_18px_36px_-18px_rgba(10,11,10,.25)]"
-      >
-        {/* Windows-style title bar */}
-        <div className="flex h-9 items-center justify-between border-b border-obsidian/[0.07] bg-[#f7f7f9] pl-3.5 text-[12px] text-obsidian/70">
-          <span className="flex items-center gap-2">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={asset("brand/app-icon.svg")} alt="" className="h-4 w-4" />
-            Ordexa ERP · {SCREENS[i].tab}
-          </span>
-          <span className="flex h-full text-obsidian/55" aria-hidden>
-            <span className="grid w-11 place-items-center">—</span>
-            <span className="grid w-11 place-items-center">▢</span>
-            <span className="grid w-11 place-items-center">✕</span>
-          </span>
-        </div>
-        <div className="relative aspect-[1584/961] bg-[#f3f2f8]">
-          {SCREENS.map((s, n) => (
-            // eslint-disable-next-line @next/next/no-img-element
-            <motion.img
-              key={s.src}
-              src={asset(s.src)}
-              alt={`Ordexa desktop app: ${s.tab}`}
-              className="absolute inset-0 h-full w-full object-cover object-top"
-              initial={false}
-              animate={{ opacity: n === i ? 1 : 0, scale: n === i ? 1 : 1.015 }}
-              transition={{ duration: 0.8, ease: LUX }}
-              loading={n === 0 ? "eager" : "lazy"}
-              draggable={false}
-            />
-          ))}
-        </div>
-      </motion.figure>
-
-      <div className="mt-5 flex flex-wrap items-center gap-2" role="tablist" aria-label="App screens">
-        {SCREENS.map((s, n) => (
-          <button
-            key={s.tab}
-            role="tab"
-            aria-selected={n === i}
-            onClick={() => setI(n)}
-            className={cn(
-              "relative overflow-hidden rounded-full border px-3.5 py-1.5 text-[12.5px] transition-colors",
-              n === i ? "border-obsidian bg-obsidian text-bone" : "border-obsidian/15 text-obsidian/70 hover:border-obsidian/40",
-            )}
-          >
-            {s.tab}
-            {n === i && !paused && (
-              <motion.span key={i} className="absolute inset-x-0 bottom-0 h-[2px] origin-left bg-emerald" initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ duration: 4.2, ease: "linear" }} />
-            )}
-          </button>
-        ))}
-        <span className="mono ml-auto hidden text-[11px] uppercase tracking-[0.12em] text-obsidian/55 xl:block">Real screens · Windows app</span>
-      </div>
-      <p className="mt-3 min-h-[1.5em] text-[14px] text-obsidian/65">{SCREENS[i].note}</p>
-    </div>
   );
 }
 
