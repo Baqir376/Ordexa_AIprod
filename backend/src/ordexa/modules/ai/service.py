@@ -882,21 +882,69 @@ def open_clarification(session: Session, tenant_id: uuid.UUID, sender: str) -> A
     )
 
 
-def _number(text: str) -> float | None:
-    from ordexa.modules.ai.extract import NUMBER_WORDS, URDU_DIGITS
+# Spoken answers arrive as transcripts: "Pehla wala, bhai." / "دوسرا والا" / "number do". These words carry no choice.
+SPOKEN_FILLER = re.compile(
+    r"(?<!\w)(wala|wali|wale|walay|walla|number|nambar|numbr|bhai|bhaijan|bhaiya|ji|jee|yaar|sir|please|plz|wo|woh|"
+    r"ye|yeh|bas|والا|والی|والے|نمبر|بھائی|جی|یار|وہ|یہ|بس)(?!\w)",
+    re.I,
+)
+ORDINALS = {
+    "pehla": 1, "pehli": 1, "pehle": 1, "pahla": 1, "pahli": 1, "first": 1, "1st": 1, "awwal": 1,
+    "پہلا": 1, "پہلی": 1, "پہلے": 1,
+    "doosra": 2, "dusra": 2, "doosri": 2, "dusri": 2, "doosre": 2, "dusre": 2, "second": 2, "2nd": 2,
+    "دوسرا": 2, "دوسری": 2, "دوسرے": 2,
+    "teesra": 3, "tisra": 3, "teesri": 3, "tisri": 3, "teesre": 3, "third": 3, "3rd": 3, "تیسرا": 3, "تیسری": 3, "تیسرے": 3,
+    "chautha": 4, "chotha": 4, "chauthi": 4, "chothi": 4, "fourth": 4, "4th": 4, "چوتھا": 4, "چوتھی": 4,
+}  # fmt: skip
+URDU_NUMBER_WORDS = {
+    "ایک": 1, "دو": 2, "تین": 3, "چار": 4, "پانچ": 5, "چھ": 6, "سات": 7, "آٹھ": 8, "نو": 9, "دس": 10,
+    "بارہ": 12, "پندرہ": 15, "بیس": 20, "پچیس": 25, "تیس": 30, "پچاس": 50, "سو": 100,
+}  # fmt: skip
 
-    t = text.translate(URDU_DIGITS).strip().lower().rstrip(".")
+
+ALL_OPTIONS = re.compile(r"(?<!\w)(dono|donon|both|teeno|sab|دونوں|دونو|تینوں|سب)(?!\w)")
+
+
+def spoken(text: str) -> str:
+    """A reply as plain words: Urdu digits as digits, no punctuation (Latin or Urdu), lower case."""
+    from ordexa.modules.ai.extract import URDU_DIGITS
+
+    t = (text or "").translate(URDU_DIGITS).lower()
+    return re.sub(r"\s+", " ", re.sub(r"[,،.۔!?؟\"'()\-:;]+", " ", t)).strip()
+
+
+def _number(text: str) -> float | None:
+    from ordexa.modules.ai.extract import NUMBER_WORDS
+
+    t = re.sub(r"\s+", " ", SPOKEN_FILLER.sub(" ", spoken(text))).strip()
     m = re.fullmatch(r"(\d+(?:\.\d+)?)\s*[a-z]*", t)
     if m:
         return float(m.group(1))
-    return float(NUMBER_WORDS[t]) if t in NUMBER_WORDS else None
+    if t in NUMBER_WORDS:
+        return float(NUMBER_WORDS[t])
+    return float(URDU_NUMBER_WORDS[t]) if t in URDU_NUMBER_WORDS else None
+
+
+def _choice(text: str) -> int | None:
+    """Which option the shop picked: "2", "do", "number do", "doosra wala", "pehli wali", "تیسرا", "2nd"."""
+    n = _number(text)
+    if n is not None:
+        return int(n) if n == int(n) else None
+    t = re.sub(r"\s+", " ", SPOKEN_FILLER.sub(" ", spoken(text))).strip()
+    return ORDINALS.get(t)
+
+
+def is_choice_answer(req: AiOrderRequest, text: str) -> bool:
+    """The open question is "which one?" and the reply just names an option by its number."""
+    target = next((x for x in req.lines if set(x["issues"]) & BLOCKING), None)
+    return bool(target and "ambiguous" in target["issues"] and target.get("candidates") and _choice(text) is not None)
 
 
 def looks_like_answer(req: AiOrderRequest, text: str) -> bool:
     """A short reply to the open question ("2", "extra wali", "5 box") rather than a new order."""
     if not req.questions or not text.strip() or len(text) > 60:
         return False
-    if _number(text) is not None:
+    if _choice(text) is not None:
         return True
     lines = RuleExtractor().extract(text).extraction.lines
     # A new order normally names a product with a quantity; an answer usually does not.
@@ -913,16 +961,16 @@ def apply_customer_answer(session: Session, req: AiOrderRequest, text: str) -> s
     issues = set(target["issues"])
     ex = Extraction.model_validate(req.extraction)
     answered = False
-    low = re.sub(r"[\s.!]+", " ", text.lower()).strip()
+    low = spoken(text)
     cands = target.get("candidates") or []
     if "ambiguous" in issues and len(cands) == 1 and low in YES_WORDS:
         text = "1"
     if "ambiguous" in issues and len(cands) == 1 and low in NO_WORDS:
         return "Theek hai, sahi dawai ka naam likh dein."
-    if "ambiguous" in issues and 2 <= len(cands) <= 3 and re.search(r"(?<!\w)(dono|donon|both|teeno|sab)(?!\w)", low):
+    if "ambiguous" in issues and 2 <= len(cands) <= 3 and ALL_OPTIONS.search(low):
         return _take_all_options(session, req, lines, target, text)
     if issues & {"ambiguous", "not_found"}:
-        n = _number(text)
+        n = _choice(text) if "ambiguous" in issues else _number(text)
         if n is not None and "ambiguous" in issues and n == int(n) and not 1 <= int(n) <= len(cands):
             return f"Maazrat, {int(n)} number list mein nahi hai. 1 se {len(cands)} tak likhein.\n{first_question(req)}"
         if n is not None and "ambiguous" in issues and 1 <= int(n) <= len(target["candidates"]):

@@ -377,7 +377,18 @@ def handle_inbound(
     if contact.state == "blocked":
         return []
     if media and contact.state == "verified" and contact.customer_id:
-        _media_order(session, tenant, contact, inbound, media, wamid, to)
+        data, mime, error = _fetch_media(session, tenant, media, wamid)
+        heard = None
+        if media["kind"] == "audio" and data and (open_req := conversation.open_order(session, tenant.id, to)):
+            # A voice note while an order is open is usually the shop answering ("pehla wala", "sachet") or adding to
+            # it ("aur 5 botal Gaviscon bhi"): hear it and treat it exactly like the same words typed.
+            heard = _hear(session, tenant.id, data, mime)
+            if heard is not None and heard.text:
+                answer = _voice_reply(session, open_req, inbound, heard, data, mime)
+                if answer is not None:
+                    reply(answer)
+                    return replies
+        _media_order(session, tenant, contact, inbound, media, wamid, to, data=data, mime=mime, error=error, heard=heard)
         return replies
     if text is None and media:
         text = media.get("caption") or "hi"  # not registered yet: continue the sign-up flow
@@ -668,20 +679,82 @@ def unlink_contact(session: Session, actor: Principal, contact_id: uuid.UUID) ->
     return contact
 
 
-def _media_order(
-    session: Session, tenant: Tenant, contact: WhatsappContact, inbound: WhatsappMessage, media: dict, wamid: str, to: str
-) -> None:
-    """A verified shop sent a photo of its order list or a voice note: keep the file with a new order request.
-    Photos are read by Claude; voice notes wait for staff to listen (or a speech-to-text provider, when added)."""
+def _fetch_media(session: Session, tenant: Tenant, media: dict, wamid: str) -> tuple[bytes | None, str | None, str | None]:
+    """The photo / voice note itself: (data, mime, error). Simulator messages carry the bytes; WhatsApp sends an id."""
     data, mime = media.get("data"), media.get("mime")
-    error = None
     creds = credentials(session, tenant.id) if data is None and media.get("media_id") else None
     if creds is not None:
         try:
             data, mime = download_media(creds, media["media_id"])
         except Exception as exc:  # noqa: BLE001 - the order still reaches staff, with the error
-            error = f"could not download the {media['kind']}: {exc}"[:300]
             log.warning("media download failed for %s: %s", wamid, exc)
+            return None, mime, f"could not download the {media['kind']}: {exc}"[:300]
+    return data, mime, None
+
+
+def _hear(session: Session, tenant_id, data: bytes, mime: str | None):
+    """Speech-to-text for a voice note (voice.hear), or None when no AI is set up or it fails / is busy: the note then
+    becomes an order request as before, and the AI worker or staff deal with it."""
+    from ordexa.modules.ai import groq, voice
+
+    if not groq.configured():
+        return None
+    try:
+        return voice.hear(session, tenant_id, data, mime or "audio/ogg")
+    except Exception as exc:  # noqa: BLE001 - rate limit or outage: handled as a normal voice order later
+        log.warning("could not hear the voice note now: %s", exc)
+        return None
+
+
+UNCLEAR_VOICE_REPLY = (
+    "Maazrat, awaz saaf nahi aayi. Please dobara bolein ya likh kar bhej dein. / Sorry, the voice note was not clear, "
+    "please say it again or type it."
+)
+
+
+def _voice_reply(
+    session: Session, req: AiOrderRequest, inbound: WhatsappMessage, heard, data: bytes, mime: str | None
+) -> str | None:
+    """A voice note about the shop's open order: the same handling as typed words. Returns the bot's reply, or None
+    when the note is a new order. A hard-to-hear note is never applied to the order: the shop is asked to repeat."""
+    if heard.clarity == "unclear":
+        answer = UNCLEAR_VOICE_REPLY
+        step = "shop_voice_unclear"
+    else:
+        answer = conversation.handle_reply(session, req, heard.text)
+        if answer is None:
+            return None
+        step = "shop_voice_reply"
+    att = AiAttachment(tenant_id=req.tenant_id, media_type=mime or "audio/ogg", size=len(data), data=data, transcript=heard.text)
+    session.add(att)
+    session.flush()
+    inbound.media_ref = f"attachment:{att.id}"
+    inbound.body = f"[audio] {heard.text}"
+    inbound.ai_order_id = req.id
+    req.trace = (req.trace or []) + [
+        {"step": step, "message": heard.text[:300], "clarity": heard.clarity, "language": heard.language,
+         "confidence": heard.confidence, "at": utcnow().isoformat()}
+    ]  # fmt: skip
+    return answer
+
+
+def _media_order(
+    session: Session,
+    tenant: Tenant,
+    contact: WhatsappContact,
+    inbound: WhatsappMessage,
+    media: dict,
+    wamid: str,
+    to: str,
+    *,
+    data: bytes | None = None,
+    mime: str | None = None,
+    error: str | None = None,
+    heard=None,
+) -> None:
+    """A verified shop sent a photo of its order list or a voice note: keep the file with a new order request, and
+    read it (photo: vision model, voice: speech-to-text then the order reader). ``heard`` is a hearing made already
+    (a voice note that turned out not to be about the open order), so the note is not sent for recognition twice."""
     attachment_id = None
     if data:
         att = AiAttachment(
@@ -690,6 +763,7 @@ def _media_order(
             size=len(data),
             data=data,
             source_media_id=media.get("media_id"),
+            transcript=heard.text if heard is not None and heard.error is None else None,
         )
         session.add(att)
         session.flush()
@@ -707,6 +781,8 @@ def _media_order(
     )
     if error:
         req.error = error
+    if created and heard is not None and heard.error is None and attachment_id:
+        req.trace = (req.trace or []) + [heard.trace()]  # the order reader reuses this hearing (ai.service._hearing)
     inbound.ai_order_id = req.id
     if created:
         ai.run_inline_if_configured(session, req)

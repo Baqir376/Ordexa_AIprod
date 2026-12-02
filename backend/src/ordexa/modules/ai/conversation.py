@@ -275,8 +275,8 @@ def handle_reply(session: Session, req: AiOrderRequest, text: str) -> str | None
             return None
         return restore(session, req, text)
     asking = req.status == "needs_review" and bool(req.questions)
-    low = re.sub(r"[\s.!]+", " ", text.lower()).strip()
-    if asking and low in ai.YES_WORDS | ai.NO_WORDS:
+    low = ai.spoken(text)  # typed or heard: "Haan, ji." is "haan ji"
+    if asking and (low in ai.YES_WORDS | ai.NO_WORDS or ai.is_choice_answer(req, text)):
         return ai.apply_customer_answer(session, req, text)
     if low in ai.YES_WORDS:  # "haan" / "ji" with no open question: an acknowledgement, never a new item
         _note(req, "shop_thanks", text)

@@ -457,6 +457,19 @@ def revoke_alias(alias_id: uuid.UUID, p: Principal = Depends(current_principal),
     return {"ok": True}
 
 
+@router.get("/attachments/{attachment_id}")
+def attachment_file(
+    attachment_id: uuid.UUID, p: Principal = Depends(requires("sales_order.view")), session: Session = Depends(get_session)
+):
+    """A shop's voice note kept on its own (a spoken answer to an open order), tenant-scoped."""
+    att = session.get(AiAttachment, attachment_id)
+    if att is None or att.tenant_id != p.tenant_id:
+        from ordexa.shared.errors import ErrorCode, OrdexaError
+
+        raise OrdexaError(ErrorCode.NOT_FOUND, "voice note not found")
+    return Response(content=att.data, media_type=att.media_type, headers={"Cache-Control": "private, max-age=3600"})
+
+
 @router.get("/orders/{request_id}/attachment")
 def attachment(
     request_id: uuid.UUID, p: Principal = Depends(requires("sales_order.view")), session: Session = Depends(get_session)

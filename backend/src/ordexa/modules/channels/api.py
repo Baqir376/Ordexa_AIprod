@@ -163,6 +163,8 @@ def _media(m: WhatsappMessage, order: AiOrderRequest | None) -> dict | None:
         inv_id = m.media_ref.split(":", 1)[1]
         name = m.body[6 : m.body.index("]")] if m.body.startswith("[PDF: ") and "]" in m.body else "Bill.pdf"
         return {"kind": "pdf", "path": f"/api/v1/invoices/{inv_id}/pdf", "name": name}
+    if m.media_ref and m.media_ref.startswith("attachment:"):  # a voice reply about an open order (its own note)
+        return {"kind": "audio", "path": f"/api/v1/ai/attachments/{m.media_ref.split(':', 1)[1]}", "name": "Voice note"}
     if m.direction == "in" and order is not None and order.attachment_id and order.kind in ("image", "audio"):
         return {"kind": order.kind, "path": f"/api/v1/ai/orders/{order.id}/attachment", "name": order.number}
     return None
