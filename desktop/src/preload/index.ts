@@ -15,6 +15,8 @@ async function call<T>(channel: string, ...args: unknown[]): Promise<T> {
 const api = {
   state: () => call('state'),
   activate: (input: unknown) => call('activate', input),
+  requestAccess: (input: unknown) => call('signup.request', input),
+  accessStatus: (id: string) => call('signup.status', id),
   login: (username: string, password: string) => call('login', username, password),
   logout: () => call('logout'),
   searchProducts: (q: string) => call('products.search', q),

@@ -8,6 +8,7 @@ import { gzipSync } from 'node:zlib'
 
 import { app, BrowserWindow, dialog, ipcMain, Menu, shell } from 'electron'
 
+import { apiRequest, checkServerUrl } from '../core/api'
 import { OrdexaClient } from '../core/client'
 import type { DraftInvoice } from '../core/types'
 
@@ -17,6 +18,9 @@ const SYNC_INTERVAL_MS = 30_000
 const LOCAL_SERVER_DIR = app.isPackaged ? join(process.resourcesPath, 'server') : process.env.ORDEXA_LOCAL_SERVER_DIR
 const LOCAL_MODE = Boolean(LOCAL_SERVER_DIR && existsSync(join(LOCAL_SERVER_DIR, 'app', 'run_local.py')))
 const LOCAL_URL = 'http://127.0.0.1:47800'
+// New businesses ask Ordexa (the cloud server) for an account, even from the laptop edition: an Ordexa owner approves
+// them in the Owner dashboard before they can sign in.
+const CLOUD_URL = process.env.ORDEXA_CLOUD_URL ?? 'https://ordexa-api-d4x7.onrender.com'
 const DEFAULT_SERVER = LOCAL_MODE ? LOCAL_URL : (process.env.ORDEXA_SERVER_URL ?? 'http://127.0.0.1:8000')
 let localServer: ChildProcess | null = null
 let startingUp = LOCAL_MODE // the splash closes before the main window opens: not a reason to quit
@@ -186,6 +190,14 @@ app.whenReady().then(async () => {
     notifyState()
     return s
   })
+  handle('signup.request', async (input: Record<string, string>) => ({
+    ...(await apiRequest<Record<string, unknown>>({ baseUrl: checkServerUrl(CLOUD_URL), timeoutMs: 90_000 }, 'POST', '/api/v1/signup', input)),
+    server_url: CLOUD_URL,
+  }))
+  handle('signup.status', async (id: string) => ({
+    ...(await apiRequest<Record<string, unknown>>({ baseUrl: checkServerUrl(CLOUD_URL), timeoutMs: 90_000 }, 'GET', `/api/v1/signup/${encodeURIComponent(id)}`)),
+    server_url: CLOUD_URL,
+  }))
   handle('login', async (username: string, password: string) => {
     const user = await client.login(username, password)
     void syncAndNotify().then(autoBackup)

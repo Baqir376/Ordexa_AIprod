@@ -31,6 +31,8 @@ class Tenant(SyncedMixin, Base):
     primary_color: Mapped[str] = mapped_column(String(9), default="#0F766E")
     address: Mapped[str | None] = mapped_column(String(300))
     phone: Mapped[str | None] = mapped_column(String(30))
+    # active | suspended (by an Ordexa owner: sign-ins and existing sessions stop until restored)
+    status: Mapped[str] = mapped_column(String(12), default="active", server_default="active")
 
 
 class Branch(TimestampMixin, Base):

@@ -25,6 +25,7 @@ from ordexa.modules.devices.api import router as devices
 from ordexa.modules.finance.api import router as finance
 from ordexa.modules.identity.api import router as identity
 from ordexa.modules.inventory.api import router as inventory
+from ordexa.modules.platform.api import router as platform
 from ordexa.modules.purchasing.api import router as purchasing
 from ordexa.modules.reports.api import router as reports
 from ordexa.modules.sales.api import router as sales
@@ -72,7 +73,9 @@ def create_app() -> FastAPI:
     app.add_exception_handler(Exception, unexpected_error)
     origins = [o.strip().rstrip("/") for o in get_settings().cors_origins.split(",") if o.strip()]
     if origins:  # the website's workspace calls the public demo from the browser
-        app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST"], allow_headers=["content-type"])
+        app.add_middleware(
+            CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST"], allow_headers=["content-type", "authorization"]
+        )
     for router in (
         identity,
         tenants,
@@ -91,6 +94,7 @@ def create_app() -> FastAPI:
         webhooks,
         legal,
         public_try,
+        platform,
     ):
         app.include_router(router)
 

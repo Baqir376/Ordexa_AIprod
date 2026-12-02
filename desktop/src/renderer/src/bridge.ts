@@ -11,9 +11,33 @@ import type {
   SyncStatus,
 } from '../../core/types'
 
+export interface AccessRequestInput {
+  business_name: string
+  business_code: string
+  owner_name: string
+  phone: string
+  password: string
+  email?: string
+  city?: string
+  message?: string
+}
+
+export interface AccessRequest {
+  id: string
+  business_name: string
+  business_code: string
+  admin_username: string
+  status: 'pending' | 'approved' | 'rejected'
+  decision_note: string | null
+  created_at: string | null
+  server_url: string
+}
+
 export interface OrdexaBridge {
   state(): Promise<AppState>
   activate(input: { serverUrl: string; tenantCode: string; username: string; password: string; deviceName: string }): Promise<AppState>
+  requestAccess(input: AccessRequestInput): Promise<AccessRequest>
+  accessStatus(id: string): Promise<AccessRequest>
   login(username: string, password: string): Promise<SessionUser>
   logout(): Promise<boolean>
   searchProducts(q: string): Promise<ProductHit[]>

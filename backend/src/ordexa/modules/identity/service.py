@@ -71,6 +71,10 @@ def login(session: Session, *, tenant_code: str, username: str, password: str) -
     if _throttled(key):
         # Slows password guessing; per process (a single API instance in the pilot).
         raise OrdexaError(ErrorCode.RATE_LIMITED, "too many failed sign-ins; wait 15 minutes and try again")
+    from ordexa.modules.platform.service import sign_in_block
+
+    if blocked := sign_in_block(session, key[0]):
+        raise OrdexaError(ErrorCode.PERMISSION_DENIED, blocked)  # pending / rejected request, suspended business
     tenant = session.scalar(select(Tenant).where(Tenant.code == key[0]))
     user = tenant and session.scalar(select(User).where(User.tenant_id == tenant.id, User.username == key[1]))
     # Same error for unknown tenant, unknown user, wrong password or inactive user.
@@ -104,6 +108,9 @@ def current_principal(authorization: str | None = Header(default=None), session:
     if not user or not user.is_active or str(user.tenant_id) != claims["tid"] or user.perm_version != claims.get("pv"):
         # A permission change, deactivation or role change invalidates older tokens (SRS IAM-013).
         raise OrdexaError(ErrorCode.AUTHENTICATION_REQUIRED, "session is no longer valid; sign in again")
+    tenant = session.get(Tenant, user.tenant_id)
+    if tenant is not None and tenant.status == "suspended":
+        raise OrdexaError(ErrorCode.PERMISSION_DENIED, "This business is suspended. Please contact Ordexa.")
     return Principal(user.id, user.tenant_id, user.username, user.full_name, user.role, effective_permissions(session, user))
 
 

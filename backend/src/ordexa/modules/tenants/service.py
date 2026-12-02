@@ -26,8 +26,9 @@ def create_tenant(
     code: str,
     name: str,
     admin_username: str,
-    admin_password: str,
+    admin_password: str | None = None,
     admin_full_name: str = "Administrator",
+    admin_password_hash: str | None = None,
     license_plan: str = "basic",
     max_devices: int = 2,
     license_expires_at: datetime | None = None,
@@ -38,7 +39,7 @@ def create_tenant(
         raise OrdexaError(ErrorCode.VALIDATION_ERROR, "business code: 3-40 chars, lowercase letters, digits, '-'")
     if session.scalar(select(Tenant).where(Tenant.code == code)):
         raise OrdexaError(ErrorCode.CONFLICT, f"business code '{code}' already exists")
-    if len(admin_password) < 8:
+    if admin_password_hash is None and len(admin_password or "") < 8:
         raise OrdexaError(ErrorCode.VALIDATION_ERROR, "password must be at least 8 characters")
     tenant = Tenant(
         code=code,
@@ -55,7 +56,7 @@ def create_tenant(
         tenant_id=tenant.id,
         username=admin_username.strip().lower(),
         full_name=admin_full_name,
-        password_hash=hash_password(admin_password),
+        password_hash=admin_password_hash or hash_password(admin_password),
         role=ROLE_ADMIN,
     )
     session.add(admin)

@@ -435,3 +435,13 @@ tr.clickable:hover td { background: var(--brand-soft) !important; }
 .desk-detail .lines th:last-child, .desk-detail .lines td:last-child { padding-left: 2px; padding-right: 8px; width: 30px; }
 .desk-detail .lines .x { padding: 2px 4px; }
 .desk-detail .lines th:nth-child(2), .desk-detail .lines td:nth-child(2) { max-width: 130px; }
+
+/* Activation: sign in / ask for an account */
+.auth-form { display: grid; gap: 14px; }
+.auth-form textarea { font: inherit; resize: vertical; }
+.auth-card .seg { width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
+.linklike { font: inherit; border: 0; background: none; padding: 0; color: var(--accent, #4f46e5); font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.small { font-size: 12.5px; }
+.pending-pulse { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 12px; background: #fff7ed; color: #9a3412; font-weight: 600; }
+.pending-pulse .dot { width: 10px; height: 10px; border-radius: 50%; background: #f97316; box-shadow: 0 0 0 0 rgba(249, 115, 22, .5); animation: ordexa-pulse 1.8s infinite; }
+@keyframes ordexa-pulse { 70% { box-shadow: 0 0 0 10px rgba(249, 115, 22, 0); } 100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0); } }

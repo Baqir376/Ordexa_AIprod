@@ -138,6 +138,10 @@ def main(argv: list[str] | None = None) -> None:
     ct.add_argument("--password", help="omit to be prompted")
     ct.add_argument("--plan", default="basic", choices=["basic", "advance", "plus"])
     ct.add_argument("--devices", type=int, default=2)
+    co = sub.add_parser("create-owner", help="create an Ordexa owner account for the Owner dashboard (approves businesses)")
+    co.add_argument("--username", required=True)
+    co.add_argument("--name", default="")
+    co.add_argument("--password", help="omit to be prompted")
     sd = sub.add_parser("seed-demo", help="load synthetic pharma demo data into a business")
     sd.add_argument("--code", required=True)
     ip = sub.add_parser("import-products", help="import a product list from Excel (.xlsx) or CSV, with opening stock")
@@ -185,6 +189,13 @@ def main(argv: list[str] | None = None) -> None:
                 )
                 session.commit()
                 print(f"created business '{t.code}' ({t.name}); administrator '{args.admin}'")
+            elif args.cmd == "create-owner":
+                from ordexa.modules.platform.service import create_owner
+
+                password = args.password or getpass.getpass("Owner password: ")
+                o = create_owner(session, username=args.username, password=password, full_name=args.name)
+                session.commit()
+                print(f"created Ordexa owner '{o.username}' for the Owner dashboard")
             elif args.cmd == "seed-demo":
                 t = session.scalar(select(Tenant).where(Tenant.code == args.code))
                 if not t:

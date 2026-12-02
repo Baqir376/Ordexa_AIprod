@@ -10,6 +10,7 @@ from ordexa.modules.finance.models import CreditNote, CreditNoteLine, Expense, L
 from ordexa.modules.identity.models import User, UserPermission  # noqa: F401
 from ordexa.modules.inventory.models import InventoryTransaction  # noqa: F401
 from ordexa.modules.jobs.models import Job  # noqa: F401
+from ordexa.modules.platform.models import BusinessRequest, PlatformOwner  # noqa: F401
 from ordexa.modules.purchasing.models import PurchaseInvoice, PurchaseLine, Supplier  # noqa: F401
 from ordexa.modules.sales.models import Invoice, InvoiceLine  # noqa: F401
 from ordexa.modules.tenants.models import Branch, Tenant, Warehouse  # noqa: F401
