@@ -138,7 +138,8 @@ export function MatchMap({ r, picks, setPicks }: { r: Result | null; picks: Reco
         {graph.edges.map((e, k) => {
           const line = r.lines[e.from];
           const picked = picks[e.from];
-          const isChosen = line.ambiguous ? picked === e.opt : true;
+          const optName = (line.options.length ? line.options : [{ name: line.product }])[e.opt]?.name;
+          const isChosen = line.ambiguous ? picked === e.opt : optName === line.product;
           const waiting = line.ambiguous && picked === undefined;
           const dim = hover !== null && hover !== e.from;
           const x1 = 190, y1 = ly(e.from), x2 = W - 230, y2 = ry(e.to);
@@ -180,7 +181,7 @@ export function MatchMap({ r, picks, setPicks }: { r: Result | null; picks: Reco
         ))}
         {graph.prods.map((p, j) => {
           const owners = graph.edges.filter((e) => e.to === j);
-          const chosen = owners.some((e) => (r.lines[e.from].ambiguous ? picks[e.from] === e.opt : true));
+          const chosen = owners.some((e) => (r.lines[e.from].ambiguous ? picks[e.from] === e.opt : p === r.lines[e.from].product));
           const clickable = owners.find((e) => r.lines[e.from].ambiguous);
           const best = Math.max(...owners.map((e) => e.score));
           return (
