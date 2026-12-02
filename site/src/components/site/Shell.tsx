@@ -8,7 +8,6 @@ import { asset, cn, DOWNLOAD } from "@/lib";
 import { SmoothScroll } from "../Chrome";
 import { Cursor } from "../Cursor";
 import { Mark } from "../Mark";
-import { Concierge } from "./Concierge";
 
 export const LUX = [0.75, 0, 0.25, 1] as const;
 
@@ -208,7 +207,6 @@ export function Shell({ page, preload = false, children }: { page: string; prelo
         <Nav page={page} />
         <Telemetry />
         {children}
-        <Concierge />
         {show && !ready && (
           <Preloader
             onDone={() => {
