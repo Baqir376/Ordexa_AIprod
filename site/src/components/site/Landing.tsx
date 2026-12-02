@@ -1,15 +1,12 @@
 "use client";
 
 import { animate, motion, type MotionValue, useInView, useMotionValue, useMotionValueEvent, useScroll, useSpring, useTransform, useVelocity } from "motion/react";
-import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 
 import { asset, cn, DOWNLOAD } from "@/lib";
 
-import type { ScrollRef } from "../three/HeroScene";
 import { LUX, RevealWords, RollButton, Tag, useReady } from "./Shell";
 
-const HeroScene = dynamic(() => import("../three/HeroScene"), { ssr: false });
 
 /* ------------------------------------------------------------------ hero */
 
@@ -19,27 +16,16 @@ export function Hero() {
   const { scrollY } = useScroll();
   // the headline leans with how fast you scroll, then settles (scroll-velocity scrub)
   const skew = useSpring(useTransform(useVelocity(scrollY), [-2500, 0, 2500], [3, 0, -3]), { stiffness: 200, damping: 30 });
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
-  const scroll = useRef(0) as ScrollRef;
-  useMotionValueEvent(scrollYProgress, "change", (v) => (scroll.current = v));
-  const [can3d, setCan3d] = useState(false);
-  const [lite, setLite] = useState(false);
-  useEffect(() => {
-    try {
-      setCan3d(Boolean(document.createElement("canvas").getContext("webgl2")));
-    } catch {}
-    setLite(matchMedia("(pointer: coarse)").matches || innerWidth < 768);
-  }, []);
 
   return (
     <section ref={ref} data-status="INDEX" className="relative px-5 pb-16 pt-28 md:px-10 md:pt-32">
-      <div className="mx-auto grid max-w-[1600px] gap-10 lg:grid-cols-[1.3fr_0.7fr] lg:items-end">
+      <div className="mx-auto grid max-w-[1600px] gap-10 lg:grid-cols-[0.92fr_1.08fr] lg:items-center">
         <div>
           <motion.div className="flex flex-wrap gap-x-6 gap-y-2" initial={{ opacity: 0 }} animate={ready ? { opacity: 1 } : {}} transition={{ delay: 0.2 }}>
             <Tag>01 · AI order desk + ERP</Tag>
             <Tag>For Pakistan&apos;s medicine distributors</Tag>
           </motion.div>
-          <motion.h1 style={{ skewY: skew }} className="mt-8 text-[clamp(3rem,6vw,7.6rem)] font-medium leading-[0.92] tracking-[-0.055em]">
+          <motion.h1 style={{ skewY: skew }} className="mt-8 text-[clamp(2.7rem,4.1vw,5.6rem)] font-medium leading-[0.94] tracking-[-0.055em]">
             <RevealWords text="WhatsApp orders in." delay={0.25} className="block" />
             <RevealWords text="Approved bills out." delay={0.45} accent={["Approved"]} className="block" />
           </motion.h1>
@@ -60,24 +46,14 @@ export function Hero() {
           </motion.div>
         </div>
 
-        {/* framed figure: the 3D mark */}
-        <motion.figure
-          className="relative aspect-[4/5] overflow-hidden rounded-[28px] border hairline bg-raised"
-          initial={{ opacity: 0, clipPath: "inset(12% 12% 12% 12% round 28px)" }}
-          animate={ready ? { opacity: 1, clipPath: "inset(0% 0% 0% 0% round 28px)" } : {}}
-          transition={{ duration: 1.3, ease: LUX, delay: 0.3 }}
+        {/* the real Ordexa desktop app, in its window */}
+        <motion.div
+          initial={{ opacity: 0, y: 40, scale: 0.97 }}
+          animate={ready ? { opacity: 1, y: 0, scale: 1 } : {}}
+          transition={{ duration: 1.3, ease: LUX, delay: 0.35 }}
         >
-          <div className="absolute inset-0" style={{ backgroundImage: "linear-gradient(rgba(10,11,10,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(10,11,10,.05) 1px, transparent 1px)", backgroundSize: "40px 40px" }} />
-          {can3d && <HeroScene scroll={scroll} active lite={lite} centered />}
-          <figcaption className="mono pointer-events-none absolute inset-x-4 top-4 flex justify-between text-[10.5px] uppercase tracking-[0.14em] text-obsidian/55">
-            <span>Fig. 01 — Ordexa mark</span>
-            <span>Drag · tap to spin</span>
-          </figcaption>
-          <div className="mono pointer-events-none absolute inset-x-4 bottom-4 flex justify-between text-[10.5px] uppercase tracking-[0.14em] text-obsidian/55">
-            <span>Text · Voice · Photo → Bill</span>
-            <span>24.86°N 67.01°E</span>
-          </div>
-        </motion.figure>
+          <AppWindow />
+        </motion.div>
       </div>
 
       {/* technical metadata strip */}
@@ -101,6 +77,102 @@ export function Hero() {
         ))}
       </motion.dl>
     </section>
+  );
+}
+
+/* ------------------------------------------------------------------ the app window */
+
+const SCREENS = [
+  { src: "app-shots/app-orders.webp", tab: "WhatsApp orders", note: "Every order from every shop, sorted by what needs you" },
+  { src: "app-shots/app-voice-order.webp", tab: "Voice note", note: "A 7-second Urdu voice note over traffic, read and matched" },
+  { src: "app-shots/app-approved.webp", tab: "Approved bill", note: "One click: bill W-000002 posted and sent back on WhatsApp" },
+  { src: "app-shots/app-dashboard.webp", tab: "Dashboard", note: "Sales, dues and the WhatsApp desk, live" },
+];
+
+/** a desktop window showing the real Windows app, cycling through its screens; the tabs below switch it by hand */
+function AppWindow() {
+  const [i, setI] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const rx = useSpring(0, { stiffness: 120, damping: 20 });
+  const ry = useSpring(0, { stiffness: 120, damping: 20 });
+  useEffect(() => {
+    if (paused) return;
+    const t = setTimeout(() => setI((n) => (n + 1) % SCREENS.length), 4200);
+    return () => clearTimeout(t);
+  }, [i, paused]);
+  return (
+    <div
+      className="[perspective:1600px]"
+      onPointerMove={(e) => {
+        if (e.pointerType !== "mouse") return;
+        const r = e.currentTarget.getBoundingClientRect();
+        ry.set(((e.clientX - r.left) / r.width - 0.5) * 6);
+        rx.set(-((e.clientY - r.top) / r.height - 0.5) * 5);
+      }}
+      onPointerEnter={() => setPaused(true)}
+      onPointerLeave={() => {
+        rx.set(0);
+        ry.set(0);
+        setPaused(false);
+      }}
+    >
+      <motion.figure
+        style={{ rotateX: rx, rotateY: ry }}
+        className="relative overflow-hidden rounded-[14px] border border-obsidian/10 bg-white shadow-[0_50px_100px_-40px_rgba(10,11,10,.45),0_18px_36px_-18px_rgba(10,11,10,.25)]"
+      >
+        {/* Windows-style title bar */}
+        <div className="flex h-9 items-center justify-between border-b border-obsidian/[0.07] bg-[#f7f7f9] pl-3.5 text-[12px] text-obsidian/70">
+          <span className="flex items-center gap-2">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={asset("brand/app-icon.svg")} alt="" className="h-4 w-4" />
+            Ordexa ERP · {SCREENS[i].tab}
+          </span>
+          <span className="flex h-full text-obsidian/55" aria-hidden>
+            <span className="grid w-11 place-items-center">—</span>
+            <span className="grid w-11 place-items-center">▢</span>
+            <span className="grid w-11 place-items-center">✕</span>
+          </span>
+        </div>
+        <div className="relative aspect-[1584/961] bg-[#f3f2f8]">
+          {SCREENS.map((s, n) => (
+            // eslint-disable-next-line @next/next/no-img-element
+            <motion.img
+              key={s.src}
+              src={asset(s.src)}
+              alt={`Ordexa desktop app: ${s.tab}`}
+              className="absolute inset-0 h-full w-full object-cover object-top"
+              initial={false}
+              animate={{ opacity: n === i ? 1 : 0, scale: n === i ? 1 : 1.015 }}
+              transition={{ duration: 0.8, ease: LUX }}
+              loading={n === 0 ? "eager" : "lazy"}
+              draggable={false}
+            />
+          ))}
+        </div>
+      </motion.figure>
+
+      <div className="mt-5 flex flex-wrap items-center gap-2" role="tablist" aria-label="App screens">
+        {SCREENS.map((s, n) => (
+          <button
+            key={s.tab}
+            role="tab"
+            aria-selected={n === i}
+            onClick={() => setI(n)}
+            className={cn(
+              "relative overflow-hidden rounded-full border px-3.5 py-1.5 text-[12.5px] transition-colors",
+              n === i ? "border-obsidian bg-obsidian text-bone" : "border-obsidian/15 text-obsidian/70 hover:border-obsidian/40",
+            )}
+          >
+            {s.tab}
+            {n === i && !paused && (
+              <motion.span key={i} className="absolute inset-x-0 bottom-0 h-[2px] origin-left bg-emerald" initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ duration: 4.2, ease: "linear" }} />
+            )}
+          </button>
+        ))}
+        <span className="mono ml-auto hidden text-[11px] uppercase tracking-[0.12em] text-obsidian/55 xl:block">Real screens · Windows app</span>
+      </div>
+      <p className="mt-3 min-h-[1.5em] text-[14px] text-obsidian/65">{SCREENS[i].note}</p>
+    </div>
   );
 }
 
