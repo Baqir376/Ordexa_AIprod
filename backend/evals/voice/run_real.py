@@ -10,6 +10,7 @@ from run_groq import CAT, CAT_PROMPT, PROD_PROMPT, RES, prepare, transcribe  # n
 
 TAIL = "Products: " + ", ".join(CAT) + ". Units: box, dabba, patta, strip, carton, botal."
 ROMAN_PROMPT = "Bhai jaan, das dabbe Augmentin aur paanch patte Risek bhej do. " + TAIL
+DIGIT_PROMPT = "Bhai jaan, 10 dabbe Augmentin aur 5 patte Risek bhej do. " + TAIL  # numbers as digits, not words
 URDU_PROMPT = "بھائی جان، دس ڈبے Augmentin اور پانچ پتے Risek بھیج دیں۔ " + TAIL
 
 LANG = {"urdu": "ur", "english": "en", "hindi": "hi"}
@@ -18,6 +19,7 @@ CONFIGS = {
     "raw_cat": dict(prompt=CAT_PROMPT, pre=None, repair=True),
     "prod": dict(prompt=CAT_PROMPT, pre="fft", repair=True),  # what voice.hear() does now
     "roman": dict(prompt=ROMAN_PROMPT, pre="gentle", repair=True),
+    "digits": dict(prompt=DIGIT_PROMPT, pre="gentle", repair=True),
     "urdup": dict(prompt=URDU_PROMPT, pre="gentle", repair=True),
     "gentle": dict(prompt=CAT_PROMPT, pre="gentle", repair=True),
     "norm": dict(prompt=CAT_PROMPT, pre="norm", repair=True),

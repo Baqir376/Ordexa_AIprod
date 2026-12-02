@@ -24,6 +24,10 @@ LATIN = {
     "nabbay": 90, "nabbe": 90, "sau": 100, "hazar": 1000, "hazaar": 1000, "lakh": 100000, "crore": 10000000,
     "karor": 10000000, "dedh": 1.5, "dhai": 2.5, "adha": 0.5, "aadha": 0.5,
     "do": 2,
+    "tin": 3, "sevan": 7, "thri": 3, "faiv": 5, "siks": 6, "nain": 9, "bis": 20,  # Hindi letters read back in Latin
+    # English numbers written in Urdu letters (code-switched speech)
+    "ٹو": 2, "تھری": 3, "ٹری": 3, "فور": 4, "فائیو": 5, "سکس": 6, "سیون": 7, "ایٹ": 8, "نائن": 9, "ٹین": 10,
+    "سیونٹین": 17,
 }  # fmt: skip
 HI = {
     "एक": 1, "दो": 2, "तीन": 3, "चार": 4, "पांच": 5, "पाँच": 5, "छह": 6, "सात": 7, "आठ": 8, "नौ": 9, "दस": 10,

@@ -185,6 +185,14 @@ NUMBER_WORDS = {
     "pachas": 50,
     "sau": 100,
     "adha": 0.5,
+    # English numbers in mixed speech, as Whisper writes them in Hindi letters and phonetic.to_latin() reads them back
+    # ("सेवन" -> sevan): found on real Pakistani code-switched speech (evals/voice/score_real_orders.py).
+    "sevan": 7,
+    "thri": 3,
+    "faiv": 5,
+    "siks": 6,
+    "nain": 9,
+    "bis": 20,
 }
 URDU_DIGITS = str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789")
 # Words that carry no product meaning in order messages (greetings, verbs, fillers).
