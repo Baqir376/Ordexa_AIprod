@@ -124,7 +124,7 @@ function TypeIt({ busy, onSend, initial }: { busy: boolean; onSend: (s: Send) =>
 }
 
 function Record({ busy, onSend }: { busy: boolean; onSend: (s: Send) => void }) {
-  const [state, setState] = useState<"idle" | "rec" | "done" | "denied">("idle");
+  const [state, setState] = useState<"idle" | "rec" | "ending" | "done" | "denied">("idle");
   const [secs, setSecs] = useState(0);
   const [levels, setLevels] = useState<number[]>(Array(32).fill(0.05));
   const [clip, setClip] = useState<{ blob: Blob; url: string } | null>(null);
@@ -132,46 +132,72 @@ function Record({ busy, onSend }: { busy: boolean; onSend: (s: Send) => void }) 
   const stopAll = useRef<() => void>(() => {});
 
   useEffect(() => () => stopAll.current(), []);
+  // Recorded files carry no length, so the player shows a wrong bar and can stop early: make the browser work it out.
+  const fixLength = (a: HTMLAudioElement) => {
+    if (a.duration !== Infinity && !Number.isNaN(a.duration)) return;
+    const back = () => { a.removeEventListener("timeupdate", back); a.currentTime = 0; };
+    a.addEventListener("timeupdate", back);
+    a.currentTime = 1e7;
+  };
 
   const start = async () => {
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: false } });
+      // Plain, clean microphone: echo cancellation clips the start of words on a single mic, and the server does its own
+      // noise clean-up, so the browser's noise suppression stays off too.
+      const stream = await navigator.mediaDevices.getUserMedia({
+        audio: { channelCount: 1, echoCancellation: false, noiseSuppression: false, autoGainControl: true },
+      });
       const type = ["audio/webm;codecs=opus", "audio/mp4", "audio/ogg;codecs=opus"].find((t) => MediaRecorder.isTypeSupported(t)) ?? "";
-      const mr = new MediaRecorder(stream, type ? { mimeType: type } : undefined);
+      const mr = new MediaRecorder(stream, { ...(type ? { mimeType: type } : {}), audioBitsPerSecond: 96000 });
       const parts: Blob[] = [];
       mr.ondataavailable = (e) => e.data.size && parts.push(e.data);
-      mr.onstop = () => {
-        const blob = new Blob(parts, { type: mr.mimeType || "audio/webm" });
-        setClip({ blob, url: URL.createObjectURL(blob) });
-        setState("done");
-      };
       // live level meter
       const ac = new AudioContext();
       const an = ac.createAnalyser();
       an.fftSize = 64;
       ac.createMediaStreamSource(stream).connect(an);
       const buf = new Uint8Array(an.frequencyBinCount);
-      let raf = 0;
-      const t0 = performance.now();
+      let raf = 0, t0 = 0, ending = false;
+      const release = () => {
+        cancelAnimationFrame(raf);
+        stream.getTracks().forEach((t) => t.stop());
+        void ac.close();
+      };
+      mr.onstop = () => {
+        release(); // the microphone is released only after the last piece of audio is saved
+        const blob = new Blob(parts, { type: mr.mimeType || "audio/webm" });
+        setClip({ blob, url: URL.createObjectURL(blob) });
+        setState("done");
+      };
+      // Stop keeps listening for half a second, so the last word is never cut off.
+      const finish = () => {
+        if (ending || mr.state !== "recording") return;
+        ending = true;
+        setState("ending");
+        setTimeout(() => mr.state === "recording" && mr.stop(), 600);
+      };
       const tick = () => {
         an.getByteFrequencyData(buf);
         setLevels(Array.from(buf.slice(0, 32), (v) => Math.max(0.05, v / 255)));
         const s = (performance.now() - t0) / 1000;
         setSecs(s);
-        if (s >= MAX_REC) mr.state === "recording" && mr.stop();
-        else raf = requestAnimationFrame(tick);
+        if (s >= MAX_REC) finish();
+        raf = requestAnimationFrame(tick);
       };
-      raf = requestAnimationFrame(tick);
+      // The timer and the red button start only when recording has really begun, so the first word is kept.
+      mr.onstart = () => {
+        t0 = performance.now();
+        raf = requestAnimationFrame(tick);
+        setState("rec");
+      };
       stopAll.current = () => {
-        cancelAnimationFrame(raf);
-        if (mr.state === "recording") mr.stop();
-        stream.getTracks().forEach((t) => t.stop());
-        void ac.close();
+        if (mr.state === "recording") finish();
+        else release();
       };
-      mr.start();
-      rec.current = mr;
       setClip(null);
-      setState("rec");
+      setSecs(0);
+      mr.start(250); // saves audio every quarter second, so nothing is lost if the page is busy
+      rec.current = mr;
     } catch {
       setState("denied");
     }
@@ -190,10 +216,10 @@ function Record({ busy, onSend }: { busy: boolean; onSend: (s: Send) => void }) 
         ))}
       </div>
       <div className="font-mono text-sm text-ink/75">
-        {state === "rec" ? `0:${String(Math.floor(secs)).padStart(2, "0")} / 1:00` : state === "done" ? "Recorded" : state === "denied" ? "Microphone blocked: allow it in the browser" : "Say an order, in Urdu, Roman Urdu or English"}
+        {state === "rec" ? `0:${String(Math.floor(secs)).padStart(2, "0")} / 1:00` : state === "ending" ? "Saving…" : state === "done" ? "Recorded" : state === "denied" ? "Microphone blocked: allow it in the browser" : "Say an order, in Urdu, Roman Urdu or English"}
       </div>
       <motion.button
-        onClick={state === "rec" ? stop : start}
+        onClick={state === "rec" ? stop : state === "ending" ? undefined : start}
         whileTap={{ scale: 0.9 }}
         data-cursor={state === "rec" ? "Stop" : "Record"}
         className={cn("relative grid h-20 w-20 place-items-center rounded-full text-ink shadow-[0_0_0_8px_rgba(37,211,102,.12)]", state === "rec" ? "bg-rx" : "bg-wa")}
@@ -204,7 +230,7 @@ function Record({ busy, onSend }: { busy: boolean; onSend: (s: Send) => void }) 
       </motion.button>
       {clip && (
         <div className="flex w-full flex-col items-center gap-3">
-          <audio src={clip.url} controls className="h-9 w-full max-w-xs" />
+          <audio src={clip.url} controls preload="metadata" onLoadedMetadata={(e) => fixLength(e.currentTarget)} className="h-9 w-full max-w-xs" />
           <SendButton busy={busy} onClick={send}>
             Send voice note ↗
           </SendButton>
