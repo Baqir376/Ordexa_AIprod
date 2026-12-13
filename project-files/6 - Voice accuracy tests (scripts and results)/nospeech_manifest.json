@@ -1,0 +1,156 @@
+[
+ {
+  "id": "N00_nospeech",
+  "group": "none",
+  "cond": "AirConditioner_3",
+  "items": [],
+  "file": "clips/N00_nospeech.ogg"
+ },
+ {
+  "id": "N01_nospeech",
+  "group": "none",
+  "cond": "AirConditioner_8",
+  "items": [],
+  "file": "clips/N01_nospeech.ogg"
+ },
+ {
+  "id": "N02_nospeech",
+  "group": "none",
+  "cond": "AirportAnnouncements_1",
+  "items": [],
+  "file": "clips/N02_nospeech.ogg"
+ },
+ {
+  "id": "N03_nospeech",
+  "group": "none",
+  "cond": "Babble_1",
+  "items": [],
+  "file": "clips/N03_nospeech.ogg"
+ },
+ {
+  "id": "N04_nospeech",
+  "group": "none",
+  "cond": "Babble_3",
+  "items": [],
+  "file": "clips/N04_nospeech.ogg"
+ },
+ {
+  "id": "N05_nospeech",
+  "group": "none",
+  "cond": "Babble_4",
+  "items": [],
+  "file": "clips/N05_nospeech.ogg"
+ },
+ {
+  "id": "N06_nospeech",
+  "group": "none",
+  "cond": "Babble_5",
+  "items": [],
+  "file": "clips/N06_nospeech.ogg"
+ },
+ {
+  "id": "N07_nospeech",
+  "group": "none",
+  "cond": "Bus_1",
+  "items": [],
+  "file": "clips/N07_nospeech.ogg"
+ },
+ {
+  "id": "N08_nospeech",
+  "group": "none",
+  "cond": "Cafe_1",
+  "items": [],
+  "file": "clips/N08_nospeech.ogg"
+ },
+ {
+  "id": "N09_nospeech",
+  "group": "none",
+  "cond": "CafeTeria_1",
+  "items": [],
+  "file": "clips/N09_nospeech.ogg"
+ },
+ {
+  "id": "N10_nospeech",
+  "group": "none",
+  "cond": "Car_1",
+  "items": [],
+  "file": "clips/N10_nospeech.ogg"
+ },
+ {
+  "id": "N11_nospeech",
+  "group": "none",
+  "cond": "Metro_1",
+  "items": [],
+  "file": "clips/N11_nospeech.ogg"
+ },
+ {
+  "id": "N12_nospeech",
+  "group": "none",
+  "cond": "Neighbor_1",
+  "items": [],
+  "file": "clips/N12_nospeech.ogg"
+ },
+ {
+  "id": "N13_nospeech",
+  "group": "none",
+  "cond": "Neighbor_3",
+  "items": [],
+  "file": "clips/N13_nospeech.ogg"
+ },
+ {
+  "id": "N14_nospeech",
+  "group": "none",
+  "cond": "Restaurant_1",
+  "items": [],
+  "file": "clips/N14_nospeech.ogg"
+ },
+ {
+  "id": "N15_nospeech",
+  "group": "none",
+  "cond": "ShuttingDoor_4",
+  "items": [],
+  "file": "clips/N15_nospeech.ogg"
+ },
+ {
+  "id": "N16_nospeech",
+  "group": "none",
+  "cond": "Square_1",
+  "items": [],
+  "file": "clips/N16_nospeech.ogg"
+ },
+ {
+  "id": "N17_nospeech",
+  "group": "none",
+  "cond": "Station_1",
+  "items": [],
+  "file": "clips/N17_nospeech.ogg"
+ },
+ {
+  "id": "N18_nospeech",
+  "group": "none",
+  "cond": "Traffic_1",
+  "items": [],
+  "file": "clips/N18_nospeech.ogg"
+ },
+ {
+  "id": "N19_nospeech",
+  "group": "none",
+  "cond": "VacuumCleaner_1",
+  "items": [],
+  "file": "clips/N19_nospeech.ogg"
+ },
+ {
+  "id": "S0_nospeech",
+  "group": "none",
+  "cond": "silence",
+  "items": [],
+  "file": "clips/S0_nospeech.ogg"
+ },
+ {
+  "id": "S1_nospeech",
+  "group": "none",
+  "cond": "silence",
+  "items": [],
+  "file": "clips/S1_nospeech.ogg"
+ }
+]

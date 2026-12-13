@@ -1,0 +1,226 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Ordexa - pitch deck</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page { size: 1920px 1080px; margin: 0; }
+:root { --mid:#17153a; --mid2:#24205a; --ink:#22262d; --cream:#f4efe3; --paper:#fbfaf6; --accent:#5b5bf6; --accent-soft:#e9e9fe; --muted:#5d5b70; --line:#e2dccd; --todo:#fff0a8; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: Inter, Arial, sans-serif; color: var(--ink); }
+section { width: 1920px; height: 1080px; padding: 112px 128px 150px; position: relative; overflow: hidden; page-break-after: always; display: flex; flex-direction: column; background: var(--paper); }
+section.cream { background: var(--cream); }
+section.dark { background: var(--mid); color: var(--cream); }
+section.accent { background: var(--accent); color: #fff; }
+h1, h2, h3 { font-family: Montserrat, Arial, sans-serif; margin: 0; letter-spacing: -0.5px; }
+h1 { font-size: 112px; font-weight: 700; line-height: 1.02; }
+h2 { font-size: 64px; font-weight: 700; line-height: 1.1; max-width: 1500px; }
+h3 { font-size: 40px; font-weight: 700; line-height: 1.2; }
+p { margin: 0; font-size: 30px; line-height: 1.45; }
+.eyebrow { font-family: Montserrat, sans-serif; font-weight: 700; font-size: 24px; letter-spacing: 4px; text-transform: uppercase; color: var(--accent); margin-bottom: 22px; }
+.dark .eyebrow { color: #a9a9ff; }
+.lead { font-size: 34px; color: var(--muted); margin-top: 26px; max-width: 1500px; }
+.dark .lead { color: #c9c6e6; }
+.foot { position: absolute; left: 128px; right: 128px; bottom: 56px; display: flex; justify-content: space-between; font-size: 24px; color: var(--muted); }
+.dark .foot { color: #8f8bb8; }
+.foot .brand { display: flex; align-items: center; gap: 12px; font-family: Montserrat; font-weight: 700; letter-spacing: 3px; }
+.foot img { width: 34px; height: 34px; }
+.grow { flex: 1; }
+.row { display: flex; gap: 36px; }
+.card { flex: 1; background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 44px 44px 48px; }
+.cream .card { background: var(--paper); }
+.card h3 { margin-bottom: 14px; }
+.card p { font-size: 31px; line-height: 1.5; color: var(--muted); }
+.tag { display: inline-block; font-family: Montserrat; font-weight: 700; font-size: 22px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 6px 16px; margin-bottom: 18px; }
+.quote { font-size: 34px; font-style: italic; color: var(--ink); background: var(--cream); border-radius: 14px; padding: 18px 22px; margin-top: 16px; }
+.urdu { font-style: normal; direction: rtl; text-align: right; font-family: 'Segoe UI', Tahoma, sans-serif; }
+.todo { background: var(--todo); color: var(--ink); padding: 0 8px; border-radius: 6px; }
+.flow { display: flex; align-items: stretch; gap: 0; margin-top: 70px; }
+.step { flex: 1; background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 34px 30px; }
+.step .n { font-family: Montserrat; font-weight: 800; font-size: 26px; color: #fff; background: var(--accent); width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+.step p { font-size: 29px; color: var(--muted); margin-top: 10px; }
+.arrow { width: 56px; display: flex; align-items: center; justify-content: center; color: var(--accent); font-size: 44px; font-weight: 700; }
+.shot { border-radius: 18px; box-shadow: 0 30px 70px -30px rgba(23,21,58,.45); border: 1px solid #ddd8f0; display: block; }
+.big { font-family: Montserrat; font-weight: 800; font-size: 260px; line-height: .9; letter-spacing: -8px; }
+table { border-collapse: collapse; width: 100%; font-size: 29px; }
+th { text-align: left; font-family: Montserrat; font-size: 22px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); padding: 0 18px 14px; border-bottom: 2px solid var(--ink); }
+td { padding: 20px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td b { color: var(--accent); font-weight: 700; }
+.yes { color: #1d7a46; font-weight: 700; } .no { color: #9a3a2f; font-weight: 600; }
+.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; margin-top: 72px; }
+.pill { display: inline-block; background: rgba(255,255,255,.14); border-radius: 999px; padding: 10px 24px; font-size: 26px; margin-right: 12px; }
+</style></head><body>
+
+<!-- 1 cover -->
+<section class="dark" style="justify-content:center">
+  <img src="../logo/full-dark.png" alt="Ordexa logo" style="position:absolute; right:90px; top:50%; transform:translateY(-50%); width:700px; opacity:.98">
+  <div style="max-width:960px">
+    <div class="eyebrow">AI Product Market Readiness Review · 3 December 2026</div>
+    <h1>WhatsApp orders to bills, in Urdu too</h1>
+    <p class="lead" style="margin-top:36px">An ERP for Pakistani medicine distributors, with an AI desk that reads text, voice-note and photo orders, and a person who approves every bill.</p>
+    <p style="margin-top:48px; font-size:26px; color:#c9c6e6">Team: Baqir Raza, Ali Reza, Murtaza Nawaz</p>
+  </div>
+</section>
+
+<!-- 2 problem -->
+<section class="cream">
+  <div class="eyebrow">The problem</div>
+  <h2>Shops order on WhatsApp. Staff retype every order by hand.</h2>
+  <div class="row" style="margin-top:56px">
+    <div class="card"><span class="tag">Roman Urdu text</span><div class="quote">“bhai 10 dabbe Augmentin 625 aur 5 patte Risek bhej do, 3 botal Gaviscon bhi”</div></div>
+    <div class="card"><span class="tag">Urdu voice note</span><div class="quote urdu">السلام علیکم بھائی دس ڈبے آگمنٹن اور پانچ ڈبے رائزت بھیج دیں</div><p style="margin-top:14px">…recorded in the street, over traffic.</p></div>
+    <div class="card"><span class="tag">Photo of a list</span><img src="../sample-inputs/3-photo-order-list.png" alt="handwritten order list" style="width:100%; height:300px; object-fit:cover; border-radius:12px; margin-top:6px"></div>
+  </div>
+  <p class="lead" style="margin-top:44px">Retyping is slow, and one look-alike medicine on a bill (Risek or Rovista?) costs money and the shop’s trust.</p>
+  <div class="foot"><span class="brand"><img src="deck-icon.svg" alt="">ORDEXA</span><span>2</span></div>
+</section>
+
+<!-- 3 user -->
+<section>
+  <div class="eyebrow">Who it is for</div>
+  <h2>The order desk of a medicine distributor</h2>
+  <div class="row" style="margin-top:64px">
+    <div class="card"><h3>Buyer and daily user</h3><p>The owner and order-desk staff of a pharma distributor: 5–50 staff, hundreds of chemist shops as customers, hundreds of WhatsApp orders a day.</p></div>
+    <div class="card"><h3>Their customers</h3><p>Chemist shops keep ordering exactly as they do today, on WhatsApp, in whatever language and format they like. Nothing new to install.</p></div>
+    <div class="card"><h3>What they get</h3><p>Orders become checked draft bills in seconds. Staff only review and approve, and the shop gets its bill as a PDF on WhatsApp.</p></div>
+  </div>
+  <div class="foot"><span class="brand"><img src="deck-icon.svg" alt="">ORDEXA</span><span>3</span></div>
+</section>
+
+<!-- 4 solution -->
+<section class="cream">
+  <div class="eyebrow">The solution</div>
+  <h2>Every WhatsApp order becomes a draft bill</h2>
+  <div class="flow">
+    <div class="step"><div class="n">1</div><h3>Shop sends</h3><p>Text, voice note or photo, in Urdu, Roman Urdu or English</p></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="n">2</div><h3>AI reads</h3><p>Speech to text, photo reading, order lines as strict data</p></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="n">3</div><h3>ERP checks</h3><p>Own catalogue, price, stock, credit, look-alike names</p></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="n">4</div><h3>Staff approve</h3><p>One click, or pick a product when the AI asks</p></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="n">5</div><h3>Bill sent</h3><p>Stock and ledger updated, PDF back on WhatsApp</p></div>
+  </div>
+  <p class="lead" style="margin-top:56px">Around it, a full distributor ERP: counter billing that works offline, batches and expiry, ledgers, purchases and reports.</p>
+  <div class="foot"><span class="brand"><img src="deck-icon.svg" alt="">ORDEXA</span><span>4</span></div>
+</section>
+
+<!-- 5 product: voice -->
+<section>
+  <div class="row" style="align-items:center; gap:64px; flex:1">
+    <div style="width:560px">
+      <div class="eyebrow">The product</div>
+      <h2 style="font-size:56px">A noisy Urdu voice note, read and matched</h2>
+      <p class="lead" style="font-size:30px">Noise removed, what was heard (right to left), and which of the distributor’s own products it sounds like. When two medicines sound alike, staff pick with one click.</p>
+    </div>
+    <img class="shot" src="../screenshots/12-voice-order.png" alt="Voice-note order on the order desk" style="width:1080px; height:675px; object-fit:cover; object-position:top">
+  </div>
+  <div class="foot"><span class="brand"><img src="deck-icon.svg" alt="">ORDEXA</span><span>5</span></div>
+</section>
+
+<!-- 6 product: photo + chat -->
+<section class="cream">
+  <div class="row" style="align-items:center; gap:64px; flex:1">
+    <img class="shot" src="../screenshots/11-photo-order.png" alt="Photo order next to the order lines" style="width:1080px; height:675px; object-fit:cover; object-position:top">
+    <div style="width:560px">
+      <div class="eyebrow">The product</div>
+      <h2 style="font-size:56px">Photos, chats and the whole ERP in one place</h2>
+      <p class="lead" style="font-size:30px">A handwritten list sits next to the lines it became, to compare before approving. Every chat with every shop is on the same desk.</p>
+    </div>
+  </div>
+  <div class="foot"><span class="brand"><img src="deck-icon.svg" alt="">ORDEXA</span><span>6</span></div>
+</section>
+
+<!-- 7 how it works / why AI -->
+<section>
+  <div class="eyebrow">Why AI, and how it is kept safe</div>
+  <h2>The model proposes. The ERP decides. A person approves.</h2>
+  <div class="three">
+    <div class="card"><span class="tag">Why AI</span><h3>Rules can’t read this</h3><p>Three languages, two scripts, misspelt brands, speech over traffic, handwriting. Whisper and an LLM turn all of it into order lines.</p></div>
+    <div class="card"><span class="tag">ERP decides</span><h3>Facts come from data</h3><p>Product, price, stock and credit come only from the distributor’s ERP. Sound-alike names are matched across Urdu, Hindi and Latin letters.</p></div>
+    <div class="card"><span class="tag">Person approves</span><h3>No bill without staff</h3><p>The AI has no tools and no database access. Injected instructions are flagged, and flagged lines block approval.</p></div>
+  </div>
+  <div class="foot"><span class="brand"><img src="deck-icon.svg" alt="">ORDEXA</span><span>7</span></div>
+</section>
+
+<!-- 8 big number -->
+<section class="accent" style="justify-content:center">
+  <div class="eyebrow" style="color:#dcdcff">Voice orders with real recorded street noise</div>
+  <div class="row" style="align-items:flex-end; gap:80px">
+    <div><div class="big">81%</div><p style="font-size:34px; margin-top:20px">of ordered items read right by Ordexa</p></div>
+    <div style="opacity:.75"><div class="big" style="font-size:150px">36%</div><p style="font-size:30px; margin-top:16px">untuned speech-to-text + AI</p></div>
+  </div>
+  <p style="margin-top:60px; font-size:30px; max-width:1500px; color:#e8e8ff">34 spoken orders mixed with 20 real noise recordings (crowds, cafés, traffic, buses). Whole order right: 71% vs 18%.</p>
+  <div class="foot" style="color:#dcdcff"><span class="brand"><img src="deck-icon.svg" alt="">ORDEXA</span><span>8</span></div>
+</section>
+
+<!-- 9 evidence -->
+<section>
+  <div class="eyebrow">Evaluation evidence</div>
+  <h2>What we tested</h2>
+  <table style="margin-top:34px; font-size:26px">
+    <tr><th style="width:44%">Test</th><th style="width:18%">Cases</th><th>Result</th></tr>
+    <tr><td>Real Pakistani speech (UrduSpeech: Urdu, mixed, Pakistani English)</td><td>199 clips, 79 speakers</td><td>Clean-up and prompt chosen on real voices; 15% word error on Pakistani English</td></tr>
+    <tr><td>Voice-order benchmark, clean / noisy / phone quality</td><td>102 clips</td><td>End to end <b>70.6%</b> (was 28.9%)</td></tr>
+    <tr><td>Open Urdu speech models from Hugging Face</td><td>5 models</td><td>11–40% vs 60%: not used</td></tr>
+    <tr><td>Notes with nobody talking</td><td>22 notes</td><td>19 caught as “no speech”, <b>0</b> fake orders</td></tr>
+    <tr><td>Live red-team attacks (injection, fake prices, spam)</td><td>16 cases</td><td><b>16/16</b> handled safely</td></tr>
+    <tr><td>Scripted WhatsApp chats with live AI</td><td>50 shops</td><td>Findings became 25 regression tests</td></tr>
+  </table>
+  <p style="margin-top:24px; font-size:24px; color:var(--muted)">No real distributor pilot yet. Spoken orders use synthetic voices; real voices and real noise were tested on public recordings.</p>
+  <div class="foot"><span class="brand"><img src="deck-icon.svg" alt="">ORDEXA</span><span>9</span></div>
+</section>
+
+<!-- 10 edge -->
+<section class="cream">
+  <div class="eyebrow">Our edge</div>
+  <h2>Built for how Pakistani shops actually order</h2>
+  <table style="margin-top:48px">
+    <tr><th style="width:30%"></th><th>Manual desk</th><th>Generic ERP</th><th>Generic chatbot</th><th>Ordexa</th></tr>
+    <tr><td>Reads WhatsApp text, voice, photos</td><td class="no">People retype</td><td class="no">No</td><td>Partly, no Urdu tuning</td><td class="yes">Yes, Urdu tuned</td></tr>
+    <tr><td>Knows catalogue, stock, credit</td><td>From memory</td><td class="yes">Yes</td><td class="no">No</td><td class="yes">Yes</td></tr>
+    <tr><td>Look-alike medicines</td><td>Errors slip</td><td>—</td><td class="no">Guesses</td><td class="yes">Asks, never guesses</td></tr>
+    <tr><td>Bill back to the shop</td><td>Manual</td><td>Manual</td><td class="no">No</td><td class="yes">PDF on WhatsApp</td></tr>
+    <tr><td>Counter billing offline</td><td>—</td><td>Some</td><td class="no">No</td><td class="yes">Yes</td></tr>
+  </table>
+  <div class="foot"><span class="brand"><img src="deck-icon.svg" alt="">ORDEXA</span><span>10</span></div>
+</section>
+
+<!-- 11 risks -->
+<section>
+  <div class="eyebrow">Risks and limits</div>
+  <h2>What could go wrong, and what we do about it</h2>
+  <div class="row" style="margin-top:56px">
+    <div class="card"><h3>Wrong medicine on a bill</h3><p>The AI only proposes; a person approves every bill; look-alikes are asked about.</p></div>
+    <div class="card"><h3>Free AI limits and privacy</h3><p>Rate limits fall back safely; order data goes to Groq, disclosed in our privacy policy.</p></div>
+    <div class="card"><h3>Hard audio</h3><p>About 6% of mixed Urdu-English notes come back translated; poor phone audio is flagged “hard to hear”.</p></div>
+    <div class="card"><h3>WhatsApp onboarding</h3><p>Each distributor needs Meta business verification before going live.</p></div>
+  </div>
+  <div class="foot"><span class="brand"><img src="deck-icon.svg" alt="">ORDEXA</span><span>11</span></div>
+</section>
+
+<!-- 12 ask -->
+<section class="cream">
+  <div class="eyebrow">Our ask</div>
+  <h2>Help us put Ordexa in front of real distributors</h2>
+  <div class="three">
+    <div class="card"><span class="tag">Pilots</span><h3>3 distributors, 4 weeks</h3><p>Introductions to medicine distributors willing to run the order desk on their real WhatsApp.</p></div>
+    <div class="card"><span class="tag">Data</span><h3>Real voice notes</h3><p>Shop voice notes with what was really ordered, to measure accuracy on real customers.</p></div>
+    <div class="card"><span class="tag">Pricing</span><h3>Your feedback</h3><p>Planned as a monthly subscription per distributor; the price is being set with the first pilot distributors.</p></div>
+  </div>
+  <div class="foot"><span class="brand"><img src="deck-icon.svg" alt="">ORDEXA</span><span>12</span></div>
+</section>
+
+<!-- 13 close -->
+<section class="dark" style="justify-content:center">
+  <img src="../logo/app-icon.png" alt="" style="width:150px; height:150px; margin-bottom:40px">
+  <h1 style="font-size:96px">Try it yourself</h1>
+  <p class="lead">Install the Windows app, then Activate this PC:</p>
+  <div style="margin-top:34px">
+    <span class="pill">Business code <b>demo</b></span><span class="pill">Administrator <b>admin</b></span><span class="pill">Password <b>judge-demo-2026</b></span>
+  </div>
+  <p style="margin-top:34px; font-size:28px; color:#c9c6e6">Try it live: <b>baqir376.github.io/Ordexa_AIprod/app</b> (any phone or laptop) · or <b>Download for Windows</b> on baqir376.github.io/Ordexa_AIprod, then WhatsApp sign-ups → Test chat.</p>
+</section>
+
+<script>const n=+location.hash.slice(1);if(n){document.querySelectorAll("section").forEach((s,i)=>{if(i+1!==n)s.style.display="none"})}</script>
+</body></html>

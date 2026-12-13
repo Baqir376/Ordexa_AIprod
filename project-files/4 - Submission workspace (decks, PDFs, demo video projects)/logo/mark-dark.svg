@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="360 59 560 560" width="420" height="420">
+<defs><style>@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500&amp;display=swap');</style></defs>
+<rect x="-2000" y="-2000" width="6000" height="6000" fill="#17153a"/>
+  <clipPath id="cut"><polygon points="0,0 858,0 294,848 0,848"/></clipPath>
+  <!-- O: an even ring, cut along the blade -->
+  <path clip-path="url(#cut)" fill-rule="evenodd" fill="#f4efe3"
+        d="M577,193 a114,140 0 1,0 0.01,0 Z M578,230 a70,104 0 1,1 -0.01,0 Z"/>
+  <!-- blade: the X's thin stroke, tapered at both ends -->
+  <path fill="#f4efe3" d="M772,155 Q659,346 527,523 Q640,332 772,155 Z"/>
+  <!-- X: main stroke and lower leg -->
+  <polygon fill="#f4efe3" points="777,200 817,200 636,473 593,473"/>
+  <polygon fill="#f4efe3" points="714.6,310 815,473 768,473 689,340"/>
+
+</svg>

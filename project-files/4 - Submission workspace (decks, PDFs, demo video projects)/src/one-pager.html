@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Ordexa - summary for judges</title><link rel="stylesheet" href="page.css">
+<style>.q{display:grid;grid-template-columns:96px 1fr;gap:9px;padding:8px 0;border-bottom:1px solid var(--line)}
+.q b{color:var(--accent);text-transform:uppercase;letter-spacing:.07em;font-size:9.6pt;padding-top:1px}.q p{font-size:10.6pt;margin:0}</style></head><body>
+<div class="page">
+<header><img src="logo.svg"><div><h1>Ordexa</h1><div class="sub">WhatsApp orders to bills for medicine distributors, in Urdu, Roman Urdu and English</div></div>
+<div class="right" style="white-space:nowrap">AI Product Market Readiness Review<br>3 December 2026 · Business &amp; Retail</div></header>
+
+<div class="q"><b>Problem</b><p>Pakistani medicine distributors take hundreds of orders a day on WhatsApp: Roman Urdu texts, Urdu voice notes, photos of handwritten lists. Staff retype each one into the billing system, which is slow and error-prone. A wrong look-alike medicine (Risek vs Rovista) or wrong quantity costs money and trust.</p></div>
+<div class="q"><b>User</b><p>The order desk and owner of a pharma distributor (5–50 staff, 100–1,000 chemist shops as customers). The chemist shops keep ordering exactly as they do today, on WhatsApp.</p></div>
+<div class="q"><b>Solution</b><p>Ordexa is a distributor ERP (billing, stock with batches and expiry, ledgers, offline counter billing) with an AI order desk. Every WhatsApp text, voice note or photo becomes a draft bill matched to the distributor's own catalogue, prices and stock. Staff check it and approve with one click, and the shop gets the bill PDF on WhatsApp.</p></div>
+<div class="q"><b>Why AI</b><p>Orders arrive in three languages and two scripts, misspelled, spoken over traffic noise or handwritten. Rules cannot read "Augmentin ke 10 dabbe aur Risek 5", "رائزیک" or a photo of a list. On voice notes with real recorded street noise, an untuned setup read 36% of ordered items right; ours reads 81%.</p></div>
+<div class="q"><b>How it works</b><p>WhatsApp message → speech-to-text (Whisper, cleaned audio, prompted with the shop's own brands) or vision for photos → an LLM proposes order lines as strict JSON → deterministic code matches each line to the catalogue (incl. sound-alike names across scripts), checks stock, price, credit and injected instructions → staff approve → bill, stock and ledger posted, PDF sent back.</p></div>
+<div class="q"><b>Edge</b><p>Built and measured for Pakistani reality: Urdu, Roman Urdu and English voice notes; look-alike medicines are asked about, never guessed; per-shop product memory; counter billing works offline; runs on free AI tiers. Generic ERPs have no WhatsApp desk, and generic chatbots have no catalogue, stock or ledger.</p></div>
+<div class="q"><b>Risk</b><p>A wrong medicine on a bill. So the AI only proposes: it cannot change data, prices come from the ERP, and a person approves every bill. Also: free-tier AI limits, order data sent to an AI provider, and Meta's WhatsApp business verification for each distributor.</p></div>
+<div class="q" style="border-bottom:0"><b>Ask</b><p>Introductions to 3 distributors for a 4-week pilot, and real shop voice notes (with what was really ordered) to measure accuracy on real customers. Feedback on pricing per distributor per month.</p></div>
+
+<div class="foot">Try it: <b>baqir376.github.io/Ordexa_AIprod/app</b> · Windows app on <b>baqir376.github.io/Ordexa_AIprod</b> · demo business <b>demo</b> · user <b>admin</b> · password <b>judge-demo-2026</b> · Team: Baqir Raza, Ali Reza, Murtaza Nawaz</div>
+</div></body></html>

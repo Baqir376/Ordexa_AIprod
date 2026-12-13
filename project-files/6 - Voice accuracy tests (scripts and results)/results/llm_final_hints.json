@@ -1,0 +1,3042 @@
+[
+ {
+  "id": "U01_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "AUGMENTIN 625MG TAB",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "ROVISTA 20MG",
+    "qty": 5,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 1,
+  "tokens": 1734
+ },
+ {
+  "id": "U01_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin 625MG TAB",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "ROVISTA 20MG",
+    "qty": 5,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 742
+ },
+ {
+  "id": "U01_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "AUGMENTIN 625MG TAB",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "ROVISTA 20MG",
+    "qty": 5,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 794
+ },
+ {
+  "id": "U02_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "FLAGYL 400MG TAB",
+    "qty": 20,
+    "unit": "unit"
+   },
+   {
+    "product": "MOTILIUM SUSP",
+    "qty": 3,
+    "unit": "unit"
+   }
+  ],
+  "ok": 2,
+  "tokens": 866
+ },
+ {
+  "id": "U02_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "FLAGYL 400MG TAB",
+    "qty": 20,
+    "unit": "tab"
+   },
+   {
+    "product": "MOTILIUM SUSP",
+    "qty": 3,
+    "unit": "botl"
+   }
+  ],
+  "ok": 2,
+  "tokens": 843
+ },
+ {
+  "id": "U02_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "PYTEX 20MG TAB",
+    "qty": 20,
+    "unit": "unit"
+   },
+   {
+    "product": "PARACAL D TAB",
+    "qty": 1,
+    "unit": "unit"
+   },
+   {
+    "product": "Bisleri Chewable Tablets",
+    "qty": 3,
+    "unit": "unit"
+   },
+   {
+    "product": "AMKAY 250MG INJ",
+    "qty": 1,
+    "unit": "unit"
+   }
+  ],
+  "ok": 0,
+  "tokens": 853
+ },
+ {
+  "id": "U03_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "DISPRIN TAB",
+    "qty": 50,
+    "unit": "dbbe"
+   },
+   {
+    "product": "KERATONE KINF",
+    "qty": 2,
+    "unit": "dbbe"
+   },
+   {
+    "product": "SURBEX Z",
+    "qty": 2,
+    "unit": "dbbe"
+   }
+  ],
+  "ok": 2,
+  "tokens": 899
+ },
+ {
+  "id": "U03_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "DISPRIN TAB",
+    "qty": 50,
+    "unit": "units"
+   },
+   {
+    "product": "KERATONE KINF",
+    "qty": 2,
+    "unit": "units"
+   },
+   {
+    "product": "SURBEX Z",
+    "qty": 2,
+    "unit": "units"
+   }
+  ],
+  "ok": 2,
+  "tokens": 920
+ },
+ {
+  "id": "U03_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "DISPRIN TAB",
+    "qty": 50,
+    "unit": "dabbe"
+   },
+   {
+    "product": "SURBEX Z",
+    "qty": 2,
+    "unit": "carton"
+   }
+  ],
+  "ok": 2,
+  "tokens": 648
+ },
+ {
+  "id": "U04_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "DOPAMINE 200MG",
+    "qty": 1,
+    "unit": "unit"
+   },
+   {
+    "product": "Xyquil DR 10/10mg Tablets",
+    "qty": 40,
+    "unit": "unit"
+   },
+   {
+    "product": "DIPROFOL INJ",
+    "qty": 10,
+    "unit": "unit"
+   },
+   {
+    "product": "OD-CEF 1G IV",
+    "qty": 1,
+    "unit": "unit"
+   }
+  ],
+  "ok": 0,
+  "tokens": 941
+ },
+ {
+  "id": "U04_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "DOPAMINE 200MG",
+    "qty": 1,
+    "unit": "unit"
+   },
+   {
+    "product": "ZAMOCLAV 1.2 INJ",
+    "qty": 1,
+    "unit": "unit"
+   },
+   {
+    "product": "CANULA 24 MASTER",
+    "qty": 1,
+    "unit": "unit"
+   },
+   {
+    "product": "DIPROFOL INJ",
+    "qty": 1,
+    "unit": "unit"
+   }
+  ],
+  "ok": 0,
+  "tokens": 876
+ },
+ {
+  "id": "U04_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "LILAC SYP",
+    "qty": 1,
+    "unit": "syp"
+   },
+   {
+    "product": "BON WAX WAXBIO",
+    "qty": 1,
+    "unit": "unit"
+   },
+   {
+    "product": "CALSID LIQ SYP",
+    "qty": 1,
+    "unit": "syp"
+   },
+   {
+    "product": "COREX D SYP 120ML",
+    "qty": 1,
+    "unit": "syp"
+   },
+   {
+    "product": "VILOC 200MG INF",
+    "qty": 7,
+    "unit": "inf"
+   }
+  ],
+  "ok": 0,
+  "tokens": 884
+ },
+ {
+  "id": "U05_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "VENTOLIN SYP",
+    "qty": 15,
+    "unit": "botl"
+   },
+   {
+    "product": "MUCAINE SYP",
+    "qty": 6,
+    "unit": "botl"
+   }
+  ],
+  "ok": 2,
+  "tokens": 698
+ },
+ {
+  "id": "U05_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "VENTOLIN SYP",
+    "qty": 15,
+    "unit": "botl"
+   },
+   {
+    "product": "BLUDOL SUSP",
+    "qty": 6,
+    "unit": "botl"
+   }
+  ],
+  "ok": 1,
+  "tokens": 1120
+ },
+ {
+  "id": "U05_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "VENTOLIN SOLUTION",
+    "qty": 15,
+    "unit": "botl"
+   },
+   {
+    "product": "SURGE GAUGES",
+    "qty": 1,
+    "unit": "unit"
+   },
+   {
+    "product": "BLUDOL DS SUSP",
+    "qty": 6,
+    "unit": "botl"
+   },
+   {
+    "product": "MIDAY-M SYP",
+    "qty": 5,
+    "unit": "botl"
+   }
+  ],
+  "ok": 1,
+  "tokens": 818
+ },
+ {
+  "id": "U06_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "out": [
+   {
+    "product": "KLARICID 500MG TAB",
+    "qty": 8,
+    "unit": "dabbe"
+   },
+   {
+    "product": "LEFLOX 500MG TAB",
+    "qty": 12,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 2,
+  "tokens": 713
+ },
+ {
+  "id": "U06_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "out": [
+   {
+    "product": "KLARICID 500MG TAB",
+    "qty": 8,
+    "unit": "dabbe"
+   },
+   {
+    "product": "LEFLOX 500MG TAB",
+    "qty": 12,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 2,
+  "tokens": 718
+ },
+ {
+  "id": "U06_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "out": [
+   {
+    "product": "KLARICID 250MG TAB",
+    "qty": 8,
+    "unit": "dabbe"
+   },
+   {
+    "product": "LEFLOX 250MG TAB",
+    "qty": 12,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 2,
+  "tokens": 768
+ },
+ {
+  "id": "U07_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "GLUCOPHAGE 500MG TAB",
+    "qty": 30,
+    "unit": "dabbe"
+   },
+   {
+    "product": "CONCOR 5MG TAB",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "MICRONEMA",
+    "qty": 5,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 2,
+  "tokens": 851
+ },
+ {
+  "id": "U07_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "GLUCOPHAGE 500MG TAB",
+    "qty": 30,
+    "unit": "box"
+   },
+   {
+    "product": "CONCOR 5MG TAB",
+    "qty": 10,
+    "unit": "box"
+   }
+  ],
+  "ok": 2,
+  "tokens": 680
+ },
+ {
+  "id": "U07_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "KESTINE 20MG TAB 14,S",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "PARACAL D TAB",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "MICRONEMA",
+    "qty": 10,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 1041
+ },
+ {
+  "id": "U08_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "LOPRIN 75MG TAB",
+    "qty": 7,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 1,
+  "tokens": 736
+ },
+ {
+  "id": "U08_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "LOPRIN 75MG TAB",
+    "qty": 7,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 1,
+  "tokens": 712
+ },
+ {
+  "id": "U08_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "LOPRIN 75MG TAB",
+    "qty": 10,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 876
+ },
+ {
+  "id": "U09_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Novidat 200mg Tablets",
+    "qty": 2,
+    "unit": "dbbe"
+   },
+   {
+    "product": "POLYFAX E/OINT",
+    "qty": 4,
+    "unit": "tyubing"
+   }
+  ],
+  "ok": 2,
+  "tokens": 671
+ },
+ {
+  "id": "U09_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Novidat 200mg Tablets",
+    "qty": 2,
+    "unit": "dbbe"
+   },
+   {
+    "product": "POLYFAX SKIN OINT",
+    "qty": 4,
+    "unit": "dbbe"
+   }
+  ],
+  "ok": 2,
+  "tokens": 739
+ },
+ {
+  "id": "U09_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Novidat 200mg Injection",
+    "qty": 25,
+    "unit": "injection"
+   },
+   {
+    "product": "N/G 10 TUBE",
+    "qty": 2,
+    "unit": "tube"
+   },
+   {
+    "product": "POLYFAX E/OINT",
+    "qty": 1,
+    "unit": "ointment"
+   }
+  ],
+  "ok": 0,
+  "tokens": 800
+ },
+ {
+  "id": "U10_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "GAVISCON LIQD",
+    "qty": 1,
+    "unit": "bottle"
+   },
+   {
+    "product": "NEWDAY 5/160MG TAB",
+    "qty": 1,
+    "unit": "bottle"
+   },
+   {
+    "product": "BRUFEN DS SYP",
+    "qty": 1,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 0,
+  "tokens": 989
+ },
+ {
+  "id": "U10_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "GAVISCON LIQD",
+    "qty": 9,
+    "unit": "bottle"
+   },
+   {
+    "product": "BRUFEN DS SYP",
+    "qty": 7,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 2,
+  "tokens": 892
+ },
+ {
+  "id": "U10_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "BRUFEN DS SYP",
+    "qty": 10,
+    "unit": "bottle"
+   },
+   {
+    "product": "OPTILENE 1 HR 40MM",
+    "qty": 10,
+    "unit": "bottle"
+   },
+   {
+    "product": "PSTRA CAP 40MG",
+    "qty": 10,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 0,
+  "tokens": 1024
+ },
+ {
+  "id": "U11_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "out": [
+   {
+    "product": "RAXIL CR 12.5MG TAB",
+    "qty": 100,
+    "unit": "tablet"
+   },
+   {
+    "product": "LIPIGET 10MG TAB",
+    "qty": 10,
+    "unit": "pack"
+   }
+  ],
+  "ok": 0,
+  "tokens": 674
+ },
+ {
+  "id": "U11_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "out": [
+   {
+    "product": "RAXIL CR 12.5MG TAB",
+    "qty": 20,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 776
+ },
+ {
+  "id": "U11_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "out": [
+   {
+    "product": "RIGIX ORAL DROP",
+    "qty": 9,
+    "unit": "unit"
+   },
+   {
+    "product": "LIPIGET 10MG TAB",
+    "qty": 1,
+    "unit": "unit"
+   },
+   {
+    "product": "BLUDOL 200MGTAB",
+    "qty": 1,
+    "unit": "unit"
+   }
+  ],
+  "ok": 0,
+  "tokens": 1011
+ },
+ {
+  "id": "U12_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "Cefspan 400mg Cap",
+    "qty": 6,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 1,
+  "tokens": 472
+ },
+ {
+  "id": "U12_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "Cefspan 400mg Cap",
+    "qty": 6,
+    "unit": "dbbe"
+   },
+   {
+    "product": "Gladin E2 gel",
+    "qty": 1,
+    "unit": "unit"
+   }
+  ],
+  "ok": 1,
+  "tokens": 605
+ },
+ {
+  "id": "U12_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "Gladin E2 gel",
+    "qty": 164,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 468
+ },
+ {
+  "id": "U13_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "AMOXIL 500MG CAP 100*s",
+    "qty": 3,
+    "unit": "boxes"
+   },
+   {
+    "product": "Dicloran Gel (30g)",
+    "qty": 10,
+    "unit": "pcs"
+   }
+  ],
+  "ok": 2,
+  "tokens": 724
+ },
+ {
+  "id": "U13_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "AMOXIL 500MG CAP 100*s",
+    "qty": 3,
+    "unit": "dabbe"
+   },
+   {
+    "product": "KLEEN ENEMA",
+    "qty": 10,
+    "unit": "pes"
+   }
+  ],
+  "ok": 1,
+  "tokens": 803
+ },
+ {
+  "id": "U13_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "AMOXIL 500MG CAP",
+    "qty": 3,
+    "unit": "dbbe"
+   },
+   {
+    "product": "Dicloran Gel (30g)",
+    "qty": 1,
+    "unit": "piece"
+   }
+  ],
+  "ok": 1,
+  "tokens": 799
+ },
+ {
+  "id": "U14_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "VOREN 50MG TAB",
+    "qty": 15,
+    "unit": "box"
+   },
+   {
+    "product": "MOTILIUM SUSP",
+    "qty": 4,
+    "unit": "box"
+   }
+  ],
+  "ok": 2,
+  "tokens": 569
+ },
+ {
+  "id": "U14_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "VOREN 50MG TAB",
+    "qty": 15,
+    "unit": "box"
+   },
+   {
+    "product": "MOTILIUM SUSP",
+    "qty": 4,
+    "unit": "box"
+   }
+  ],
+  "ok": 2,
+  "tokens": 766
+ },
+ {
+  "id": "U14_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "VOREN 50MG TAB",
+    "qty": 15,
+    "unit": "bte"
+   },
+   {
+    "product": "MOTILIUM TAB",
+    "qty": 4,
+    "unit": "bte"
+   }
+  ],
+  "ok": 2,
+  "tokens": 710
+ },
+ {
+  "id": "R01_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "AUGMENTIN 625MG TAB",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "NEXUM 20MG CAP",
+    "qty": 5,
+    "unit": "box"
+   }
+  ],
+  "ok": 2,
+  "tokens": 759
+ },
+ {
+  "id": "R01_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "AUGMENTIN 625MG TAB",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "NEXUM 20MG CAP",
+    "qty": 5,
+    "unit": "box"
+   },
+   {
+    "product": "DAPLOZ 10MG TAB",
+    "qty": 1,
+    "unit": "bag"
+   }
+  ],
+  "ok": 2,
+  "tokens": 819
+ },
+ {
+  "id": "R01_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "AUGMENTIN 625MG TAB",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "NEXUM 20MG CAP",
+    "qty": 5,
+    "unit": "box"
+   },
+   {
+    "product": "GLADIN E2 GEL",
+    "qty": 5,
+    "unit": "box"
+   }
+  ],
+  "ok": 2,
+  "tokens": 944
+ },
+ {
+  "id": "R02_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "FLAGYL 400MG TAB",
+    "qty": 20,
+    "unit": "tab"
+   },
+   {
+    "product": "MOTILIUM SUSP",
+    "qty": 3,
+    "unit": "botl"
+   }
+  ],
+  "ok": 2,
+  "tokens": 682
+ },
+ {
+  "id": "R02_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "FLAGYL 400MG TAB",
+    "qty": 20,
+    "unit": "tab"
+   },
+   {
+    "product": "MOTILIUM SUSP",
+    "qty": 3,
+    "unit": "botl"
+   }
+  ],
+  "ok": 2,
+  "tokens": 655
+ },
+ {
+  "id": "R02_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "FLAGYL 400MG TAB",
+    "qty": 20,
+    "unit": "tab"
+   },
+   {
+    "product": "MOTILIUM SUSP",
+    "qty": 3,
+    "unit": "botl"
+   }
+  ],
+  "ok": 2,
+  "tokens": 655
+ },
+ {
+  "id": "R03_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "out": [
+   {
+    "product": "KERATONE KINF",
+    "qty": 12,
+    "unit": "units"
+   },
+   {
+    "product": "DISPRIN TAB",
+    "qty": 12,
+    "unit": "units"
+   },
+   {
+    "product": "VELOSEF 500MG CAP",
+    "qty": 8,
+    "unit": "boks"
+   }
+  ],
+  "ok": 2,
+  "tokens": 760
+ },
+ {
+  "id": "R03_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "out": [
+   {
+    "product": "DISPRIN TAB",
+    "qty": 12,
+    "unit": "pcs"
+   },
+   {
+    "product": "VELOSEF 500MG CAP",
+    "qty": 8,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 808
+ },
+ {
+  "id": "R03_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "out": [
+   {
+    "product": "DISPRIN TAB",
+    "qty": 12,
+    "unit": "carton"
+   },
+   {
+    "product": "VELOSEF 500MG CAP",
+    "qty": 1,
+    "unit": "box"
+   },
+   {
+    "product": "SINEMET TAB",
+    "qty": 1,
+    "unit": "unit"
+   }
+  ],
+  "ok": 1,
+  "tokens": 1086
+ },
+ {
+  "id": "R04_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "VENTOLIN SYP",
+    "qty": 6,
+    "unit": "bottle"
+   },
+   {
+    "product": "GAVISCON LIQD",
+    "qty": 2,
+    "unit": "bottle"
+   },
+   {
+    "product": "10% UNISOL 1000ML",
+    "qty": 4,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 2,
+  "tokens": 910
+ },
+ {
+  "id": "R04_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "VENTOLIN SYP",
+    "qty": 6,
+    "unit": "bottle"
+   },
+   {
+    "product": "MUCAINE SYP",
+    "qty": 4,
+    "unit": "bottle"
+   },
+   {
+    "product": "GAVISCON LIQD",
+    "qty": 1,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 2,
+  "tokens": 643
+ },
+ {
+  "id": "R04_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "VENTOLIN SOLUTION",
+    "qty": 6,
+    "unit": "bottle"
+   },
+   {
+    "product": "NOVOSYN 1 HR 40MM 90CM",
+    "qty": 4,
+    "unit": "bottle"
+   },
+   {
+    "product": "GAVISCON LIQD",
+    "qty": 2,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 2,
+  "tokens": 900
+ },
+ {
+  "id": "R05_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "out": [
+   {
+    "product": "KLARICID 500MG TAB",
+    "qty": 1,
+    "unit": "box"
+   },
+   {
+    "product": "LEFLOX 500MG TAB",
+    "qty": 15,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 734
+ },
+ {
+  "id": "R05_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "out": [
+   {
+    "product": "KLARICID 500MG TAB",
+    "qty": 3,
+    "unit": "dabbe"
+   },
+   {
+    "product": "LEFLOX 250MG TAB",
+    "qty": 50,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 726
+ },
+ {
+  "id": "R05_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "out": [
+   {
+    "product": "KLARICID 500MG TAB",
+    "qty": 10,
+    "unit": "TAB"
+   },
+   {
+    "product": "LASIX 40MG TAB",
+    "qty": 10,
+    "unit": "TAB"
+   }
+  ],
+  "ok": 0,
+  "tokens": 880
+ },
+ {
+  "id": "R06_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "GLUCOPHAGE 500MG TAB",
+    "qty": 30,
+    "unit": "box"
+   },
+   {
+    "product": "CONCOR 5MG TAB",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "LOPRIN 75MG TAB",
+    "qty": 7,
+    "unit": "box"
+   }
+  ],
+  "ok": 3,
+  "tokens": 638
+ },
+ {
+  "id": "R06_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "GLUCOPHAGE 500MG TAB",
+    "qty": 30,
+    "unit": "box"
+   },
+   {
+    "product": "CONCOR 5MG TAB",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "LOPRIN 75MG TAB",
+    "qty": 7,
+    "unit": "box"
+   }
+  ],
+  "ok": 3,
+  "tokens": 670
+ },
+ {
+  "id": "R06_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "GLUCOPHAGE 500MG TAB",
+    "qty": 30,
+    "unit": "box"
+   },
+   {
+    "product": "CONCOR 5MG TAB",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "LOPRIN 75MG TAB",
+    "qty": 7,
+    "unit": "box"
+   }
+  ],
+  "ok": 3,
+  "tokens": 669
+ },
+ {
+  "id": "R07_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "AUGMENTIN 625MG TAB",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "RISEK 20MG CAP",
+    "qty": 5,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 2,
+  "tokens": 922
+ },
+ {
+  "id": "R07_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "AUGMENTIN 625MG TAB",
+    "qty": 2,
+    "unit": "TAB"
+   },
+   {
+    "product": "RISEK 20MG CAP",
+    "qty": 5,
+    "unit": "CAP"
+   }
+  ],
+  "ok": 1,
+  "tokens": 702
+ },
+ {
+  "id": "R07_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "L P NEEDEL SPINE 23G",
+    "qty": 1,
+    "unit": "box"
+   },
+   {
+    "product": "ROTEC 75MG TAB",
+    "qty": 5,
+    "unit": "box"
+   }
+  ],
+  "ok": 0,
+  "tokens": 637
+ },
+ {
+  "id": "R08_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "FLAGYL 400MG TAB",
+    "qty": 20,
+    "unit": "packet"
+   },
+   {
+    "product": "MOTILIUM SUSP",
+    "qty": 3,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 2,
+  "tokens": 662
+ },
+ {
+  "id": "R08_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "FLAGYL 400MG TAB",
+    "qty": 20,
+    "unit": "unit"
+   },
+   {
+    "product": "MOTILIUM SUSP",
+    "qty": 3,
+    "unit": "unit"
+   }
+  ],
+  "ok": 2,
+  "tokens": 639
+ },
+ {
+  "id": "R08_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [],
+  "ok": 0,
+  "tokens": 422
+ },
+ {
+  "id": "R09_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Novidat 250mg Tablets",
+    "qty": 2,
+    "unit": "boxes"
+   },
+   {
+    "product": "POLYFAX E/OINT",
+    "qty": 4,
+    "unit": "tubes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 658
+ },
+ {
+  "id": "R09_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Novidat 250mg Tablets",
+    "qty": 2,
+    "unit": "boxes"
+   },
+   {
+    "product": "POLYFAX E/OINT",
+    "qty": 4,
+    "unit": "tubes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 669
+ },
+ {
+  "id": "R09_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "MUCOLATOR",
+    "qty": 2,
+    "unit": "box"
+   },
+   {
+    "product": "ZIVY SYP IVYLEAF",
+    "qty": 4,
+    "unit": "unit"
+   }
+  ],
+  "ok": 0,
+  "tokens": 853
+ },
+ {
+  "id": "R10_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "SURBEX  Z",
+    "qty": 50,
+    "unit": "dibbe"
+   },
+   {
+    "product": "BRUFEN DS SYP",
+    "qty": 7,
+    "unit": "botl"
+   }
+  ],
+  "ok": 2,
+  "tokens": 744
+ },
+ {
+  "id": "R10_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "SURBEX Z",
+    "qty": 50,
+    "unit": "dabbe"
+   },
+   {
+    "product": "BRUFEN DS SYP",
+    "qty": 7,
+    "unit": "botl"
+   }
+  ],
+  "ok": 2,
+  "tokens": 702
+ },
+ {
+  "id": "R10_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "SURBEX Z",
+    "qty": 50,
+    "unit": "dabbe"
+   },
+   {
+    "product": "BRUFEN DS SYP",
+    "qty": 1,
+    "unit": "tab"
+   },
+   {
+    "product": "SEROFER TAB",
+    "qty": 1,
+    "unit": "tab"
+   }
+  ],
+  "ok": 1,
+  "tokens": 914
+ },
+ {
+  "id": "E01_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "AUGMENTIN 625MG TAB",
+    "qty": 10,
+    "unit": "boxes"
+   },
+   {
+    "product": "RISEK 20MG CAP",
+    "qty": 5,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 599
+ },
+ {
+  "id": "E01_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "AUGMENTIN 625MG TAB",
+    "qty": 10,
+    "unit": "boxes"
+   },
+   {
+    "product": "RISEK 20MG CAP",
+    "qty": 5,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 564
+ },
+ {
+  "id": "E01_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "AUGMENTIN 625MG TAB",
+    "qty": 10,
+    "unit": "boxes"
+   },
+   {
+    "product": "RISEK 20MG CAP",
+    "qty": 5,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 564
+ },
+ {
+  "id": "E02_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "FLAGYL 400MG TAB",
+    "qty": 20,
+    "unit": "strips"
+   },
+   {
+    "product": "MOTILIUM SUSP",
+    "qty": 3,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 2,
+  "tokens": 560
+ },
+ {
+  "id": "E02_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "FLAGYL 400MG TAB",
+    "qty": 20,
+    "unit": "strips"
+   },
+   {
+    "product": "MOTILIUM SUSP",
+    "qty": 3,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 2,
+  "tokens": 560
+ },
+ {
+  "id": "E02_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "RAXIL CR 12.5MG TAB",
+    "qty": 20,
+    "unit": "strips"
+   },
+   {
+    "product": "MIXEL 100ML SYP",
+    "qty": 3,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 0,
+  "tokens": 969
+ },
+ {
+  "id": "E03_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "DISPRIN TAB",
+    "qty": 50,
+    "unit": "box"
+   },
+   {
+    "product": "SURBEX Z",
+    "qty": 2,
+    "unit": "carton"
+   }
+  ],
+  "ok": 2,
+  "tokens": 616
+ },
+ {
+  "id": "E03_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "DISPRIN TAB",
+    "qty": 50,
+    "unit": "boxes"
+   },
+   {
+    "product": "SURBEX Z",
+    "qty": 2,
+    "unit": "cartons"
+   }
+  ],
+  "ok": 2,
+  "tokens": 774
+ },
+ {
+  "id": "E03_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "DISPRIN TAB",
+    "qty": 950,
+    "unit": "boxes"
+   },
+   {
+    "product": "cefurox 250mg tab",
+    "qty": 2,
+    "unit": "cartons"
+   },
+   {
+    "product": "GAVISCON LIQD",
+    "qty": 7,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 0,
+  "tokens": 923
+ },
+ {
+  "id": "E04_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "NEXUM 40MG CAP",
+    "qty": 1,
+    "unit": "box"
+   },
+   {
+    "product": "VELOSEF 500MG CAP",
+    "qty": 4,
+    "unit": "box"
+   }
+  ],
+  "ok": 2,
+  "tokens": 580
+ },
+ {
+  "id": "E04_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "NEXUM 40MG CAP",
+    "qty": 1,
+    "unit": "box"
+   },
+   {
+    "product": "VELOSEF 500MG CAP",
+    "qty": 4,
+    "unit": "box"
+   }
+  ],
+  "ok": 2,
+  "tokens": 652
+ },
+ {
+  "id": "E04_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "NEXUM 40MG CAP",
+    "qty": 1,
+    "unit": "box"
+   },
+   {
+    "product": "VISCOGEL",
+    "qty": 4,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 649
+ },
+ {
+  "id": "E05_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "VENTOLIN SYP",
+    "qty": 15,
+    "unit": "bottles"
+   },
+   {
+    "product": "MUCAINE SYP",
+    "qty": 6,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 2,
+  "tokens": 507
+ },
+ {
+  "id": "E05_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "VENTOLIN SYP",
+    "qty": 15,
+    "unit": "bottles"
+   },
+   {
+    "product": "MUCAINE SYP",
+    "qty": 6,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 2,
+  "tokens": 515
+ },
+ {
+  "id": "E05_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "VENTOLIN SOLUTION",
+    "qty": 15,
+    "unit": "bottles"
+   },
+   {
+    "product": "NS 9% 100 ML neutro",
+    "qty": 6,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 1,
+  "tokens": 692
+ },
+ {
+  "id": "E06_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "out": [
+   {
+    "product": "KLARICID 500MG TAB",
+    "qty": 8,
+    "unit": "boxes"
+   },
+   {
+    "product": "LEFLOX 500MG TAB",
+    "qty": 512,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 1,
+  "tokens": 711
+ },
+ {
+  "id": "E06_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "out": [
+   {
+    "product": "KLARICID 500MG TAB",
+    "qty": 8,
+    "unit": "boxes"
+   },
+   {
+    "product": "LEFLOX 500MG TAB",
+    "qty": 512,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 1,
+  "tokens": 733
+ },
+ {
+  "id": "E06_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "out": [
+   {
+    "product": "KLARICID 250MG TAB",
+    "qty": 8,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 1,
+  "tokens": 571
+ },
+ {
+  "id": "E07_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "GLUCOPHAGE 500MG TAB",
+    "qty": 30,
+    "unit": "boxes"
+   },
+   {
+    "product": "CONCOR 5MG TAB",
+    "qty": 10,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 567
+ },
+ {
+  "id": "E07_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "GLUCOPHAGE 500MG TAB",
+    "qty": 30,
+    "unit": "boxes"
+   },
+   {
+    "product": "CONCOR 2.5MG TAB",
+    "qty": 10,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 560
+ },
+ {
+  "id": "E07_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "CONZYME 10MG TAB",
+    "qty": 10,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 0,
+  "tokens": 468
+ },
+ {
+  "id": "E08_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "LOPRIN 75MG TAB",
+    "qty": 7,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 1,
+  "tokens": 448
+ },
+ {
+  "id": "E08_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "LOPRIN 75MG TAB",
+    "qty": 7,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 1,
+  "tokens": 448
+ },
+ {
+  "id": "E08_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "LOPRIN 75MG TAB",
+    "qty": 7,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 1,
+  "tokens": 448
+ },
+ {
+  "id": "E09_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "GAVISCON LIQD",
+    "qty": 9,
+    "unit": "bottles"
+   },
+   {
+    "product": "BRONKEEZ 10MG TAB",
+    "qty": 7,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 1,
+  "tokens": 608
+ },
+ {
+  "id": "E09_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "GAVISCON LIQD",
+    "qty": 9,
+    "unit": "bottles"
+   },
+   {
+    "product": "BRUFEN DS SYP",
+    "qty": 7,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 2,
+  "tokens": 495
+ },
+ {
+  "id": "E09_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "GAVISCON LIQD",
+    "qty": 9,
+    "unit": "bottles"
+   },
+   {
+    "product": "GYPSONA PLASTER OF 10CM 4\"",
+    "qty": 7,
+    "unit": "bottles"
+   },
+   {
+    "product": "soda bicarb",
+    "qty": 7,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 1,
+  "tokens": 1045
+ },
+ {
+  "id": "E10_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "out": [
+   {
+    "product": "RIGIX TAB",
+    "qty": 100,
+    "unit": "strips"
+   },
+   {
+    "product": "LIPIGET 10MG TAB",
+    "qty": 20,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 610
+ },
+ {
+  "id": "E10_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "out": [
+   {
+    "product": "RIGIX TAB",
+    "qty": 100,
+    "unit": "strips"
+   },
+   {
+    "product": "LIPIGET 10MG TAB",
+    "qty": 20,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 608
+ },
+ {
+  "id": "E10_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "out": [
+   {
+    "product": "RIGIX ORAL DROP",
+    "qty": 100,
+    "unit": "strips"
+   },
+   {
+    "product": "LIPIGET 10MG TAB",
+    "qty": 20,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 600
+ }
+]

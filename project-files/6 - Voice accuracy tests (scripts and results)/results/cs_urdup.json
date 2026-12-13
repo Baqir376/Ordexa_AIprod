@@ -1,0 +1,1700 @@
+[
+ {
+  "id": "CS_SPEAKER_002_ROADSIDE_INTERVIEW_0038",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_002",
+  "file": "real\\clips\\CS_SPEAKER_002_ROADSIDE_INTERVIEW_0038.ogg",
+  "ref": "اور ہمیں finally جگہ بھی مل گئی ہے۔ تو thank God اور اب ہم اس کو کھائیں گے اور پھر میں آپ کو باقی کی video دکھاتی ہوں۔",
+  "dur": 6.0,
+  "text": "aur hamen fainali jagah bhi mil gi hai to thaink god aur ab ham so khaenge aur fir main apako baki ki yuni dikhati hun",
+  "language": "Hindi",
+  "avg_logprob": -0.152,
+  "no_speech": 0.006,
+  "passes": [
+   {
+    "text": "और हमें फाइनली जगह भी मिल गई है तो थैंक गॉड और अब हम सो खाएंगे और फिर मैं आपको बाकी की यूनी दिखाती हूँ",
+    "language": "Hindi",
+    "avg_logprob": -0.152,
+    "no_speech": 0.006
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_004_ROADSIDE_INTERVIEW_0062",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_004",
+  "file": "real\\clips\\CS_SPEAKER_004_ROADSIDE_INTERVIEW_0062.ogg",
+  "ref": "نہیں بس بچے آتے ہیں اور وہ perform کرتے ہیں ڈرامہ کے لیے اور ڈیبیٹس اور سپورٹس وغیرہ کے لیے۔",
+  "dur": 5.0,
+  "text": "بچے آتے ہیں وہ پرفارم کرتے ہیں گراما کے لئے اور ڈیبیٹس اور سپورٹس وغیرہ کے لئے",
+  "language": "Urdu",
+  "avg_logprob": -0.221,
+  "no_speech": 0.062,
+  "passes": [
+   {
+    "text": "بچے آتے ہیں وہ پرفارم کرتے ہیں گراما کے لئے اور ڈیبیٹس اور سپورٹس وغیرہ کے لئے",
+    "language": "Urdu",
+    "avg_logprob": -0.221,
+    "no_speech": 0.062
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_006_ROADSIDE_INTERVIEW_0136",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_006",
+  "file": "real\\clips\\CS_SPEAKER_006_ROADSIDE_INTERVIEW_0136.ogg",
+  "ref": "یار لڑکیاں BSSC میں آ سکتی ہیں، ہم JCC کیوں نہیں جا سکتے؟",
+  "dur": 3.0,
+  "text": "ya lrke ham bcc men a sakate hain, ham gcc ke nijas rahe hain।",
+  "language": "Hindi",
+  "avg_logprob": -0.263,
+  "no_speech": 0.041,
+  "passes": [
+   {
+    "text": "या लड़के हम BCC में आ सकते हैं, हम GCC के निजास रहे हैं।",
+    "language": "Hindi",
+    "avg_logprob": -0.263,
+    "no_speech": 0.041
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_008_ROADSIDE_INTERVIEW_0173",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_008",
+  "file": "real\\clips\\CS_SPEAKER_008_ROADSIDE_INTERVIEW_0173.ogg",
+  "ref": "ناسٹ نے تو first of all تھوڑی سی گالیاں سکھا دی ہیں تھوڑی سی پنجابی گالیاں because میں کراچی کی ہوں۔",
+  "dur": 6.0,
+  "text": "nast ne to farst af al thori si galiyan se galiyen thori si punjabi galiyan vikas men kaharachi ki ho",
+  "language": "Hindi",
+  "avg_logprob": -0.216,
+  "no_speech": 0.024,
+  "passes": [
+   {
+    "text": "नस्ट ने तो फर्स्ट अफ अल थोड़ी सी गालियां से गालियें थोड़ी सी पुंजाबी गालियां विकस में कहराची की हो",
+    "language": "Hindi",
+    "avg_logprob": -0.216,
+    "no_speech": 0.024
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_010_ROADSIDE_INTERVIEW_0288",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_010",
+  "file": "real\\clips\\CS_SPEAKER_010_ROADSIDE_INTERVIEW_0288.ogg",
+  "ref": "نبض چلنی چاہیے۔ Okay. جو اچھی لگے نا وہ مل جائے۔ بس مل جائے کوئی بھی۔ یہ engineering کالج میں پڑھے ہیں، ہم mechanical کے student ہیں۔ نبض چلنی چاہیے بس۔",
+  "dur": 8.0,
+  "text": "nubs chalani jaie। oke। jo achchhi lage n vo mil jae। bas mil jae koi bhi pas। ye engineering college men fre hai। ham mechanical ke student hai। nubs chalani jaie bas।",
+  "language": "Hindi",
+  "avg_logprob": -0.23,
+  "no_speech": 0.04,
+  "passes": [
+   {
+    "text": "NUBS चलनी जाइए। ओके। जो अच्छी लगे न वो मिल जाए। बस मिल जाए कोई भी पास। ये Engineering College में फ़ड़े है। हम Mechanical के Student है। NUBS चलनी जाइए बस।",
+    "language": "Hindi",
+    "avg_logprob": -0.23,
+    "no_speech": 0.04
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_012_ROADSIDE_INTERVIEW_0324",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_012",
+  "file": "real\\clips\\CS_SPEAKER_012_ROADSIDE_INTERVIEW_0324.ogg",
+  "ref": "اچھا اس سے سب سے بڑی جو ہے نا ایک ثبوت دوں گا اس کی وجہ میں single ہوں۔ ٹھیک ہے؟ اسی لیے پیاری کوئی نہیں ہے۔ اگر پیاری ہوتی تو میں آج double ہوتا۔",
+  "dur": 8.0,
+  "text": "اچھا اس سے سب سے بڑی جوہنا سبور دوں گا اس کی وجہ میں سنگل ہوں ٹھیک ہے ایسی لئے پیاری کوئی نہیں اگر پیاری تو میں آج ڈبل ہوتا",
+  "language": "Urdu",
+  "avg_logprob": -0.213,
+  "no_speech": 0.025,
+  "passes": [
+   {
+    "text": "اچھا اس سے سب سے بڑی جوہنا سبور دوں گا اس کی وجہ میں سنگل ہوں ٹھیک ہے ایسی لئے پیاری کوئی نہیں اگر پیاری تو میں آج ڈبل ہوتا",
+    "language": "Urdu",
+    "avg_logprob": -0.213,
+    "no_speech": 0.025
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_014_ROADSIDE_INTERVIEW_0400",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_014",
+  "file": "real\\clips\\CS_SPEAKER_014_ROADSIDE_INTERVIEW_0400.ogg",
+  "ref": "super power ہوگی، سامنے سے جو گزر رہا ہے نا بندہ، میں یہ دیکھوں گا کہ",
+  "dur": 3.52,
+  "text": "سپر پار ہوگی سامنے سے جو گزر رہا ہے بندہ میں یہ دیکھوں گا کہ",
+  "language": "Urdu",
+  "avg_logprob": -0.24,
+  "no_speech": 0.044,
+  "passes": [
+   {
+    "text": "سپر پار ہوگی سامنے سے جو گزر رہا ہے بندہ میں یہ دیکھوں گا کہ",
+    "language": "Urdu",
+    "avg_logprob": -0.24,
+    "no_speech": 0.044
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_002_ROADSIDE_INTERVIEW_0021",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_002",
+  "file": "real\\clips\\CS_SPEAKER_002_ROADSIDE_INTERVIEW_0021.ogg",
+  "ref": "تو یہ اس کے بالکل سامنے جو آپ کو ایک بلڈنگ ٹائپ نظر آ رہی ہے، وہ ہے Concordia One۔",
+  "dur": 4.08,
+  "text": "to isake bilding taip najar a rahi hai vo hai concordia 1.",
+  "language": "Hindi",
+  "avg_logprob": -0.15,
+  "no_speech": 0.009,
+  "passes": [
+   {
+    "text": "तो इसके बिल्डिंग टाइप नजर आ रही है वो है Concordia 1.",
+    "language": "Hindi",
+    "avg_logprob": -0.15,
+    "no_speech": 0.009
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_004_ROADSIDE_INTERVIEW_0063",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_004",
+  "file": "real\\clips\\CS_SPEAKER_004_ROADSIDE_INTERVIEW_0063.ogg",
+  "ref": "Thanks for waking me up so early, یار. So, uh, what's this event that you've invited me for?",
+  "dur": 5.0,
+  "text": "Thanks for waking me up so early. So what's this event that you've invited me for?",
+  "language": "English",
+  "avg_logprob": -0.259,
+  "no_speech": 0.022,
+  "passes": [
+   {
+    "text": "Thanks for waking me up so early. So what's this event that you've invited me for?",
+    "language": "English",
+    "avg_logprob": -0.259,
+    "no_speech": 0.022
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_006_ROADSIDE_INTERVIEW_0144",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_006",
+  "file": "real\\clips\\CS_SPEAKER_006_ROADSIDE_INTERVIEW_0144.ogg",
+  "ref": "So مطلب یہ ہے کہ uet کی عوام بہت زیادہ ترسی ہوئی ہے",
+  "dur": 3.2,
+  "text": "so, matalab yah hi ki yuiti ke avam bahut zyada tarasi bhi hain.",
+  "language": "Hindi",
+  "avg_logprob": -0.289,
+  "no_speech": 0.032,
+  "passes": [
+   {
+    "text": "So, मतलब यह ही कि यूइटी के आवाम बहुत ज़्यादा तरसी भी हैं.",
+    "language": "Hindi",
+    "avg_logprob": -0.289,
+    "no_speech": 0.032
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_008_ROADSIDE_INTERVIEW_0233",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_008",
+  "file": "real\\clips\\CS_SPEAKER_008_ROADSIDE_INTERVIEW_0233.ogg",
+  "ref": "vacuum ختم کر دوں گا میں لڑکیوں کا gap",
+  "dur": 2.1,
+  "text": "vaikyum khatm kar dunga main. lrikyum ka gaipp.",
+  "language": "Hindi",
+  "avg_logprob": -0.224,
+  "no_speech": 0.048,
+  "passes": [
+   {
+    "text": "वैक्यूम खत्म कर दूंगा मैं. लड़ीक्यूम का गैप्प.",
+    "language": "Hindi",
+    "avg_logprob": -0.224,
+    "no_speech": 0.048
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_010_ROADSIDE_INTERVIEW_0242",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_010",
+  "file": "real\\clips\\CS_SPEAKER_010_ROADSIDE_INTERVIEW_0242.ogg",
+  "ref": "arrange. why because love marriage میں بہت سی لڑائیاں ہوتی ہیں لیکن arrange marriage successful رہتی ہے.",
+  "dur": 5.2,
+  "text": "arenjz vaitt lov merej men bahut si lrai hoti hai lekin arenjz merej siksespul rahati hai।",
+  "language": "Hindi",
+  "avg_logprob": -0.088,
+  "no_speech": 0.029,
+  "passes": [
+   {
+    "text": "अरेंज्ज़ वाइट्ट लोव मेरेज में बहुत सी लड़ाई होती है लेकिन अरेंज्ज़ मेरेज सिक्सेस्पुल रहती है।",
+    "language": "Hindi",
+    "avg_logprob": -0.088,
+    "no_speech": 0.029
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_012_ROADSIDE_INTERVIEW_0313",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_012",
+  "file": "real\\clips\\CS_SPEAKER_012_ROADSIDE_INTERVIEW_0313.ogg",
+  "ref": "love کے لیے وہ کونسی جگہ ہے ہمیں بتائیں کوئی",
+  "dur": 2.64,
+  "text": "love gully, kon si jagah men bataen, koi nam men?",
+  "language": "Hindi",
+  "avg_logprob": -0.255,
+  "no_speech": 0.011,
+  "passes": [
+   {
+    "text": "Love Gully, कोण सी जगह में बताएं, कोई नाम में?",
+    "language": "Hindi",
+    "avg_logprob": -0.255,
+    "no_speech": 0.011
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_014_ROADSIDE_INTERVIEW_0395",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_014",
+  "file": "real\\clips\\CS_SPEAKER_014_ROADSIDE_INTERVIEW_0395.ogg",
+  "ref": "وہ تو NCA نہیں، NCA نہیں BNU ہے یہ۔ BNU میں میں نے recording start کی ہے آج۔ start کی ہے۔ اچھا ہے scene۔ لوگ مزے کے ہیں یہاں پہ۔",
+  "dur": 6.0,
+  "text": "to benyu men mainne rikording start kiya, start kiya, chahati hai, sin log mze ke hain yavabe.",
+  "language": "Hindi",
+  "avg_logprob": -0.097,
+  "no_speech": 0.046,
+  "passes": [
+   {
+    "text": "तो बेन्यू में मैंने रिकॉर्डिंग स्टार्ट कीया, स्टार्ट कीया, चाहती है, सीन लोग मज़े के हैं यावबे.",
+    "language": "Hindi",
+    "avg_logprob": -0.097,
+    "no_speech": 0.046
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_002_ROADSIDE_INTERVIEW_0025",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_002",
+  "file": "real\\clips\\CS_SPEAKER_002_ROADSIDE_INTERVIEW_0025.ogg",
+  "ref": "اور یہ under construction بھی نہیں ہے۔ so let's see کہ یہ کیسا ہوتا ہے۔ میں بھی first time جا رہی ہوں۔",
+  "dur": 4.51,
+  "text": "aur ye andar kyonki andar prashn bhi nahin hai। to ap dekh dekhate hain ki ye kaisa hota hai। main bhi pahale ja rahi hun।",
+  "language": "Hindi",
+  "avg_logprob": -0.406,
+  "no_speech": 0.04,
+  "passes": [
+   {
+    "text": "और ये अंदर क्योंकि अंदर प्रश्न भी नहीं है। तो आप देख देखते हैं कि ये कैसा होता है। मैं भी पहले जा रही हूँ।",
+    "language": "Hindi",
+    "avg_logprob": -0.406,
+    "no_speech": 0.04
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_004_ROADSIDE_INTERVIEW_0083",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_004",
+  "file": "real\\clips\\CS_SPEAKER_004_ROADSIDE_INTERVIEW_0083.ogg",
+  "ref": "filmmaker and creator of پٹھان",
+  "dur": 3.12,
+  "text": "This is the origin of the entire monolith.",
+  "language": "English",
+  "avg_logprob": -1.256,
+  "no_speech": 0.079,
+  "passes": [
+   {
+    "text": "This is the origin of the entire monolith.",
+    "language": "English",
+    "avg_logprob": -1.256,
+    "no_speech": 0.079
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_006_ROADSIDE_INTERVIEW_0132",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_006",
+  "file": "real\\clips\\CS_SPEAKER_006_ROADSIDE_INTERVIEW_0132.ogg",
+  "ref": "یوٹیوب پہ mostly مجھے یہ جو مونچھوں والی لڑکیاں ہیں نا، یہ بہت زیادہ تنگ کر رہی ہیں۔",
+  "dur": 4.14,
+  "text": "مجھے موجود ہے کہ موجود ہے کہ یہ موچھے والی لڑکیاں مجھے بہت زیادہ تنگ کر رہی ہیں۔",
+  "language": "Urdu",
+  "avg_logprob": -0.562,
+  "no_speech": 0.012,
+  "passes": [
+   {
+    "text": "مجھے موجود ہے کہ موجود ہے کہ یہ موچھے والی لڑکیاں مجھے بہت زیادہ تنگ کر رہی ہیں۔",
+    "language": "Urdu",
+    "avg_logprob": -0.562,
+    "no_speech": 0.012
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_008_ROADSIDE_INTERVIEW_0232",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_008",
+  "file": "real\\clips\\CS_SPEAKER_008_ROADSIDE_INTERVIEW_0232.ogg",
+  "ref": "okay okay سر سوچا تھا یونیورسٹی آؤں گا پیار شیار ہوگا کوئی لڑکی شڑکی ملے گی۔ لڑکی تو مل ہی نہیں رہی ورکشاپ کے اندر اتنے بڑے بڑے لونڈے ہوتے ہیں اتنے بڑے بڑے ہاتھ ہوتے ہیں بس وہی ہاتھ پکڑتے ہیں اسی کی عادت ہوگئی ہے اب",
+  "dur": 10.0,
+  "text": "سر سوچا تھا یونرسٹی آنگا پیار شیار ہوگا کہ لڑکی شڑکی ملے گی لڑکی تو مل ہی نہیں رہی ورکشاپ کے اندر اتنے بڑے بڑے لونڈے ہوتے ہیں اتنے بڑے بڑے ہاتھ ہوتے ہیں بس وہی ہاتھ پکڑتے ہیں اسی کی عادت ہو گئی ہے",
+  "language": "Urdu",
+  "avg_logprob": -0.151,
+  "no_speech": 0.01,
+  "passes": [
+   {
+    "text": "سر سوچا تھا یونرسٹی آنگا پیار شیار ہوگا کہ لڑکی شڑکی ملے گی لڑکی تو مل ہی نہیں رہی ورکشاپ کے اندر اتنے بڑے بڑے لونڈے ہوتے ہیں اتنے بڑے بڑے ہاتھ ہوتے ہیں بس وہی ہاتھ پکڑتے ہیں اسی کی عادت ہو گئی ہے",
+    "language": "Urdu",
+    "avg_logprob": -0.151,
+    "no_speech": 0.01
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_010_ROADSIDE_INTERVIEW_0275",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_010",
+  "file": "real\\clips\\CS_SPEAKER_010_ROADSIDE_INTERVIEW_0275.ogg",
+  "ref": "Uh I think کہ آج کل love نہیں ہوتا، مطلب true نہیں ہے That's not true.",
+  "dur": 4.5,
+  "text": "I think that nowadays there is no love, it's not true, that's what I think.",
+  "language": "English",
+  "avg_logprob": -0.378,
+  "no_speech": 0.025,
+  "passes": [
+   {
+    "text": "I think that nowadays there is no love, it's not true, that's what I think.",
+    "language": "English",
+    "avg_logprob": -0.378,
+    "no_speech": 0.025
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_012_ROADSIDE_INTERVIEW_0336",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_012",
+  "file": "real\\clips\\CS_SPEAKER_012_ROADSIDE_INTERVIEW_0336.ogg",
+  "ref": "Courtyard کے پیچھے والی گلی۔ place, cafeteria, سب یونی, صوفے, sofa, کالی پارٹی۔",
+  "dur": 6.0,
+  "text": "گرڈیار کے بیچے والی گلی. اسلام. پلیس, گیفٹ ایریہ, سب یونی, سوفیس. سوکانی پارٹی.",
+  "language": "Urdu",
+  "avg_logprob": -0.472,
+  "no_speech": 0.022,
+  "passes": [
+   {
+    "text": "گرڈیار کے بیچے والی گلی. اسلام. پلیس, گیفٹ ایریہ, سب یونی, سوفیس. سوکانی پارٹی.",
+    "language": "Urdu",
+    "avg_logprob": -0.472,
+    "no_speech": 0.022
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_014_ROADSIDE_INTERVIEW_0398",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_014",
+  "file": "real\\clips\\CS_SPEAKER_014_ROADSIDE_INTERVIEW_0398.ogg",
+  "ref": "Let's see what happens. ابھی تک تو crowd اچھا ہے۔ ابھی دیکھتے ہیں کیسا response۔",
+  "dur": 2.8,
+  "text": "let's see what happens. abhi tak to prad achchha hai, abhi dekhane kaisa response ata hai.",
+  "language": "Hindi",
+  "avg_logprob": -0.152,
+  "no_speech": 0.017,
+  "passes": [
+   {
+    "text": "Let's see what happens. अभी तक तो प्राड अच्छा है, अभी देखने कैसा response आता है.",
+    "language": "Hindi",
+    "avg_logprob": -0.152,
+    "no_speech": 0.017
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_002_ROADSIDE_INTERVIEW_0055",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_002",
+  "file": "real\\clips\\CS_SPEAKER_002_ROADSIDE_INTERVIEW_0055.ogg",
+  "ref": "But ہم کیونکہ departmental side پہ جا رہے ہیں تو یہ opposite بنے گا۔",
+  "dur": 2.91,
+  "text": "badh ham kyonki dipartamary sait pe jo a rahe hain to ye opojit banega.",
+  "language": "Hindi",
+  "avg_logprob": -0.157,
+  "no_speech": 0.053,
+  "passes": [
+   {
+    "text": "बढ़ हम क्योंकि डिपार्टमर्य साइट पे जो आ रहे हैं तो ये ओपोजिट बनेगा.",
+    "language": "Hindi",
+    "avg_logprob": -0.157,
+    "no_speech": 0.053
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_004_ROADSIDE_INTERVIEW_0071",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_004",
+  "file": "real\\clips\\CS_SPEAKER_004_ROADSIDE_INTERVIEW_0071.ogg",
+  "ref": "چاروں طرف دیکھنا کوئی بات ہی نہیں کر رہا ہے۔ سارے چپ کیوں ہوتے ہیں؟ اس lift میں سو لوگ آ سکتے ہیں۔ سو لوگ۔",
+  "dur": 4.51,
+  "text": "جاہر ہے رفت میں کوئی باتیں کیوں نہیں کرتے؟ اس رفت میں سو لوگ آ سکتے ہیں",
+  "language": "Urdu",
+  "avg_logprob": -0.404,
+  "no_speech": 0.046,
+  "passes": [
+   {
+    "text": "جاہر ہے رفت میں کوئی باتیں کیوں نہیں کرتے؟ اس رفت میں سو لوگ آ سکتے ہیں",
+    "language": "Urdu",
+    "avg_logprob": -0.404,
+    "no_speech": 0.046
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_006_ROADSIDE_INTERVIEW_0150",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_006",
+  "file": "real\\clips\\CS_SPEAKER_006_ROADSIDE_INTERVIEW_0150.ogg",
+  "ref": "UET میں میرا پہلا semester ہے, quiz بھی ہو رہے ہیں ساتھ ساتھ اور paper کے ساتھ ساتھ اکٹھے ہی ہیں۔ اب بھی دونوں اکٹھے کر رہے ہیں تنگ۔",
+  "dur": 5.6,
+  "text": "yoti men mara paras mestar hai, kvij bhi ho rahe hain sath-sath aur pepar bhi sath-sath hain kathe gaya hain. ab bhi donon kathe gaya rahe hain taki.",
+  "language": "Hindi",
+  "avg_logprob": -0.073,
+  "no_speech": 0.087,
+  "passes": [
+   {
+    "text": "योटी में मरा परस मेस्टर है, क्विज भी हो रहे हैं साथ-साथ और पेपर भी साथ-साथ हैं कठे गया हैं. अब भी दोनों कठे गया रहे हैं ताकि.",
+    "language": "Hindi",
+    "avg_logprob": -0.073,
+    "no_speech": 0.087
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_008_ROADSIDE_INTERVIEW_0185",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_008",
+  "file": "real\\clips\\CS_SPEAKER_008_ROADSIDE_INTERVIEW_0185.ogg",
+  "ref": "اچھا کہ اچھے دوست آرام سے نہیں ملتے، ابھی تک یہی سیکھا ہے۔ Yeah, that's very true. I know right یونیورسٹی میں",
+  "dur": 5.1,
+  "text": "achchha ke achchhe dost aram se nahin milate। abhi tak jisaka raha hun। aino rait। yunivesiti men।",
+  "language": "Hindi",
+  "avg_logprob": -0.264,
+  "no_speech": 0.021,
+  "passes": [
+   {
+    "text": "आच्छा के अच्छे दोस्त अराम से नहीं मिलते। अभी तक जिसका रहा हूँ। आइनो राइट। यूनिवेसिटी में।",
+    "language": "Hindi",
+    "avg_logprob": -0.264,
+    "no_speech": 0.021
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_010_ROADSIDE_INTERVIEW_0244",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_010",
+  "file": "real\\clips\\CS_SPEAKER_010_ROADSIDE_INTERVIEW_0244.ogg",
+  "ref": "اس کو بولو بس I love you",
+  "dur": 2.1,
+  "text": "I love you.",
+  "language": "English",
+  "avg_logprob": -0.758,
+  "no_speech": 0.075,
+  "passes": [
+   {
+    "text": "I love you.",
+    "language": "English",
+    "avg_logprob": -0.758,
+    "no_speech": 0.075
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_012_ROADSIDE_INTERVIEW_0307",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_012",
+  "file": "real\\clips\\CS_SPEAKER_012_ROADSIDE_INTERVIEW_0307.ogg",
+  "ref": "آپ اپنی university life کا experience share کریں گے ہمارے ساتھ",
+  "dur": 2.85,
+  "text": "آپ اپنی انیورسٹری لائف کا ایکسپیرنس شیئر کریں گے ہمارے ساتھ؟",
+  "language": "Urdu",
+  "avg_logprob": -0.192,
+  "no_speech": 0.057,
+  "passes": [
+   {
+    "text": "آپ اپنی انیورسٹری لائف کا ایکسپیرنس شیئر کریں گے ہمارے ساتھ؟",
+    "language": "Urdu",
+    "avg_logprob": -0.192,
+    "no_speech": 0.057
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_014_ROADSIDE_INTERVIEW_0379",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_014",
+  "file": "real\\clips\\CS_SPEAKER_014_ROADSIDE_INTERVIEW_0379.ogg",
+  "ref": "ا ہائی ہیلز and these things do matter.",
+  "dur": 3.0,
+  "text": "High heels and these things do matter.",
+  "language": "English",
+  "avg_logprob": -0.241,
+  "no_speech": 0.02,
+  "passes": [
+   {
+    "text": "High heels and these things do matter.",
+    "language": "English",
+    "avg_logprob": -0.241,
+    "no_speech": 0.02
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_002_ROADSIDE_INTERVIEW_0007",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_002",
+  "file": "real\\clips\\CS_SPEAKER_002_ROADSIDE_INTERVIEW_0007.ogg",
+  "ref": "Two, یہ main office کے پاس ہے",
+  "dur": 2.76,
+  "text": "2. Main office",
+  "language": "Hindi",
+  "avg_logprob": -0.461,
+  "no_speech": 0.015,
+  "passes": [
+   {
+    "text": "2. Main office",
+    "language": "Hindi",
+    "avg_logprob": -0.461,
+    "no_speech": 0.015
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_004_ROADSIDE_INTERVIEW_0077",
+  "group": "CS",
+  "cat": "ROADSIDE",
+  "speaker": "ROADSIDESPEAKER_004",
+  "file": "real\\clips\\CS_SPEAKER_004_ROADSIDE_INTERVIEW_0077.ogg",
+  "ref": "ٹھیک ہے نہیں نہیں یہ LUMS کے ٹول ہیں",
+  "dur": 2.11,
+  "text": "ye lnbs ka tu hai।",
+  "language": "Hindi",
+  "avg_logprob": -0.292,
+  "no_speech": 0.039,
+  "passes": [
+   {
+    "text": "ये लंब्स का टू है।",
+    "language": "Hindi",
+    "avg_logprob": -0.292,
+    "no_speech": 0.039
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_001_COMEDYSHOW_0039",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_001",
+  "file": "real\\clips\\CS_SPEAKER_001_COMEDYSHOW_0039.ogg",
+  "ref": "بہت rare ہوتا ہے لیکن وہ کیونکہ anesthesia والوں کے بارے میں تھوڑا مشہور ہوتا ہے۔",
+  "dur": 7.0,
+  "text": "bahut rer hota hai। lekin vo kyonki enastijiya valon ke bare men thora mashur hota hai।",
+  "language": "Hindi",
+  "avg_logprob": -0.143,
+  "no_speech": 0.028,
+  "passes": [
+   {
+    "text": "बहुत रेर होता है। लेकिन वो क्योंकि एनस्टीजिया वालों के बारे में थोड़ा मशूर होता है।",
+    "language": "Hindi",
+    "avg_logprob": -0.143,
+    "no_speech": 0.028
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_002_COMEDYSHOW_0046",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_002",
+  "file": "real\\clips\\CS_SPEAKER_002_COMEDYSHOW_0046.ogg",
+  "ref": "کچھ دوائیں ہیں یا fitness ہے کیا ہے؟",
+  "dur": 4.15,
+  "text": "kuchh duai hain ya fitanes hai kya hai?",
+  "language": "Hindi",
+  "avg_logprob": -0.093,
+  "no_speech": 0.029,
+  "passes": [
+   {
+    "text": "कुछ दुआई हैं या फिटनेस है क्या है?",
+    "language": "Hindi",
+    "avg_logprob": -0.093,
+    "no_speech": 0.029
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_004_COMEDYSHOW_0113",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_004",
+  "file": "real\\clips\\CS_SPEAKER_004_COMEDYSHOW_0113.ogg",
+  "ref": "نہیں میں بنتی تھی ہیروئین بھی۔ اچھا۔ ہاں میں ایمرجنسی وارڈ میں ہیروئین تھی، میں بہت سے ڈراموں میں ہیروئین تھی۔ مطلب میں ہیروئین looking تو تھی نا۔",
+  "dur": 9.0,
+  "text": "nahin, main banati thi heroin bhi। achchha। han, main emarjensi vad men heroin thi। ji han, ajae। main bahut se dramaon men heroin thi। matalab main heroin luking to thi na।",
+  "language": "Hindi",
+  "avg_logprob": -0.247,
+  "no_speech": 0.031,
+  "passes": [
+   {
+    "text": "नहीं, मैं बनती थी हेरोइन भी। अच्छा। हाँ, मैं एमर्जेंसी वाड में हेरोइन थी। जी हाँ, आजाए। मैं बहुत से ड्रामाओं में हेरोइन थी। मतलब मैं हेरोइन लुकिंग तो थी ना।",
+    "language": "Hindi",
+    "avg_logprob": -0.247,
+    "no_speech": 0.031
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_006_COMEDYSHOW_0192",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_006",
+  "file": "real\\clips\\CS_SPEAKER_006_COMEDYSHOW_0192.ogg",
+  "ref": "بڑے میں protein بہت ہوتا ہے۔ گدھے کے گوشت میں۔ اگلا کون ہے؟ السلام علیکم جی۔",
+  "dur": 6.0,
+  "text": "bata prutin bahut hota hai gadagi goshch men agala bar hai assalam alekum",
+  "language": "Hindi",
+  "avg_logprob": -0.349,
+  "no_speech": 0.005,
+  "passes": [
+   {
+    "text": "बाता प्रूटीन बहुत होता है गदगी गोश्च में अगला बार है अस्सलाम अलेकुम",
+    "language": "Hindi",
+    "avg_logprob": -0.349,
+    "no_speech": 0.005
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_009_COMEDYSHOW_0287",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_009",
+  "file": "real\\clips\\CS_SPEAKER_009_COMEDYSHOW_0287.ogg",
+  "ref": "میں یہ پوچھنا چاہتی ہوں کہ کراچی کے جیسے کہ بہت کھانے famous ہیں۔ تو صحت اتنی لاہور کی کیوں مشہور ہے؟",
+  "dur": 7.0,
+  "text": "main yah buchana chahati hun ki ek raichi ke jaise ke bahut khane femas hain to sehat itani lagaor ki kyon mushyug raha hai?",
+  "language": "Hindi",
+  "avg_logprob": -0.162,
+  "no_speech": 0.019,
+  "passes": [
+   {
+    "text": "मैं यह बूचना चाहती हूँ कि एक रैची के जैसे के बहुत खाने फेमस हैं तो सेहत इतनी लगाओर की क्यों मुश्यूग रहा है?",
+    "language": "Hindi",
+    "avg_logprob": -0.162,
+    "no_speech": 0.019
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_010_COMEDYSHOW_0289",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_010",
+  "file": "real\\clips\\CS_SPEAKER_010_COMEDYSHOW_0289.ogg",
+  "ref": "بات کرنا چاہتا ہوں فون نمبر دو، فون نمبر دو، فون نمبر دو کیونکہ it's my life",
+  "dur": 8.0,
+  "text": "I want to talk to you, give me the phone number, give me the phone number, give me the phone number, because it's my life.",
+  "language": "English",
+  "avg_logprob": -0.333,
+  "no_speech": 0.007,
+  "passes": [
+   {
+    "text": "I want to talk to you, give me the phone number, give me the phone number, give me the phone number, because it's my life.",
+    "language": "English",
+    "avg_logprob": -0.333,
+    "no_speech": 0.007
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_011_COMEDYSHOW_0296",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_011",
+  "file": "real\\clips\\CS_SPEAKER_011_COMEDYSHOW_0296.ogg",
+  "ref": "کہ امم ہانیہ اور علی رحمان میں سے آپ کا فیورٹ کون ہے؟ مطلب آپ دونوں بتا دیں one by one",
+  "dur": 9.0,
+  "text": "کہ ہانیہ اور علی رحمان میں سے آپ کا فیورٹ کون ہے؟ مطلب آپ دونوں بتا دیں one by one",
+  "language": "Urdu",
+  "avg_logprob": -0.239,
+  "no_speech": 0.063,
+  "passes": [
+   {
+    "text": "کہ ہانیہ اور علی رحمان میں سے آپ کا فیورٹ کون ہے؟ مطلب آپ دونوں بتا دیں one by one",
+    "language": "Urdu",
+    "avg_logprob": -0.239,
+    "no_speech": 0.063
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_012_COMEDYSHOW_0306",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_012",
+  "file": "real\\clips\\CS_SPEAKER_012_COMEDYSHOW_0306.ogg",
+  "ref": "آپ سنبھالیں گے اب economy ہماری۔ ادھر کا لیا، ادھر لگا دیا۔",
+  "dur": 4.0,
+  "text": "ap samalenge ab ikonomi hamari, idar ka liya udar laga diya।",
+  "language": "Hindi",
+  "avg_logprob": -0.148,
+  "no_speech": 0.038,
+  "passes": [
+   {
+    "text": "आप समालेंगे अब इकोनोमी हमारी, इदर का लिया उदर लगा दिया।",
+    "language": "Hindi",
+    "avg_logprob": -0.148,
+    "no_speech": 0.038
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_013_COMEDYSHOW_0424",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_013",
+  "file": "real\\clips\\CS_SPEAKER_013_COMEDYSHOW_0424.ogg",
+  "ref": "ہم نے آگے بھی تو دینی ہوتی ہے نا تو balance نہیں کرنا ہوتا",
+  "dur": 5.0,
+  "text": "hamane age bhi to deni hoti hai na, to bailens nahin karana hota hai।",
+  "language": "Hindi",
+  "avg_logprob": -0.086,
+  "no_speech": 0.078,
+  "passes": [
+   {
+    "text": "हमने आगे भी तो देनी होती है ना, तो बैलेंस नहीं करना होता है।",
+    "language": "Hindi",
+    "avg_logprob": -0.086,
+    "no_speech": 0.078
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_015_COMEDYSHOW_0440",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_015",
+  "file": "real\\clips\\CS_SPEAKER_015_COMEDYSHOW_0440.ogg",
+  "ref": "صحافی کو لگتا ہے تو important ہو",
+  "dur": 3.0,
+  "text": "bhabi ko lagata hai tu inportent hai।",
+  "language": "Hindi",
+  "avg_logprob": -0.095,
+  "no_speech": 0.003,
+  "passes": [
+   {
+    "text": "भाबी को लगता है तू इंपोर्टेंट है।",
+    "language": "Hindi",
+    "avg_logprob": -0.095,
+    "no_speech": 0.003
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_016_COMEDYSHOW_0455",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_016",
+  "file": "real\\clips\\CS_SPEAKER_016_COMEDYSHOW_0455.ogg",
+  "ref": "اس نے ان کی photo سامنے لگا لی۔",
+  "dur": 3.1,
+  "text": "usane inaki foto samane laga le hi।",
+  "language": "Hindi",
+  "avg_logprob": -0.098,
+  "no_speech": 0.066,
+  "passes": [
+   {
+    "text": "उसने इनकी फोटो सामने लगा ले ही।",
+    "language": "Hindi",
+    "avg_logprob": -0.098,
+    "no_speech": 0.066
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_017_COMEDYSHOW_0497",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_017",
+  "file": "real\\clips\\CS_SPEAKER_017_COMEDYSHOW_0497.ogg",
+  "ref": "تیرے سامنے تو I love you نہیں کہہ سکتا۔ نہیں کہہ سکتا یار۔ اگر کہہ سکتا ہوتا میں نہ کہتا I love you اتنی دیر سے۔ میں نے کہا ہے؟ میں نے نہیں کہا۔",
+  "dur": 8.4,
+  "text": "tu ai lav yu nahin kah sakata, nahin kah sakata yar, agar kah sakata hoga, mainna kahata ai lav yu nahin kah sakata.",
+  "language": "Hindi",
+  "avg_logprob": -0.148,
+  "no_speech": 0.163,
+  "passes": [
+   {
+    "text": "तु आई लव यू नहीं कह सकता, नहीं कह सकता यार, अगर कह सकता होगा, मैंना कहता आई लव यू नहीं कह सकता.",
+    "language": "Hindi",
+    "avg_logprob": -0.148,
+    "no_speech": 0.163
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_018_COMEDYSHOW_0512",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_018",
+  "file": "real\\clips\\CS_SPEAKER_018_COMEDYSHOW_0512.ogg",
+  "ref": "سچ بولنا پڑے گا یار۔ wrong answer نہیں right answer",
+  "dur": 4.0,
+  "text": "to saj bolana prega yar। no nach sa nahin raid ansar nahin।",
+  "language": "Hindi",
+  "avg_logprob": -0.341,
+  "no_speech": 0.009,
+  "passes": [
+   {
+    "text": "तो सज बोलना पड़ेगा यार। नो नाच सा नहीं राइड आंसर नहीं।",
+    "language": "Hindi",
+    "avg_logprob": -0.341,
+    "no_speech": 0.009
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_019_COMEDYSHOW_0528",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_019",
+  "file": "real\\clips\\CS_SPEAKER_019_COMEDYSHOW_0528.ogg",
+  "ref": "تعلق تعلق ہے، تعلقات نہیں ہیں۔ نہیں وہ بس ہمیشہ ہوتا ہے کچھ نہ کچھ ہو جاتا ہے۔ ایک مجھے یاد ہے ایک shoot تھی magazine کی، ہاں اسلام آباد سے کپڑے آئے تھے۔",
+  "dur": 9.0,
+  "text": "درزی سے تعلقات ہو جاتے ہیں؟ تعلق ہے، تعلقات نہیں ہے۔ نہیں وہ بس ہمیشہ ہوتا ہے، کچھ نہ کچھ ہوتا ہے۔ ایک مجھے یاد ہے شوٹ تھی میکزین کی، اسلام آباد سے کپڑے آئے تھے۔",
+  "language": "Urdu",
+  "avg_logprob": -0.275,
+  "no_speech": 0.016,
+  "passes": [
+   {
+    "text": "درزی سے تعلقات ہو جاتے ہیں؟ تعلق ہے، تعلقات نہیں ہے۔ نہیں وہ بس ہمیشہ ہوتا ہے، کچھ نہ کچھ ہوتا ہے۔ ایک مجھے یاد ہے شوٹ تھی میکزین کی، اسلام آباد سے کپڑے آئے تھے۔",
+    "language": "Urdu",
+    "avg_logprob": -0.275,
+    "no_speech": 0.016
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_020_COMEDYSHOW_0543",
+  "group": "CS",
+  "cat": "COMEDYSHOW",
+  "speaker": "COMEDYSHOWSPEAKER_020",
+  "file": "real\\clips\\CS_SPEAKER_020_COMEDYSHOW_0543.ogg",
+  "ref": "اچھا تو ابھی بچپن چل رہا ہے بچپن چل رہا ہے۔ Very nice. Thank you. Very nice.",
+  "dur": 5.0,
+  "text": "بچو دل رہا ہے بچو دل رہا ہے مری نئیت",
+  "language": "Urdu",
+  "avg_logprob": -0.104,
+  "no_speech": 0.037,
+  "passes": [
+   {
+    "text": "Diolch yn fawr iawn.",
+    "language": "Welsh",
+    "avg_logprob": -0.44,
+    "no_speech": 0.037
+   },
+   {
+    "text": "بچو دل رہا ہے بچو دل رہا ہے مری نئیت",
+    "language": "Urdu",
+    "avg_logprob": -0.104,
+    "no_speech": 0.037
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_000_FILM_0001",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_000",
+  "file": "real\\clips\\CS_SPEAKER_000_FILM_0001.ogg",
+  "ref": "maintain-ment میں کٹائی تھی وہیں تھی۔ وہ کٹائی کراتے ہوئے سمجھ میں نہیں آ رہی تھی۔",
+  "dur": 6.0,
+  "text": "بنتین میں نے میں کٹائی کرنی دی، کٹائی کرو گیا تو ہم نے مجھے آئیے گیا دی۔",
+  "language": "Urdu",
+  "avg_logprob": -0.69,
+  "no_speech": 0.056,
+  "passes": [
+   {
+    "text": "মিন টিন মিন কটাই কিনি জিকে, কটাই করা করা করা কমিন মিন যায়ি কিনা জিকে.",
+    "language": "Bengali",
+    "avg_logprob": -0.311,
+    "no_speech": 0.056
+   },
+   {
+    "text": "بنتین میں نے میں کٹائی کرنی دی، کٹائی کرو گیا تو ہم نے مجھے آئیے گیا دی۔",
+    "language": "Urdu",
+    "avg_logprob": -0.69,
+    "no_speech": 0.056
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_001_FILM_0018",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_001",
+  "file": "real\\clips\\CS_SPEAKER_001_FILM_0018.ogg",
+  "ref": "سواری hmm Yes, bend down, yes.",
+  "dur": 4.1,
+  "text": "Sabari? Yes, benda, yes.",
+  "language": "English",
+  "avg_logprob": -0.52,
+  "no_speech": 0.009,
+  "passes": [
+   {
+    "text": "Sabari? Yes, benda, yes.",
+    "language": "English",
+    "avg_logprob": -0.52,
+    "no_speech": 0.009
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_002_FILM_0020",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_002",
+  "file": "real\\clips\\CS_SPEAKER_002_FILM_0020.ogg",
+  "ref": "patient جاگ رہے ہیں اگر آپ ملنا چاہتی ہیں تو مل سکتی ہیں",
+  "dur": 4.0,
+  "text": "preshan ja rahe hain agar ap milana chahate hain to mil sakate hain",
+  "language": "Hindi",
+  "avg_logprob": -0.143,
+  "no_speech": 0.034,
+  "passes": [
+   {
+    "text": "प्रेशन जा रहे हैं अगर आप मिलना चाहते हैं तो मिल सकते हैं",
+    "language": "Hindi",
+    "avg_logprob": -0.143,
+    "no_speech": 0.034
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_003_FILM_0038",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_003",
+  "file": "real\\clips\\CS_SPEAKER_003_FILM_0038.ogg",
+  "ref": "بس کریں؟ ایک دفعہ پھر ختم۔ میں نے کہا یہ لو یہ لو۔ جلدی سے اس کو last والا کرتے ہیں۔ Thank you. رہنے دو۔",
+  "dur": 6.0,
+  "text": "Bas gare?",
+  "language": "English",
+  "avg_logprob": -1.048,
+  "no_speech": 0.1,
+  "passes": [
+   {
+    "text": "Bas gare?",
+    "language": "English",
+    "avg_logprob": -1.048,
+    "no_speech": 0.1
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_013_FILM_0143",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_013",
+  "file": "real\\clips\\CS_SPEAKER_013_FILM_0143.ogg",
+  "ref": "UV Lamp اور touch control panel کے ساتھ۔ اس کے ساتھ ساتھ ایک، دو یا تین نہیں پورے پانچ brushes کا set بھی حاصل کیجئے۔",
+  "dur": 8.0,
+  "text": "uv lamp, touch control panel. isake sath sar ek du ya tin nahin pure pant prashis ka set bhi asie।",
+  "language": "Hindi",
+  "avg_logprob": -0.324,
+  "no_speech": 0.001,
+  "passes": [
+   {
+    "text": "UV lamp, touch control panel. इसके साथ सर एक दू या तीन नहीं पूरे पांट प्रशिस का सेट भी आसीए।",
+    "language": "Hindi",
+    "avg_logprob": -0.324,
+    "no_speech": 0.001
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_014_FILM_0145",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_014",
+  "file": "real\\clips\\CS_SPEAKER_014_FILM_0145.ogg",
+  "ref": "کیا معنی رکھتا ہے گھر تم اوورسیز والوں کے لیے؟ Just wondering.",
+  "dur": 4.0,
+  "text": "kya main hai ghar tum avarshiz vanon ke lie?",
+  "language": "Hindi",
+  "avg_logprob": -0.295,
+  "no_speech": 0.031,
+  "passes": [
+   {
+    "text": "क्या माइन है घर तुम अवर्शीज़ वनों के लिए?",
+    "language": "Hindi",
+    "avg_logprob": -0.295,
+    "no_speech": 0.031
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_015_FILM_0146",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_015",
+  "file": "real\\clips\\CS_SPEAKER_015_FILM_0146.ogg",
+  "ref": "یہی سوئی ہے tranquilizer کہتے ہیں",
+  "dur": 3.8,
+  "text": "ye hi soi hai, bhi strankulaijar khati hai।",
+  "language": "Hindi",
+  "avg_logprob": -0.179,
+  "no_speech": 0.015,
+  "passes": [
+   {
+    "text": "ये ही सोई है, भी स्ट्रांकुलाइजर खाती है।",
+    "language": "Hindi",
+    "avg_logprob": -0.179,
+    "no_speech": 0.015
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_016_FILM_0154",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_016",
+  "file": "real\\clips\\CS_SPEAKER_016_FILM_0154.ogg",
+  "ref": "کالر سیدھے کرتا ہے اور پانی میں اتر کے attack کرتا ہے",
+  "dur": 6.0,
+  "text": "کالر سیدھے کرتا ہے اور پانی میں اتر کے اٹیک کرتا ہے",
+  "language": "Urdu",
+  "avg_logprob": -0.137,
+  "no_speech": 0.011,
+  "passes": [
+   {
+    "text": "کالر سیدھے کرتا ہے اور پانی میں اتر کے اٹیک کرتا ہے",
+    "language": "Urdu",
+    "avg_logprob": -0.137,
+    "no_speech": 0.011
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_017_FILM_0155",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_017",
+  "file": "real\\clips\\CS_SPEAKER_017_FILM_0155.ogg",
+  "ref": "اس میں عمران عباس صاحب کے جتنے transactions ہیں اسے الگ کرو اور office time پہ آیا کرو okay",
+  "dur": 7.0,
+  "text": "isamen imran abbad sahab ke jitane trajakshan se use alag karo aur ofis taim pe aya karo, oke?",
+  "language": "Hindi",
+  "avg_logprob": -0.16,
+  "no_speech": 0.008,
+  "passes": [
+   {
+    "text": "इसमें इम्रान अब्बाद साहब के जितने ट्राजक्शन से उसे अलग करो और ऑफिस टाइम पे आया करो, ओके?",
+    "language": "Hindi",
+    "avg_logprob": -0.16,
+    "no_speech": 0.008
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_018_FILM_0157",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_018",
+  "file": "real\\clips\\CS_SPEAKER_018_FILM_0157.ogg",
+  "ref": "لیکن میں روز اسی ٹائم پر آتا ہوں۔ آپ کی اطلاع کے لئے عرض ہے۔ Boss آ چکے ہیں۔",
+  "dur": 7.0,
+  "text": "lekin men roj isi taim par ata hun। apaki plekiliyarse bahut sachuke hain।",
+  "language": "Hindi",
+  "avg_logprob": -0.179,
+  "no_speech": 0.066,
+  "passes": [
+   {
+    "text": "लेकिन में रोज इसी टाइम पर आता हूँ। आपकी प्लेकिलियर्से बहुत साचुके हैं।",
+    "language": "Hindi",
+    "avg_logprob": -0.179,
+    "no_speech": 0.066
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_019_FILM_0170",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_019",
+  "file": "real\\clips\\CS_SPEAKER_019_FILM_0170.ogg",
+  "ref": "Family، پیار اور میرے یار، اور مجھے life میں کیا چاہیے؟",
+  "dur": 4.0,
+  "text": "Family, love and my friends. And what do I want in life?",
+  "language": "Hindi",
+  "avg_logprob": -0.405,
+  "no_speech": 0.092,
+  "passes": [
+   {
+    "text": "Family, love and my friends. And what do I want in life?",
+    "language": "Hindi",
+    "avg_logprob": -0.405,
+    "no_speech": 0.092
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_020_FILM_0199",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_020",
+  "file": "real\\clips\\CS_SPEAKER_020_FILM_0199.ogg",
+  "ref": "مگرمچھ کیا bank میں job کرتا ہے؟",
+  "dur": 3.2,
+  "text": "magar maich kya benk men job karata hai?",
+  "language": "Hindi",
+  "avg_logprob": -0.194,
+  "no_speech": 0.008,
+  "passes": [
+   {
+    "text": "मगर मैच क्या बेंक में जॉब करता है?",
+    "language": "Hindi",
+    "avg_logprob": -0.194,
+    "no_speech": 0.008
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_024_FILM_0217",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_024",
+  "file": "real\\clips\\CS_SPEAKER_024_FILM_0217.ogg",
+  "ref": "آگے سے cool بنتے ہو؟ ہاں؟ cool بنتے ہو؟  اے mister! یہ تمہارا چار ایکڑ کا farm house نہیں ہے کہ جب دل چاہے لاتیں مکے چلاتے رہو۔",
+  "dur": 9.0,
+  "text": "age se kul banate ho han? kul banate ho? banata kya hun? kul? eye mistar, ye tumhara chaur ekar ka farm aus nahin hai, ki jab dil chahe late mukke chalate raho.",
+  "language": "Hindi",
+  "avg_logprob": -0.182,
+  "no_speech": 0.01,
+  "passes": [
+   {
+    "text": "आगे से कूल बनते हो हाँ? कूल बनते हो? बनता क्या हूँ? कूल? एये मिस्टर, ये तुम्हारा चौर एकर का फार्म आउस नहीं है, कि जब दिल चाहे लाते मुक्के चलाते रहो.",
+    "language": "Hindi",
+    "avg_logprob": -0.182,
+    "no_speech": 0.01
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_025_FILM_0237",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_025",
+  "file": "real\\clips\\CS_SPEAKER_025_FILM_0237.ogg",
+  "ref": "Okay, Jipu. اااہہ اہ اہ",
+  "dur": 4.0,
+  "text": "اکی جی پو",
+  "language": "Urdu",
+  "avg_logprob": -0.736,
+  "no_speech": 0.038,
+  "passes": [
+   {
+    "text": "Ok, Chipu.",
+    "language": "Spanish",
+    "avg_logprob": -0.765,
+    "no_speech": 0.038
+   },
+   {
+    "text": "اکی جی پو",
+    "language": "Urdu",
+    "avg_logprob": -0.736,
+    "no_speech": 0.038
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_026_FILM_0243",
+  "group": "CS",
+  "cat": "FILM",
+  "speaker": "FILMSPEAKER_026",
+  "file": "real\\clips\\CS_SPEAKER_026_FILM_0243.ogg",
+  "ref": "سر آپ کی کوئی پرابلم ہے؟ No problem. اب تو زندگی میں سکون ہی سکون سکون",
+  "dur": 7.0,
+  "text": "sir, apaki koi problam hai? no problem. apake jindagi men sakur nahin sakur। sakur।",
+  "language": "Hindi",
+  "avg_logprob": -0.176,
+  "no_speech": 0.016,
+  "passes": [
+   {
+    "text": "Sir, आपकी कोई प्रॉब्लम है? No problem. आपके जिन्दगी में सकूर नहीं सकूर। सकूर।",
+    "language": "Hindi",
+    "avg_logprob": -0.176,
+    "no_speech": 0.016
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_001_DRAMA_0198",
+  "group": "CS",
+  "cat": "DRAMA",
+  "speaker": "DRAMASPEAKER_001",
+  "file": "real\\clips\\CS_SPEAKER_001_DRAMA_0198.ogg",
+  "ref": "تمہارے خیال میں مجھے شادی کے وقت کسی کی مخالفت کو face نہیں کرنا پڑے گا۔",
+  "dur": 6.18,
+  "text": "تمہارے اکھیال میں مجھے شادی کے وقت کسی کی مخالفت کو فیس نہیں کرنا پڑے گا",
+  "language": "Urdu",
+  "avg_logprob": -0.154,
+  "no_speech": 0.032,
+  "passes": [
+   {
+    "text": "تمہارے اکھیال میں مجھے شادی کے وقت کسی کی مخالفت کو فیس نہیں کرنا پڑے گا",
+    "language": "Urdu",
+    "avg_logprob": -0.154,
+    "no_speech": 0.032
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_002_DRAMA_0277",
+  "group": "CS",
+  "cat": "DRAMA",
+  "speaker": "DRAMASPEAKER_002",
+  "file": "real\\clips\\CS_SPEAKER_002_DRAMA_0277.ogg",
+  "ref": "صبا please۔ please صبا، ایسا نہ کرو۔ میں تمہارے بغیر نہیں رہ سکتا۔",
+  "dur": 7.0,
+  "text": "saba please, please saba, aisa na karo, main tumhare baja nahin rah sakata।",
+  "language": "Hindi",
+  "avg_logprob": -0.24,
+  "no_speech": 0.04,
+  "passes": [
+   {
+    "text": "Saba please, please Saba, ऐसा ना करो, मैं तुम्हारे बजा नहीं रह सकता।",
+    "language": "Hindi",
+    "avg_logprob": -0.24,
+    "no_speech": 0.04
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_003_DRAMA_0109",
+  "group": "CS",
+  "cat": "DRAMA",
+  "speaker": "DRAMASPEAKER_003",
+  "file": "real\\clips\\CS_SPEAKER_003_DRAMA_0109.ogg",
+  "ref": "تو پھر خیال رکھا کرو نا اپنا۔ پتہ نہیں کون کون سے shampoo استعمال کر لیتی ہو تم۔ تیل کی مالش کیا کرو ہر دوسرے دن۔",
+  "dur": 9.0,
+  "text": "تو پھر خیال رکھا کرو نا اپنا پتہ نہیں کون کون سے شیمپو استعمال کر لیتی ہو تم تیل کی مالش کیا کرو ہر دوسرے دن",
+  "language": "Urdu",
+  "avg_logprob": -0.093,
+  "no_speech": 0.039,
+  "passes": [
+   {
+    "text": "تو پھر خیال رکھا کرو نا اپنا پتہ نہیں کون کون سے شیمپو استعمال کر لیتی ہو تم تیل کی مالش کیا کرو ہر دوسرے دن",
+    "language": "Urdu",
+    "avg_logprob": -0.093,
+    "no_speech": 0.039
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_004_DRAMA_0446",
+  "group": "CS",
+  "cat": "DRAMA",
+  "speaker": "DRAMASPEAKER_004",
+  "file": "real\\clips\\CS_SPEAKER_004_DRAMA_0446.ogg",
+  "ref": "تین مختلف shifts میں کام ہوتا ہے۔ بیٹھو۔ بتول اس سے تو تم مل چکے ہو نا۔ ویسے آج کل وہ office نہیں آتی ہے۔",
+  "dur": 9.52,
+  "text": "تین مختلف شفز میں کام کرتے ہیں، بیٹھو، بہت دوسرے تو مل چکے ہوگا، بسیار آج کل وہ آفیس نہیں آگیا۔",
+  "language": "Urdu",
+  "avg_logprob": -0.403,
+  "no_speech": 0.021,
+  "passes": [
+   {
+    "text": "تین مختلف شفز میں کام کرتے ہیں، بیٹھو، بہت دوسرے تو مل چکے ہوگا، بسیار آج کل وہ آفیس نہیں آگیا۔",
+    "language": "Urdu",
+    "avg_logprob": -0.403,
+    "no_speech": 0.021
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_005_DRAMA_0044",
+  "group": "CS",
+  "cat": "DRAMA",
+  "speaker": "DRAMASPEAKER_005",
+  "file": "real\\clips\\CS_SPEAKER_005_DRAMA_0044.ogg",
+  "ref": "السلام علیکم عمر۔ عمر یہ میرے cousin ہیں عاصم۔",
+  "dur": 4.0,
+  "text": "السلام علیکم عمر امر یہ میرے کزن ہے آسان",
+  "language": "Urdu",
+  "avg_logprob": -0.329,
+  "no_speech": 0.112,
+  "passes": [
+   {
+    "text": "السلام علیکم عمر امر یہ میرے کزن ہے آسان",
+    "language": "Urdu",
+    "avg_logprob": -0.329,
+    "no_speech": 0.112
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_006_DRAMA_0370",
+  "group": "CS",
+  "cat": "DRAMA",
+  "speaker": "DRAMASPEAKER_006",
+  "file": "real\\clips\\CS_SPEAKER_006_DRAMA_0370.ogg",
+  "ref": "کہاں ہے وہ اب تو time بھی نکل گیا ہے",
+  "dur": 2.94,
+  "text": "kahan hai vo ab taim men nikal gaya hai?",
+  "language": "Hindi",
+  "avg_logprob": -0.259,
+  "no_speech": 0.028,
+  "passes": [
+   {
+    "text": "कहां है वो अब तैम में निकल गया है?",
+    "language": "Hindi",
+    "avg_logprob": -0.259,
+    "no_speech": 0.028
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_007_DRAMA_0043",
+  "group": "CS",
+  "cat": "DRAMA",
+  "speaker": "DRAMASPEAKER_007",
+  "file": "real\\clips\\CS_SPEAKER_007_DRAMA_0043.ogg",
+  "ref": "Hello صبا کیا حال ہے آپکا؟",
+  "dur": 2.0,
+  "text": "Hello, Sabaaq, how are you?",
+  "language": "English",
+  "avg_logprob": -0.484,
+  "no_speech": 0.044,
+  "passes": [
+   {
+    "text": "Hello, Sabaaq, how are you?",
+    "language": "English",
+    "avg_logprob": -0.484,
+    "no_speech": 0.044
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_008_DRAMA_0474",
+  "group": "CS",
+  "cat": "DRAMA",
+  "speaker": "DRAMASPEAKER_008",
+  "file": "real\\clips\\CS_SPEAKER_008_DRAMA_0474.ogg",
+  "ref": "اسے پتا تھا یا نہیں۔ اب اس سے کوئی فرق نہیں پڑتا ہے۔ میں تو اس topic پر بھی بات نہیں کرنا چاہتی۔",
+  "dur": 9.0,
+  "text": "usase pata tha ya nahin? ab isase koi fark nahin prta hai. main to is topik par bhi bat nahin karana chahata hun.",
+  "language": "Hindi",
+  "avg_logprob": -0.06,
+  "no_speech": 0.06,
+  "passes": [
+   {
+    "text": "उससे पता था या नहीं? अब इससे कोई फर्क नहीं पड़ता है. मैं तो इस टॉपिक पर भी बात नहीं करना चाहता हूँ.",
+    "language": "Hindi",
+    "avg_logprob": -0.06,
+    "no_speech": 0.06
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_012_DRAMA_0416",
+  "group": "CS",
+  "cat": "DRAMA",
+  "speaker": "DRAMASPEAKER_012",
+  "file": "real\\clips\\CS_SPEAKER_012_DRAMA_0416.ogg",
+  "ref": "جب تمہیں پورے حالات کا علم نہیں ہے تو بیچ میں مت بولو۔ اپنی عمر کے مطابق behave کرو۔",
+  "dur": 6.0,
+  "text": "جب تمہیں پورے حالات کا علم ہے تو بیچ میں مت بولو، اپنی عمر کے مطابق بہہب کرو۔",
+  "language": "Urdu",
+  "avg_logprob": -0.176,
+  "no_speech": 0.064,
+  "passes": [
+   {
+    "text": "جب تمہیں پورے حالات کا علم ہے تو بیچ میں مت بولو، اپنی عمر کے مطابق بہہب کرو۔",
+    "language": "Urdu",
+    "avg_logprob": -0.176,
+    "no_speech": 0.064
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_013_DRAMA_0222",
+  "group": "CS",
+  "cat": "DRAMA",
+  "speaker": "DRAMASPEAKER_013",
+  "file": "real\\clips\\CS_SPEAKER_013_DRAMA_0222.ogg",
+  "ref": "نہیں بھئی وہ jewelry کے designs discuss کرنے کے لیے آ رہی ہیں۔ تمہارا ہونا ضروری ہے۔",
+  "dur": 6.0,
+  "text": "nahin bhai vo julari ki dijain diskas karane ke lie a rahi hai tumhara hona zruri hai",
+  "language": "Hindi",
+  "avg_logprob": -0.129,
+  "no_speech": 0.102,
+  "passes": [
+   {
+    "text": "नहीं भाई वो जूलरी की डिजाइन डिस्कस करने के लिए आ रही है तुम्हारा होना ज़रूरी है",
+    "language": "Hindi",
+    "avg_logprob": -0.129,
+    "no_speech": 0.102
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_000_YOUTUBEREVIEWS_0200",
+  "group": "CS",
+  "cat": "YOUTUBEREVIEWS",
+  "speaker": "YOUTUBEREVIEWSSPEAKER_000",
+  "file": "real\\clips\\CS_SPEAKER_000_YOUTUBEREVIEWS_0200.ogg",
+  "ref": "نہیں نہیں ہے۔ Absolutely نہیں۔",
+  "dur": 3.12,
+  "text": "nahin, nahin hai, absolutely hai।",
+  "language": "Hindi",
+  "avg_logprob": -0.234,
+  "no_speech": 0.001,
+  "passes": [
+   {
+    "text": "नहीं, नहीं है, absolutely है।",
+    "language": "Hindi",
+    "avg_logprob": -0.234,
+    "no_speech": 0.001
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_001_YOUTUBEREVIEWS_1019",
+  "group": "CS",
+  "cat": "YOUTUBEREVIEWS",
+  "speaker": "YOUTUBEREVIEWSSPEAKER_001",
+  "file": "real\\clips\\CS_SPEAKER_001_YOUTUBEREVIEWS_1019.ogg",
+  "ref": "In a way وہ conversation جمع تقسیم نے شروع کر دی and brought it in the open because لوگ سوچتے ہیں اس بارے میں",
+  "dur": 8.0,
+  "text": "in e ve vo konvarseshan jamma taksin ne shuru kar di aur brot it in di opant bikoj log sochate hai us bare men",
+  "language": "Hindi",
+  "avg_logprob": -0.198,
+  "no_speech": 0.0,
+  "passes": [
+   {
+    "text": "इन ए वे वो कॉन्वर्सेशन जम्मा तक्सीन ने शुरू कर दी और ब्रॉट इट इन दी ओपन्ट बिकोज लोग सोचते है उस बारे में",
+    "language": "Hindi",
+    "avg_logprob": -0.198,
+    "no_speech": 0.0
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_004_YOUTUBEREVIEWS_0661",
+  "group": "CS",
+  "cat": "YOUTUBEREVIEWS",
+  "speaker": "YOUTUBEREVIEWSSPEAKER_004",
+  "file": "real\\clips\\CS_SPEAKER_004_YOUTUBEREVIEWS_0661.ogg",
+  "ref": "کرنا تو یہی چاہیے کہ بھئی چل، ابھی چل، جا کے confess کر۔ right تو یہ ہے۔ but usually life میں",
+  "dur": 6.0,
+  "text": "evi chal opite par sakvan karavai karani. aj vali matalab hai logon ko bat karane ke lie sharada karana chahie tha.",
+  "language": "Hindi",
+  "avg_logprob": -1.312,
+  "no_speech": 0.012,
+  "passes": [
+   {
+    "text": "एवि चल ओपिटे पर सक्वान करवाई करनी. आज वाली मतलब है लोगों को बात करने के लिए शरादा करना चाहिए था.",
+    "language": "Hindi",
+    "avg_logprob": -1.312,
+    "no_speech": 0.012
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_005_YOUTUBEREVIEWS_0815",
+  "group": "CS",
+  "cat": "YOUTUBEREVIEWS",
+  "speaker": "YOUTUBEREVIEWSSPEAKER_005",
+  "file": "real\\clips\\CS_SPEAKER_005_YOUTUBEREVIEWS_0815.ogg",
+  "ref": "Now that I've said it. مجھے لگا تھا میں نے بولا تھا",
+  "dur": 3.23,
+  "text": "ab main ise bola tha।",
+  "language": "Hindi",
+  "avg_logprob": -0.485,
+  "no_speech": 0.006,
+  "passes": [
+   {
+    "text": "अब मैं इसे बोला था।",
+    "language": "Hindi",
+    "avg_logprob": -0.485,
+    "no_speech": 0.006
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_000_YOUTUBEREVIEWS_0172",
+  "group": "CS",
+  "cat": "YOUTUBEREVIEWS",
+  "speaker": "YOUTUBEREVIEWSSPEAKER_000",
+  "file": "real\\clips\\CS_SPEAKER_000_YOUTUBEREVIEWS_0172.ogg",
+  "ref": "اسی لیے یہ ریزسٹ کر رہی ہے ابھی لیکن when she gets enough reasoning, enough proof of his dedication and devotion, she'll give in.",
+  "dur": 10.0,
+  "text": "isaki lie ye rijist kar rahi hai abhi, lekin ven shi gets inaf rijaning, inaf pruf af his dedikeshan aur divoshan shi lige ven.",
+  "language": "Hindi",
+  "avg_logprob": -0.175,
+  "no_speech": 0.001,
+  "passes": [
+   {
+    "text": "इसकी लिए ये रिजिस्ट कर रही है अभी, लेकिन वेन शी गेट्स इनफ रीजनिंग, इनफ प्रूफ अफ हिस डेडिकेशन और डिवोशन शी लिगे वेन.",
+    "language": "Hindi",
+    "avg_logprob": -0.175,
+    "no_speech": 0.001
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_001_YOUTUBEREVIEWS_0315",
+  "group": "CS",
+  "cat": "YOUTUBEREVIEWS",
+  "speaker": "YOUTUBEREVIEWSSPEAKER_001",
+  "file": "real\\clips\\CS_SPEAKER_001_YOUTUBEREVIEWS_0315.ogg",
+  "ref": "It's a mammoth house. ٹھیک ہے. Fida drives an Alto.",
+  "dur": 5.0,
+  "text": "it's a mammoth house. thik hai? fidar drives an altau.",
+  "language": "Hindi",
+  "avg_logprob": -0.485,
+  "no_speech": 0.003,
+  "passes": [
+   {
+    "text": "It's a mammoth house. ठीक है? फिदर drives an Altau.",
+    "language": "Hindi",
+    "avg_logprob": -0.485,
+    "no_speech": 0.003
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_004_YOUTUBEREVIEWS_0656",
+  "group": "CS",
+  "cat": "YOUTUBEREVIEWS",
+  "speaker": "YOUTUBEREVIEWSSPEAKER_004",
+  "file": "real\\clips\\CS_SPEAKER_004_YOUTUBEREVIEWS_0656.ogg",
+  "ref": "دو تین لگانی ہوتی ہیں، وہ لگاتا بیٹھ کے۔ چاہے وہ office میں ہو، چاہے گھر پہ ہو۔",
+  "dur": 4.81,
+  "text": "do tin lagani hoti hai vo lagata hai baithake, chahie vo ofis men ho, chahie ghar pe ho,",
+  "language": "Hindi",
+  "avg_logprob": -0.11,
+  "no_speech": 0.018,
+  "passes": [
+   {
+    "text": "दो तीन लगानी होती है वो लगाता है बैठके, चाहिए वो ऑफिस में हो, चाहिए घर पे हो,",
+    "language": "Hindi",
+    "avg_logprob": -0.11,
+    "no_speech": 0.018
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_005_YOUTUBEREVIEWS_0857",
+  "group": "CS",
+  "cat": "YOUTUBEREVIEWS",
+  "speaker": "YOUTUBEREVIEWSSPEAKER_005",
+  "file": "real\\clips\\CS_SPEAKER_005_YOUTUBEREVIEWS_0857.ogg",
+  "ref": "چاہیے ہوتا ہے کچھ لوگوں کو، آپ کی میموری شارپ ہے۔ ہم لوگ بہت اولڈ لوگوں کو نہیں نہیں نہیں میرے خیال with them",
+  "dur": 7.02,
+  "text": "chahie hota hai kuchh logon ko apaki memari shab hai ham log bahut ol logon ko chahie hain. nahin, nahin, nahin, mere ghar.",
+  "language": "Hindi",
+  "avg_logprob": -0.178,
+  "no_speech": 0.012,
+  "passes": [
+   {
+    "text": "चाहिए होता है कुछ लोगों को आपकी मेमरी शाब है हम लोग बहुत ओल लोगों को चाहिए हैं. नहीं, नहीं, नहीं, मेरे घर.",
+    "language": "Hindi",
+    "avg_logprob": -0.178,
+    "no_speech": 0.012
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_000_YOUTUBEREVIEWS_0211",
+  "group": "CS",
+  "cat": "YOUTUBEREVIEWS",
+  "speaker": "YOUTUBEREVIEWSSPEAKER_000",
+  "file": "real\\clips\\CS_SPEAKER_000_YOUTUBEREVIEWS_0211.ogg",
+  "ref": "unlikely ہے اور اس میں یہ ہوتا ہے کہ اس کی اپنی personality واپس bounce back",
+  "dur": 6.0,
+  "text": "unlikely",
+  "language": "Hindi",
+  "avg_logprob": -0.335,
+  "no_speech": 0.038,
+  "passes": [
+   {
+    "text": "unlikely",
+    "language": "Hindi",
+    "avg_logprob": -0.335,
+    "no_speech": 0.038
+   }
+  ]
+ },
+ {
+  "id": "CS_SPEAKER_001_YOUTUBEREVIEWS_0502",
+  "group": "CS",
+  "cat": "YOUTUBEREVIEWS",
+  "speaker": "YOUTUBEREVIEWSSPEAKER_001",
+  "file": "real\\clips\\CS_SPEAKER_001_YOUTUBEREVIEWS_0502.ogg",
+  "ref": "کیونکہ ایک actor میں تو یہ بھی ہے نا کہ یار بارہ گھنٹے کی shift کوئی سولہ چودہ گھنٹے کی shift کوئی پتا ہی نہیں ہے جانے کا time ہے آنے کا time ہی نہیں ہے۔",
+  "dur": 9.0,
+  "text": "agar ektar men yah bhi hai yar bara ghnte ki shivt ko bara sola chora ghnte ki shivt koi pata hi nahin hai jane ka taim hane ka taim hi nahin hai",
+  "language": "Hindi",
+  "avg_logprob": -0.175,
+  "no_speech": 0.017,
+  "passes": [
+   {
+    "text": "अगर एक्टर में यह भी है यार बारा घंटे की शिव्ट को बारा सोला चोड़ा घंटे की शिव्ट कोई पता ही नहीं है जाने का टाइम हाने का टाइम ही नहीं है",
+    "language": "Hindi",
+    "avg_logprob": -0.175,
+    "no_speech": 0.017
+   }
+  ]
+ }
+]

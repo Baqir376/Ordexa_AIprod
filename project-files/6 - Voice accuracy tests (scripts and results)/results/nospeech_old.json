@@ -1,0 +1,420 @@
+[
+ {
+  "id": "N00_nospeech",
+  "group": "none",
+  "cond": "AirConditioner_3",
+  "items": [],
+  "file": "clips/N00_nospeech.ogg",
+  "text": "ご視聴ありがとうございました。",
+  "language": "Japanese",
+  "avg_logprob": -0.331,
+  "no_speech": 0.198,
+  "passes": [
+   {
+    "text": "ご視聴ありがとうございました。",
+    "language": "Japanese",
+    "avg_logprob": -0.331,
+    "no_speech": 0.198
+   }
+  ]
+ },
+ {
+  "id": "N01_nospeech",
+  "group": "none",
+  "cond": "AirConditioner_8",
+  "items": [],
+  "file": "clips/N01_nospeech.ogg",
+  "text": "Urdan is a small town in the north of the city.",
+  "language": "Norwegian Nynorsk",
+  "avg_logprob": -0.369,
+  "no_speech": 0.18,
+  "passes": [
+   {
+    "text": "Urdan is a small town in the north of the city.",
+    "language": "Norwegian Nynorsk",
+    "avg_logprob": -0.369,
+    "no_speech": 0.18
+   }
+  ]
+ },
+ {
+  "id": "N02_nospeech",
+  "group": "none",
+  "cond": "AirportAnnouncements_1",
+  "items": [],
+  "file": "clips/N02_nospeech.ogg",
+  "text": "Urdan is a local store in Urdan, Udh, Udh.",
+  "language": "Norwegian Nynorsk",
+  "avg_logprob": -0.698,
+  "no_speech": 0.142,
+  "passes": [
+   {
+    "text": "Urdan is a local store in Urdan, Udh, Udh.",
+    "language": "Norwegian Nynorsk",
+    "avg_logprob": -0.698,
+    "no_speech": 0.142
+   }
+  ]
+ },
+ {
+  "id": "N03_nospeech",
+  "group": "none",
+  "cond": "Babble_1",
+  "items": [],
+  "file": "clips/N03_nospeech.ogg",
+  "text": "Uit de tap is een draad op de kiezer.",
+  "language": "Dutch",
+  "avg_logprob": -1.023,
+  "no_speech": 0.297,
+  "passes": [
+   {
+    "text": "Uit de tap is een draad op de kiezer.",
+    "language": "Dutch",
+    "avg_logprob": -1.023,
+    "no_speech": 0.297
+   }
+  ]
+ },
+ {
+  "id": "N04_nospeech",
+  "group": "none",
+  "cond": "Babble_3",
+  "items": [],
+  "file": "clips/N04_nospeech.ogg",
+  "text": "Uts like a box, dabba, patta, strip, carton, botal.",
+  "language": "English",
+  "avg_logprob": -0.695,
+  "no_speech": 0.246,
+  "passes": [
+   {
+    "text": "Uts like a box, dabba, patta, strip, carton, botal.",
+    "language": "English",
+    "avg_logprob": -0.695,
+    "no_speech": 0.246
+   }
+  ]
+ },
+ {
+  "id": "N05_nospeech",
+  "group": "none",
+  "cond": "Babble_4",
+  "items": [],
+  "file": "clips/N05_nospeech.ogg",
+  "text": "Por esto es como... Ya en 60-70.",
+  "language": "Spanish",
+  "avg_logprob": -0.712,
+  "no_speech": 0.088,
+  "passes": [
+   {
+    "text": "Por esto es como... Ya en 60-70.",
+    "language": "Spanish",
+    "avg_logprob": -0.712,
+    "no_speech": 0.088
+   }
+  ]
+ },
+ {
+  "id": "N06_nospeech",
+  "group": "none",
+  "cond": "Babble_5",
+  "items": [],
+  "file": "clips/N06_nospeech.ogg",
+  "text": "Thank you.",
+  "language": "English",
+  "avg_logprob": -0.84,
+  "no_speech": 0.199,
+  "passes": [
+   {
+    "text": "Thank you.",
+    "language": "English",
+    "avg_logprob": -0.84,
+    "no_speech": 0.199
+   }
+  ]
+ },
+ {
+  "id": "N07_nospeech",
+  "group": "none",
+  "cond": "Bus_1",
+  "items": [],
+  "file": "clips/N07_nospeech.ogg",
+  "text": "Thank you for watching!",
+  "language": "Norwegian Nynorsk",
+  "avg_logprob": -0.516,
+  "no_speech": 0.108,
+  "passes": [
+   {
+    "text": "Thank you for watching!",
+    "language": "Norwegian Nynorsk",
+    "avg_logprob": -0.516,
+    "no_speech": 0.108
+   }
+  ]
+ },
+ {
+  "id": "N08_nospeech",
+  "group": "none",
+  "cond": "Cafe_1",
+  "items": [],
+  "file": "clips/N08_nospeech.ogg",
+  "text": "ご視聴ありがとうございました。",
+  "language": "Japanese",
+  "avg_logprob": -0.53,
+  "no_speech": 0.312,
+  "passes": [
+   {
+    "text": "ご視聴ありがとうございました。",
+    "language": "Japanese",
+    "avg_logprob": -0.53,
+    "no_speech": 0.312
+   }
+  ]
+ },
+ {
+  "id": "N09_nospeech",
+  "group": "none",
+  "cond": "CafeTeria_1",
+  "items": [],
+  "file": "clips/N09_nospeech.ogg",
+  "text": "Grazie.",
+  "language": "Italian",
+  "avg_logprob": -0.607,
+  "no_speech": 0.321,
+  "passes": [
+   {
+    "text": "Grazie.",
+    "language": "Italian",
+    "avg_logprob": -0.607,
+    "no_speech": 0.321
+   }
+  ]
+ },
+ {
+  "id": "N10_nospeech",
+  "group": "none",
+  "cond": "Car_1",
+  "items": [],
+  "file": "clips/N10_nospeech.ogg",
+  "text": "Thank you for watching.",
+  "language": "Norwegian Nynorsk",
+  "avg_logprob": -0.384,
+  "no_speech": 0.302,
+  "passes": [
+   {
+    "text": "Thank you for watching.",
+    "language": "Norwegian Nynorsk",
+    "avg_logprob": -0.384,
+    "no_speech": 0.302
+   }
+  ]
+ },
+ {
+  "id": "N11_nospeech",
+  "group": "none",
+  "cond": "Metro_1",
+  "items": [],
+  "file": "clips/N11_nospeech.ogg",
+  "text": "Passenger, Passenger.",
+  "language": "Norwegian Nynorsk",
+  "avg_logprob": -0.738,
+  "no_speech": 0.169,
+  "passes": [
+   {
+    "text": "Passenger, Passenger.",
+    "language": "Norwegian Nynorsk",
+    "avg_logprob": -0.738,
+    "no_speech": 0.169
+   }
+  ]
+ },
+ {
+  "id": "N12_nospeech",
+  "group": "none",
+  "cond": "Neighbor_1",
+  "items": [],
+  "file": "clips/N12_nospeech.ogg",
+  "text": "A 10 inch like a, I mean, get you a trucker in, put underneath there, weld in the, need to get with my brother,",
+  "language": "English",
+  "avg_logprob": -0.398,
+  "no_speech": 0.024,
+  "passes": [
+   {
+    "text": "A 10 inch like a, I mean, get you a trucker in, put underneath there, weld in the, need to get with my brother,",
+    "language": "English",
+    "avg_logprob": -0.398,
+    "no_speech": 0.024
+   }
+  ]
+ },
+ {
+  "id": "N13_nospeech",
+  "group": "none",
+  "cond": "Neighbor_3",
+  "items": [],
+  "file": "clips/N13_nospeech.ogg",
+  "text": "And falling into deep depressions and things like that because they,",
+  "language": "English",
+  "avg_logprob": -0.312,
+  "no_speech": 0.003,
+  "passes": [
+   {
+    "text": "And falling into deep depressions and things like that because they,",
+    "language": "English",
+    "avg_logprob": -0.312,
+    "no_speech": 0.003
+   }
+  ]
+ },
+ {
+  "id": "N14_nospeech",
+  "group": "none",
+  "cond": "Restaurant_1",
+  "items": [],
+  "file": "clips/N14_nospeech.ogg",
+  "text": "Untertitelung des ZDF, 2020",
+  "language": "German",
+  "avg_logprob": -0.157,
+  "no_speech": 0.341,
+  "passes": [
+   {
+    "text": "Untertitelung des ZDF, 2020",
+    "language": "German",
+    "avg_logprob": -0.157,
+    "no_speech": 0.341
+   }
+  ]
+ },
+ {
+  "id": "N15_nospeech",
+  "group": "none",
+  "cond": "ShuttingDoor_4",
+  "items": [],
+  "file": "clips/N15_nospeech.ogg",
+  "text": "Thank you for watching.",
+  "language": "English",
+  "avg_logprob": -0.479,
+  "no_speech": 0.225,
+  "passes": [
+   {
+    "text": "Thank you for watching.",
+    "language": "English",
+    "avg_logprob": -0.479,
+    "no_speech": 0.225
+   }
+  ]
+ },
+ {
+  "id": "N16_nospeech",
+  "group": "none",
+  "cond": "Square_1",
+  "items": [],
+  "file": "clips/N16_nospeech.ogg",
+  "text": "Thank you for watching.",
+  "language": "Norwegian Nynorsk",
+  "avg_logprob": -0.607,
+  "no_speech": 0.347,
+  "passes": [
+   {
+    "text": "Thank you for watching.",
+    "language": "Norwegian Nynorsk",
+    "avg_logprob": -0.607,
+    "no_speech": 0.347
+   }
+  ]
+ },
+ {
+  "id": "N17_nospeech",
+  "group": "none",
+  "cond": "Station_1",
+  "items": [],
+  "file": "clips/N17_nospeech.ogg",
+  "text": "The",
+  "language": "Norwegian Nynorsk",
+  "avg_logprob": -1.435,
+  "no_speech": 0.385,
+  "passes": [
+   {
+    "text": "The",
+    "language": "Norwegian Nynorsk",
+    "avg_logprob": -1.435,
+    "no_speech": 0.385
+   }
+  ]
+ },
+ {
+  "id": "N18_nospeech",
+  "group": "none",
+  "cond": "Traffic_1",
+  "items": [],
+  "file": "clips/N18_nospeech.ogg",
+  "text": "The",
+  "language": "Norwegian Nynorsk",
+  "avg_logprob": -2.307,
+  "no_speech": 0.219,
+  "passes": [
+   {
+    "text": "The",
+    "language": "Norwegian Nynorsk",
+    "avg_logprob": -2.307,
+    "no_speech": 0.219
+   }
+  ]
+ },
+ {
+  "id": "N19_nospeech",
+  "group": "none",
+  "cond": "VacuumCleaner_1",
+  "items": [],
+  "file": "clips/N19_nospeech.ogg",
+  "text": "The",
+  "language": "Norwegian Nynorsk",
+  "avg_logprob": -2.386,
+  "no_speech": 0.216,
+  "passes": [
+   {
+    "text": "The",
+    "language": "Norwegian Nynorsk",
+    "avg_logprob": -2.386,
+    "no_speech": 0.216
+   }
+  ]
+ },
+ {
+  "id": "S0_nospeech",
+  "group": "none",
+  "cond": "silence",
+  "items": [],
+  "file": "clips/S0_nospeech.ogg",
+  "text": ".",
+  "language": "English",
+  "avg_logprob": -0.248,
+  "no_speech": 0.062,
+  "passes": [
+   {
+    "text": ".",
+    "language": "English",
+    "avg_logprob": -0.248,
+    "no_speech": 0.062
+   }
+  ]
+ },
+ {
+  "id": "S1_nospeech",
+  "group": "none",
+  "cond": "silence",
+  "items": [],
+  "file": "clips/S1_nospeech.ogg",
+  "text": "Udvisa",
+  "language": "Norwegian Nynorsk",
+  "avg_logprob": -1.503,
+  "no_speech": 0.017,
+  "passes": [
+   {
+    "text": "Udvisa",
+    "language": "Norwegian Nynorsk",
+    "avg_logprob": -1.503,
+    "no_speech": 0.017
+   }
+  ]
+ }
+]

@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "U01_street",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "street",
+  "text": "Assalamu alaikum, 10 boxes of Augmentin and 5 boxes of Risek.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_street.ogg",
+  "noise": "AirConditioner_3",
+  "snr": 6.2,
+  "language": "Hindi",
+  "avg_logprob": -0.484,
+  "no_speech": 0.112,
+  "passes": [
+   {
+    "text": "Assalamu alaikum, 10 boxes of Augmentin and 5 boxes of Risek.",
+    "language": "Hindi",
+    "avg_logprob": -0.484,
+    "no_speech": 0.112
+   }
+  ]
+ },
+ {
+  "id": "U02_street",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "street",
+  "text": "mujhe 20 pate fulli jal chahie aur 3 botal moti men.",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_street.ogg",
+  "noise": "Babble_4",
+  "snr": 3.6,
+  "language": "Hindi",
+  "avg_logprob": -0.06,
+  "no_speech": 0.085,
+  "passes": [
+   {
+    "text": "मुझे 20 पते फुल्ली जल चाहिए और 3 बोतल मोटी में.",
+    "language": "Hindi",
+    "avg_logprob": -0.06,
+    "no_speech": 0.085
+   }
+  ]
+ },
+ {
+  "id": "U03_street",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "street",
+  "text": "bhai jan, 50 dabbe diskrim aur 2 kartan sarveks aj sham tak pahuncha de।",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_street.ogg",
+  "noise": "AirportAnnouncements_1",
+  "snr": 7.3,
+  "language": "Hindi",
+  "avg_logprob": -0.171,
+  "no_speech": 0.01,
+  "passes": [
+   {
+    "text": "भाई जान, 50 दब्बे डिस्क्रीम और 2 कार्टन सर्वेक्स आज शाम तक पहुँचा दे।",
+    "language": "Hindi",
+    "avg_logprob": -0.171,
+    "no_speech": 0.01
+   }
+  ]
+ },
+ {
+  "id": "U04_street",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "street",
+  "text": "Iqdaba, Nixin, Chalice, Ochal, Dabbe, Velocid.",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_street.ogg",
+  "noise": "Cafe_1",
+  "snr": 4.1,
+  "language": "English",
+  "avg_logprob": -0.629,
+  "no_speech": 0.078,
+  "passes": [
+   {
+    "text": "Iqdaba, Nixin, Chalice, Ochal, Dabbe, Velocid.",
+    "language": "English",
+    "avg_logprob": -0.629,
+    "no_speech": 0.078
+   }
+  ]
+ },
+ {
+  "id": "U05_street",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "street",
+  "text": "15 bottle Ventoline syrup and 6 bottle Mucin.",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_street.ogg",
+  "noise": "AirportAnnouncements_1",
+  "snr": 5.4,
+  "language": "Hindi",
+  "avg_logprob": -0.595,
+  "no_speech": 0.093,
+  "passes": [
+   {
+    "text": "15 bottle Ventoline syrup and 6 bottle Mucin.",
+    "language": "Hindi",
+    "avg_logprob": -0.595,
+    "no_speech": 0.093
+   }
+  ]
+ },
+ {
+  "id": "U06_street",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "street",
+  "text": "Kullirisit 500 wali 8 dabbe or li floks 12 dabbe.",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_street.ogg",
+  "noise": "Neighbor_3",
+  "snr": 4.7,
+  "language": "English",
+  "avg_logprob": -0.422,
+  "no_speech": 0.023,
+  "passes": [
+   {
+    "text": "Kullirisit 500 wali 8 dabbe or li floks 12 dabbe.",
+    "language": "English",
+    "avg_logprob": -0.422,
+    "no_speech": 0.023
+   }
+  ]
+ },
+ {
+  "id": "U07_street",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "street",
+  "text": "30 ڈب گلوکوکچ اور 10 ڈب کونیکور 5 میلی گران",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_street.ogg",
+  "noise": "CafeTeria_1",
+  "snr": 5.3,
+  "language": "Urdu",
+  "avg_logprob": -0.31,
+  "no_speech": 0.018,
+  "passes": [
+   {
+    "text": "30 ڈب گلوکوکچ اور 10 ڈب کونیکور 5 میلی گران",
+    "language": "Urdu",
+    "avg_logprob": -0.31,
+    "no_speech": 0.018
+   }
+  ]
+ },
+ {
+  "id": "U08_street",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "street",
+  "text": "ہائی پچھلی دفعہ والا آردر بس اس میں سات دبے لوپن زیادہ کردی۔",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_street.ogg",
+  "noise": "Babble_1",
+  "snr": 4.9,
+  "language": "Urdu",
+  "avg_logprob": -0.342,
+  "no_speech": 0.015,
+  "passes": [
+   {
+    "text": "ہائی پچھلی دفعہ والا آردر بس اس میں سات دبے لوپن زیادہ کردی۔",
+    "language": "Urdu",
+    "avg_logprob": -0.342,
+    "no_speech": 0.015
+   }
+  ]
+ },
+ {
+  "id": "U09_street",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "street",
+  "text": "novidate ki 25 goliyon vale do dabbe aur polifax ki char diye।",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_street.ogg",
+  "noise": "AirportAnnouncements_1",
+  "snr": 6.4,
+  "language": "Hindi",
+  "avg_logprob": -0.209,
+  "no_speech": 0.035,
+  "passes": [
+   {
+    "text": "Novidate की 25 गोलियों वाले दो डब्बे और Polifax की चार दिये।",
+    "language": "Hindi",
+    "avg_logprob": -0.209,
+    "no_speech": 0.035
+   }
+  ]
+ },
+ {
+  "id": "U10_street",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "street",
+  "text": "gyosukum ki ma botalen aur barufan sirap ki sath botalen bhej do।",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_street.ogg",
+  "noise": "AirConditioner_8",
+  "snr": 6.7,
+  "language": "Hindi",
+  "avg_logprob": -0.197,
+  "no_speech": 0.015,
+  "passes": [
+   {
+    "text": "ग्योसुकूम की मा बोतलें और बरुफन सिरप की साथ बोतलें भेज दो।",
+    "language": "Hindi",
+    "avg_logprob": -0.197,
+    "no_speech": 0.015
+   }
+  ]
+ },
+ {
+  "id": "U11_street",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "street",
+  "text": "rej kis ke sopate aur lipi jet ke 20 gabde?",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_street.ogg",
+  "noise": "Babble_4",
+  "snr": 6.3,
+  "language": "Hindi",
+  "avg_logprob": -0.291,
+  "no_speech": 0.111,
+  "passes": [
+   {
+    "text": "रेज किस के सोपते और लिपी जेट के 20 गब्डे?",
+    "language": "Hindi",
+    "avg_logprob": -0.291,
+    "no_speech": 0.111
+   }
+  ]
+ },
+ {
+  "id": "U12_street",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "street",
+  "text": "cefspan 400 ke 6 dabbe jaldi bhejana.",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_street.ogg",
+  "noise": "Babble_4",
+  "snr": 7.3,
+  "language": "Hindi",
+  "avg_logprob": -0.232,
+  "no_speech": 0.033,
+  "passes": [
+   {
+    "text": "Cefspan 400 के 6 डब्बे जल्दी भेजना.",
+    "language": "Hindi",
+    "avg_logprob": -0.232,
+    "no_speech": 0.033
+   }
+  ]
+ },
+ {
+  "id": "U13_street",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "street",
+  "text": "amokasi 500 ke 3 dabde aur daikaloran jel ke 10 pes.",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_street.ogg",
+  "noise": "AirportAnnouncements_1",
+  "snr": 3.1,
+  "language": "Hindi",
+  "avg_logprob": -0.275,
+  "no_speech": 0.013,
+  "passes": [
+   {
+    "text": "Amokasi 500 के 3 डब्डे और डाइकलोरान जेल के 10 पेस.",
+    "language": "Hindi",
+    "avg_logprob": -0.275,
+    "no_speech": 0.013
+   }
+  ]
+ },
+ {
+  "id": "U14_street",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "street",
+  "text": "Voren 50, 15 box, MotiLem 4 box.",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_street.ogg",
+  "noise": "Babble_3",
+  "snr": 4.3,
+  "language": "Hindi",
+  "avg_logprob": -0.725,
+  "no_speech": 0.017,
+  "passes": [
+   {
+    "text": "Voren 50, 15 box, MotiLem 4 box.",
+    "language": "Hindi",
+    "avg_logprob": -0.725,
+    "no_speech": 0.017
+   }
+  ]
+ },
+ {
+  "id": "R01_street",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "street",
+  "text": "Aslam o Alaikum Bhai, 10 box Augmentin or 5 box Nexum H Duplex.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_street.ogg",
+  "noise": "Babble_1",
+  "snr": 6.8,
+  "language": "English",
+  "avg_logprob": -0.369,
+  "no_speech": 0.066,
+  "passes": [
+   {
+    "text": "Aslam o Alaikum Bhai, 10 box Augmentin or 5 box Nexum H Duplex.",
+    "language": "English",
+    "avg_logprob": -0.369,
+    "no_speech": 0.066
+   }
+  ]
+ },
+ {
+  "id": "R02_street",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "street",
+  "text": "FLAGYL 20, MOTILIUM 3, urgent.",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_street.ogg",
+  "noise": "AirConditioner_3",
+  "snr": 7.7,
+  "language": "Hindi",
+  "avg_logprob": -0.554,
+  "no_speech": 0.052,
+  "passes": [
+   {
+    "text": "FLAGYL 20, MOTILIUM 3, urgent.",
+    "language": "Hindi",
+    "avg_logprob": -0.554,
+    "no_speech": 0.052
+   }
+  ]
+ },
+ {
+  "id": "R03_street",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "street",
+  "text": "bhai jan 12 kartan disprin aur 8 boks velosef aj hi sent kar de।",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_street.ogg",
+  "noise": "AirConditioner_3",
+  "snr": 7.3,
+  "language": "Hindi",
+  "avg_logprob": -0.148,
+  "no_speech": 0.035,
+  "passes": [
+   {
+    "text": "भाई जान 12 कार्टन डिस्प्रिन और 8 बॉक्स वेलोसेफ आज ही सेंट कर दे।",
+    "language": "Hindi",
+    "avg_logprob": -0.148,
+    "no_speech": 0.035
+   }
+  ]
+ },
+ {
+  "id": "R04_street",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "street",
+  "text": "Ventolin syrup 6 bottle, Nucin 4 bottle or Gaviscon 2 bottle.",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_street.ogg",
+  "noise": "Square_1",
+  "snr": 4.2,
+  "language": "English",
+  "avg_logprob": -0.334,
+  "no_speech": 0.021,
+  "passes": [
+   {
+    "text": "Ventolin syrup 6 bottle, Nucin 4 bottle or Gaviscon 2 bottle.",
+    "language": "English",
+    "avg_logprob": -0.334,
+    "no_speech": 0.021
+   }
+  ]
+ },
+ {
+  "id": "R05_street",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "street",
+  "text": "Clarisid 500 Bali 3 W or Leflox 250 K15 box.",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_street.ogg",
+  "noise": "Metro_1",
+  "snr": 5.5,
+  "language": "English",
+  "avg_logprob": -0.543,
+  "no_speech": 0.033,
+  "passes": [
+   {
+    "text": "Clarisid 500 Bali 3 W or Leflox 250 K15 box.",
+    "language": "English",
+    "avg_logprob": -0.543,
+    "no_speech": 0.033
+   }
+  ]
+ },
+ {
+  "id": "R06_street",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "street",
+  "text": "Glucophage 30 box, Concord 10 box, Loprin 7 box.",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_street.ogg",
+  "noise": "ShuttingDoor_4",
+  "snr": 5.2,
+  "language": "Hindi",
+  "avg_logprob": -0.321,
+  "no_speech": 0.01,
+  "passes": [
+   {
+    "text": "Glucophage 30 box, Concord 10 box, Loprin 7 box.",
+    "language": "Hindi",
+    "avg_logprob": -0.321,
+    "no_speech": 0.01
+   }
+  ]
+ },
+ {
+  "id": "R07_street",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "street",
+  "text": "2-10 Dibbe Augmentin and 5 Dibbe Risek.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_street.ogg",
+  "noise": "Cafe_1",
+  "snr": 3.6,
+  "language": "Hindi",
+  "avg_logprob": -0.461,
+  "no_speech": 0.038,
+  "passes": [
+   {
+    "text": "2-10 Dibbe Augmentin and 5 Dibbe Risek.",
+    "language": "Hindi",
+    "avg_logprob": -0.461,
+    "no_speech": 0.038
+   }
+  ]
+ },
+ {
+  "id": "R08_street",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "street",
+  "text": "20 patte flejan aur 3 botan mortiliyam chahie।",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_street.ogg",
+  "noise": "Babble_5",
+  "snr": 5.4,
+  "language": "Hindi",
+  "avg_logprob": -0.217,
+  "no_speech": 0.022,
+  "passes": [
+   {
+    "text": "20 पत्ते फ्लेजन और 3 बोतन मोर्तिलियम चाहिए।",
+    "language": "Hindi",
+    "avg_logprob": -0.217,
+    "no_speech": 0.022
+   }
+  ]
+ },
+ {
+  "id": "R09_street",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "street",
+  "text": "2 boxes of Novidat and 4 tubes of Polyfax.",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_street.ogg",
+  "noise": "Square_1",
+  "snr": 6.6,
+  "language": "Hindi",
+  "avg_logprob": -0.368,
+  "no_speech": 0.032,
+  "passes": [
+   {
+    "text": "2 boxes of Novidat and 4 tubes of Polyfax.",
+    "language": "Hindi",
+    "avg_logprob": -0.368,
+    "no_speech": 0.032
+   }
+  ]
+ },
+ {
+  "id": "R10_street",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "street",
+  "text": "50 box of Surbex and 7 bottles of Brufen syrup.",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_street.ogg",
+  "noise": "AirConditioner_3",
+  "snr": 4.9,
+  "language": "Hindi",
+  "avg_logprob": -0.359,
+  "no_speech": 0.025,
+  "passes": [
+   {
+    "text": "50 box of Surbex and 7 bottles of Brufen syrup.",
+    "language": "Hindi",
+    "avg_logprob": -0.359,
+    "no_speech": 0.025
+   }
+  ]
+ },
+ {
+  "id": "E01_street",
+  "utt": "E01",
+  "group": "english",
+  "cond": "street",
+  "text": "Hello, please send 10 boxes of augmentin and 5 boxes of Risek.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_street.ogg",
+  "noise": "VacuumCleaner_1",
+  "snr": 5.3,
+  "language": "English",
+  "avg_logprob": -0.202,
+  "no_speech": 0.028,
+  "passes": [
+   {
+    "text": "Hello, please send 10 boxes of augmentin and 5 boxes of Risek.",
+    "language": "English",
+    "avg_logprob": -0.202,
+    "no_speech": 0.028
+   }
+  ]
+ },
+ {
+  "id": "E02_street",
+  "utt": "E02",
+  "group": "english",
+  "cond": "street",
+  "text": "I need 20 strips of flagyl and 3 bottles of motilium.",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_street.ogg",
+  "noise": "Metro_1",
+  "snr": 5.0,
+  "language": "English",
+  "avg_logprob": -0.165,
+  "no_speech": 0.018,
+  "passes": [
+   {
+    "text": "I need 20 strips of flagyl and 3 bottles of motilium.",
+    "language": "English",
+    "avg_logprob": -0.165,
+    "no_speech": 0.018
+   }
+  ]
+ },
+ {
+  "id": "E03_street",
+  "utt": "E03",
+  "group": "english",
+  "cond": "street",
+  "text": "Send 50 boxes of this print and 2 cartons of Surbex by this evening.",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_street.ogg",
+  "noise": "Babble_1",
+  "snr": 4.5,
+  "language": "English",
+  "avg_logprob": -0.273,
+  "no_speech": 0.014,
+  "passes": [
+   {
+    "text": "Send 50 boxes of this print and 2 cartons of Surbex by this evening.",
+    "language": "English",
+    "avg_logprob": -0.273,
+    "no_speech": 0.014
+   }
+  ]
+ },
+ {
+  "id": "E04_street",
+  "utt": "E04",
+  "group": "english",
+  "cond": "street",
+  "text": "One box of Nexum 40 and four boxes of VeloCiv Kleens.",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_street.ogg",
+  "noise": "Babble_3",
+  "snr": 3.8,
+  "language": "English",
+  "avg_logprob": -0.359,
+  "no_speech": 0.037,
+  "passes": [
+   {
+    "text": "One box of Nexum 40 and four boxes of VeloCiv Kleens.",
+    "language": "English",
+    "avg_logprob": -0.359,
+    "no_speech": 0.037
+   }
+  ]
+ },
+ {
+  "id": "E05_street",
+  "utt": "E05",
+  "group": "english",
+  "cond": "street",
+  "text": "15 bottles of Ventolin Syrup and 6 bottles of Nuclein.",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_street.ogg",
+  "noise": "Station_1",
+  "snr": 4.7,
+  "language": "English",
+  "avg_logprob": -0.371,
+  "no_speech": 0.015,
+  "passes": [
+   {
+    "text": "15 bottles of Ventolin Syrup and 6 bottles of Nuclein.",
+    "language": "English",
+    "avg_logprob": -0.371,
+    "no_speech": 0.015
+   }
+  ]
+ },
+ {
+  "id": "E06_street",
+  "utt": "E06",
+  "group": "english",
+  "cond": "street",
+  "text": "8 boxes of claricid, 512 boxes of leflox.",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_street.ogg",
+  "noise": "AirConditioner_8",
+  "snr": 5.0,
+  "language": "English",
+  "avg_logprob": -0.305,
+  "no_speech": 0.026,
+  "passes": [
+   {
+    "text": "8 boxes of claricid, 512 boxes of leflox.",
+    "language": "English",
+    "avg_logprob": -0.305,
+    "no_speech": 0.026
+   }
+  ]
+ },
+ {
+  "id": "E07_street",
+  "utt": "E07",
+  "group": "english",
+  "cond": "street",
+  "text": "30 boxes of Glucophage and 10 boxes of Concord.",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_street.ogg",
+  "noise": "Bus_1",
+  "snr": 5.9,
+  "language": "English",
+  "avg_logprob": -0.276,
+  "no_speech": 0.022,
+  "passes": [
+   {
+    "text": "30 boxes of Glucophage and 10 boxes of Concord.",
+    "language": "English",
+    "avg_logprob": -0.276,
+    "no_speech": 0.022
+   }
+  ]
+ },
+ {
+  "id": "E08_street",
+  "utt": "E08",
+  "group": "english",
+  "cond": "street",
+  "text": "Please add 7 boxes of Loprin to my last order.",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_street.ogg",
+  "noise": "Neighbor_1",
+  "snr": 7.0,
+  "language": "English",
+  "avg_logprob": -0.18,
+  "no_speech": 0.022,
+  "passes": [
+   {
+    "text": "Please add 7 boxes of Loprin to my last order.",
+    "language": "English",
+    "avg_logprob": -0.18,
+    "no_speech": 0.022
+   }
+  ]
+ },
+ {
+  "id": "E09_street",
+  "utt": "E09",
+  "group": "english",
+  "cond": "street",
+  "text": "9 bottles of Gaviscon and 7 bottles of Brufen syrup.",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_street.ogg",
+  "noise": "Station_1",
+  "snr": 3.6,
+  "language": "English",
+  "avg_logprob": -0.185,
+  "no_speech": 0.016,
+  "passes": [
+   {
+    "text": "9 bottles of Gaviscon and 7 bottles of Brufen syrup.",
+    "language": "English",
+    "avg_logprob": -0.185,
+    "no_speech": 0.016
+   }
+  ]
+ },
+ {
+  "id": "E10_street",
+  "utt": "E10",
+  "group": "english",
+  "cond": "street",
+  "text": "A hundred strips of Rijix and twenty boxes of Lippiget.",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_street.ogg",
+  "noise": "Bus_1",
+  "snr": 6.6,
+  "language": "English",
+  "avg_logprob": -0.382,
+  "no_speech": 0.029,
+  "passes": [
+   {
+    "text": "A hundred strips of Rijix and twenty boxes of Lippiget.",
+    "language": "English",
+    "avg_logprob": -0.382,
+    "no_speech": 0.029
+   }
+  ]
+ }
+]

@@ -1,0 +1,97 @@
+<template>
+  <style>
+@font-face { font-family: "IT"; src: url("assets/fonts/it-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "IT"; src: url("assets/fonts/it-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "IT"; src: url("assets/fonts/it-800.woff2") format("woff2"); font-weight: 800; }
+@font-face { font-family: "JBM"; src: url("assets/fonts/jbmono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "NQ"; src: url("assets/fonts/noto-nastaliq-urdu.woff2") format("woff2"); font-weight: 500; }
+#root { position: absolute; inset: 0; overflow: hidden; font-family: "IT", sans-serif; color: #141414; background: transparent; }
+#root > .fx { position: absolute; inset: 0; overflow: hidden; background: #f5f3ee; will-change: opacity; }
+#root .bgb { position: absolute; inset: 0; background: radial-gradient(900px 640px at 82% 12%, rgba(207,233,218,.75), transparent 70%), radial-gradient(800px 600px at 6% 96%, rgba(239,224,195,.7), transparent 70%); }
+#root .mono { font-family: "JBM", monospace; letter-spacing: .12em; text-transform: uppercase; }
+#root .g { background: linear-gradient(100deg, #0e7a4f 0%, #23b373 45%, #b08d57 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+#root .cap { position: absolute; font-weight: 800; letter-spacing: -.04em; line-height: 1.02; }
+#root .kick { position: absolute; font-size: 22px; color: #0e7a4f; }
+#root .ln { display: block; overflow: hidden; padding-bottom: .12em; margin-bottom: -.12em; }
+#root .ln > span { display: inline-block; }
+/* phone */
+#root .phone { position: absolute; width: 400px; height: 820px; border-radius: 66px; background: linear-gradient(145deg, #2b2b2b, #0b0b0b 40%, #1d1d1d); padding: 13px; box-shadow: 0 0 0 2px #3a3a3a inset, 0 80px 120px -50px rgba(0,0,0,.45), 0 30px 50px -30px rgba(0,0,0,.35); }
+#root .scr { position: relative; width: 100%; height: 100%; border-radius: 54px; overflow: hidden; background: #efeae2; }
+#root .isl { position: absolute; left: 50%; top: 12px; width: 118px; height: 34px; margin-left: -59px; border-radius: 20px; background: #000; z-index: 9; }
+#root .sb { height: 54px; display: flex; justify-content: space-between; align-items: center; padding: 8px 34px 0; font-weight: 600; font-size: 16px; background: #f7f6f3; }
+#root .hd { height: 66px; background: #f7f6f3; display: flex; align-items: center; gap: 12px; padding: 0 16px; border-bottom: 1px solid #e4e1da; }
+#root .av { width: 42px; height: 42px; border-radius: 50%; background: #c48b3a; color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 15px; }
+#root .hd b { display: block; font-size: 21px; font-weight: 600; }
+#root .hd small { font-size: 13px; color: #8b8a85; }
+#root .msgs { position: absolute; left: 12px; right: 12px; bottom: 78px; display: flex; flex-direction: column; gap: 9px; }
+#root .bb { max-width: 88%; padding: 11px 14px 8px; border-radius: 14px; font-size: 23px; line-height: 1.35; background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.08); align-self: flex-start; border-top-left-radius: 4px; }
+#root .bb.me { align-self: flex-end; background: #d9fdd3; border-top-left-radius: 14px; border-top-right-radius: 4px; }
+#root .bb small { display: block; text-align: right; font-size: 14px; color: #8b8a85; margin-top: 2px; }
+#root .inp { position: absolute; left: 0; right: 0; bottom: 0; height: 74px; background: #f7f6f3; display: flex; align-items: center; gap: 10px; padding: 0 14px 12px; }
+#root .inp div { flex: 1; height: 42px; border-radius: 21px; background: #fff; color: #a3a19b; font-size: 16px; display: flex; align-items: center; padding: 0 16px; }
+#root .inp i { width: 42px; height: 42px; border-radius: 50%; background: #25d366; }
+#root .pdf { display: flex; gap: 12px; align-items: center; width: 260px; }
+#root .pdf i { width: 38px; height: 46px; border-radius: 6px; background: #d9462b; color: #fff; font-style: normal; font-size: 11px; font-weight: 800; display: grid; place-items: center; }
+#root .pdf b { font-size: 20px; display: block; } #root .pdf span { font-size: 17px; color: #6f6d67; }
+/* real app frame */
+#root .app { position: absolute; left: 0; top: 0; width: 1584px; height: 961px; transform-origin: 0 0; }
+#root .app img { position: absolute; left: 0; top: 0; width: 1584px; height: 961px; }
+#root .hl { position: absolute; border-radius: 16px; border: 4px solid #23b373; box-shadow: 0 0 0 10px rgba(35,179,115,.18); opacity: 0; }
+#root .capcard { position: absolute; left: 90px; bottom: 80px; padding: 30px 40px; border-radius: 30px; background: rgba(20,20,20,.9); color: #f5f3ee; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); }
+#root .capcard b { display: block; font-size: 58px; font-weight: 800; letter-spacing: -.04em; line-height: 1.04; }
+#root .capcard span { display: block; font-size: 32px; font-weight: 600; color: #8ee6b8; margin-top: 10px; letter-spacing: -.02em; }
+
+
+#pn-ph { left: 140px; top: 180px; transform: scale(.82); transform-origin: 50% 50%; }
+#pn-c { left: 120px; top: 70px; font-size: 66px; white-space: nowrap; }
+#pn-w { position: absolute; left: 700px; top: 250px; width: 1100px; height: 520px; border-radius: 26px; background: #fff; overflow: hidden; box-shadow: 0 40px 80px -40px rgba(30,25,15,.3); }
+#pn-w .tb { height: 54px; background: #ecebe6; display: flex; align-items: center; gap: 9px; padding: 0 22px; font-size: 18px; color: #8a877f; }
+#pn-w .tb i { width: 14px; height: 14px; border-radius: 50%; background: #dcd8cf; }
+#pn-w .fd { margin: 30px 40px 20px; font-size: 22px; color: #8a877f; display: flex; gap: 16px; align-items: center; }
+#pn-w .fd b { width: 420px; height: 52px; border: 2px solid #dedbd3; border-radius: 12px; display: flex; align-items: center; padding: 0 16px; color: #141414; font-weight: 600; font-size: 24px; }
+#pn-w .tr { display: grid; grid-template-columns: 1fr 120px 150px; height: 74px; align-items: center; margin: 0 40px; border-top: 1px solid #eeebe5; font-size: 28px; padding: 0 16px; }
+#pn-w .tr span:nth-child(n+2) { text-align: right; font-family: "JBM", monospace; font-size: 25px; }
+#pn-w .tr.bad { background: #fff1ed; color: #d9462b; font-weight: 600; }
+#pn-f { position: absolute; left: 1010px; top: 640px; padding: 12px 18px; border-radius: 12px; background: #d9462b; color: #fff; font-size: 24px; font-weight: 600; opacity: 0; }
+#pn-b { position: absolute; left: 1180px; top: 820px; font-size: 44px; font-weight: 800; letter-spacing: -.035em; color: #d9462b; opacity: 0; width: 640px; text-align: right; line-height: 1.05; }
+
+  </style>
+  <div id="root" data-composition-id="pain" data-width="1920" data-height="1080">
+    <div id="pain-fx" class="fx">
+    <div class="bgb"></div>
+
+    <h1 id="pn-c" class="cap"><span class="ln"><span>Today, every order is typed again. <span class="g">By hand.</span></span></span></h1>
+    <div id="pn-ph" class="phone"><div class="scr"><div class="isl"></div><div class="sb"><span>9:41</span><span>▮▮▮</span></div>
+      <div class="hd"><span class="av">MM</span><div><b>Madina Medical Store</b><small>chemist shop · Karachi</small></div></div>
+      <div class="msgs"><div class="bb">bhai 10 dabbe Augmentin 625 aur 5 patte Risek 20mg bhej do, 3 botal Gaviscon bhi<small>9:41</small></div></div><div class="inp"><div>Message</div><i></i></div></div></div>
+    <div id="pn-w"><div class="tb"><i></i><i></i><i></i>&nbsp; Billing · new invoice</div>
+      <div class="fd">Customer <b id="pn-cu"></b></div>
+      <div class="tr" id="pn-r1"><span></span><span></span><span></span></div>
+      <div class="tr" id="pn-r2"><span></span><span></span><span></span></div>
+      <div class="tr" id="pn-r3"><span></span><span></span><span></span></div></div>
+    <div id="pn-f">The shop asked for Risek, not Rovista</div>
+    <div id="pn-b">One wrong name. The wrong medicine ships.</div>
+
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
+      tl.fromTo("#pain-fx", { opacity: 0 }, { opacity: 1, duration: .55, ease: "power1.inOut" }, 0);
+
+      const type = (sel, text, at, dur) => { const o = { k: 0 }; tl.fromTo(o, { k: 0 }, { k: text.length, duration: dur, ease: "none", onUpdate: () => { document.querySelector(sel).textContent = text.slice(0, Math.round(o.k)); } }, at); };
+      tl.fromTo("#pn-c .ln > span", { yPercent: 110 }, { yPercent: 0, duration: .9, ease: "expo.out" }, 0.1);
+      tl.fromTo("#pn-w", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: .7, ease: "expo.out" }, 0.2);
+      type("#pn-cu", "Madina Medical", .7, .5);
+      const rows = [["#pn-r1", ["Augmentin 625mg Tab", "10", "7,800"]], ["#pn-r2", ["ROVISTA 20MG CAP", "5", "1,500"]], ["#pn-r3", ["Gaviscon Liquid", "3", "600"]]];
+      let t = 1.3; rows.forEach(([id, c]) => c.forEach((v, k) => { type(`${id} span:nth-child(${k + 1})`, v, t, k ? .12 : .45); t += k ? .14 : .5; }));
+      tl.set("#pn-r2", { className: "tr bad" }, 3.3);
+      tl.fromTo("#pn-r2", { x: 0 }, { x: 10, duration: .05, yoyo: true, repeat: 5 }, 3.3);
+      tl.fromTo("#pn-f", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: .4, ease: "back.out(1.4)" }, 3.3);
+      tl.fromTo("#pn-b", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .6, ease: "expo.out" }, 3.45);
+
+      tl.set({}, {}, 6.05);
+      window.__timelines["pain"] = tl;
+    })();
+  </script>
+</template>

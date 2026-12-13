@@ -1,0 +1,1928 @@
+[
+ {
+  "id": "U01_clean",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "Asalam Alaikum Bhai das dabbe aagminton aur paanch dabbe raazat bhej den",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_clean.ogg",
+  "sec": 0.85
+ },
+ {
+  "id": "U01_noisy",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "Asalam Alaikum Bhai das dabbe Adminton aur paanch dabbe raaizat bhejtay",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_noisy.ogg",
+  "sec": 0.37
+ },
+ {
+  "id": "U01_harsh",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "ab salam aleykum bhai dost dabre aadmi tan aur mahch dabre raaizat ke",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_harsh.ogg",
+  "sec": 0.43
+ },
+ {
+  "id": "U02_clean",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "mujhe bees pata fulligal chahiye aur teen bottle moti lam",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_clean.ogg",
+  "sec": 0.3
+ },
+ {
+  "id": "U02_noisy",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "mujhe bees fatah fulligal chahiye aur teen bottle motelan",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_noisy.ogg",
+  "sec": 0.3
+ },
+ {
+  "id": "U02_harsh",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "mujhe bees pata se lijat chahiye aur teen woh san'naki",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_harsh.ogg",
+  "sec": 0.3
+ },
+ {
+  "id": "U03_clean",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "bhai jaan pachas dabbe supreme aur do kaatan sirbaks aaj shaam tak pahuncha de",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_clean.ogg",
+  "sec": 0.37
+ },
+ {
+  "id": "U03_noisy",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "bhai jaan pachas dabbe supreme aur do kaat and sirbax aaj shaam tak pahuncha de",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_noisy.ogg",
+  "sec": 0.42
+ },
+ {
+  "id": "U03_harsh",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "aaj shaam tazawacha dekho",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_harsh.ogg",
+  "sec": 0.23
+ },
+ {
+  "id": "U04_clean",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "ek dabha naik sim chalis aur chaar dabbe bhi loosef",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_clean.ogg",
+  "sec": 0.28
+ },
+ {
+  "id": "U04_noisy",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "ek dabha naik sim chalis aur chaar dabbe billon se",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_noisy.ogg",
+  "sec": 0.27
+ },
+ {
+  "id": "U04_harsh",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "lekin dabha nek sim chaali aur chaar kar pe bhi lo se",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_harsh.ogg",
+  "sec": 0.3
+ },
+ {
+  "id": "U05_clean",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "pandrah bottle ventilatein, sirp aur chay bottle muqeen",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_clean.ogg",
+  "sec": 0.37
+ },
+ {
+  "id": "U05_noisy",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "pandrah bottle bintwilen sirf aur chhaye bottle milki",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_noisy.ogg",
+  "sec": 0.28
+ },
+ {
+  "id": "U05_harsh",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "Fundra bottle bain wali sirf aur chhade bottle bohat maash mulk raah",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_harsh.ogg",
+  "sec": 0.34
+ },
+ {
+  "id": "U06_clean",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "Khuleri sit paanch sawali aach dabbe aur reflux baarah dabbe",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_clean.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "U06_noisy",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "khuleri se paanch sawali aach dabbe aur reflux barah dabbe",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_noisy.ogg",
+  "sec": 0.32
+ },
+ {
+  "id": "U06_harsh",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "Kholeri sakt paanch sawali aath dabbe aur Lisluks barah dabbe",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_harsh.ogg",
+  "sec": 0.32
+ },
+ {
+  "id": "U07_clean",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "tees dabbe gulukovic aur das dabbe konikor paanch milli gram",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_clean.ogg",
+  "sec": 0.31
+ },
+ {
+  "id": "U07_noisy",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "tees dabbe gulukofch aur das dabbe konikor paanch mili gram",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_noisy.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "U07_harsh",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "jab bai gulukous aur das jab bai kunon ko raha paanch mili raao",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_harsh.ogg",
+  "sec": 0.36
+ },
+ {
+  "id": "U08_clean",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "bhai pesh hi dafa wala aadah, bas is mein saath dabbe lo par nazyada kar gaye",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_clean.ogg",
+  "sec": 0.51
+ },
+ {
+  "id": "U08_noisy",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "bhai pesh hi dafa wala adab, bas is mein saath dabbe lupon zyada kar gaye",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_noisy.ogg",
+  "sec": 0.42
+ },
+ {
+  "id": "U08_harsh",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "bhai peshi tashawa wala aartiqe, basta suniqsa dabbe lo pe riyadah kar gaye",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_harsh.ogg",
+  "sec": 0.54
+ },
+ {
+  "id": "U09_clean",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "Novideat ki pichees goliyon wale do dabbe aur poli faqs ki chaar tubing",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_clean.ogg",
+  "sec": 0.37
+ },
+ {
+  "id": "U09_noisy",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "Novideat ki par cheez goliyon wale do dabbe aur poli feks ki chaar pya gaye",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_noisy.ogg",
+  "sec": 0.5
+ },
+ {
+  "id": "U09_harsh",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "numdud ki pachait boliyon wale do tabbe aur boli tax ki jaankhan sarbe aaj",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_harsh.ogg",
+  "sec": 0.39
+ },
+ {
+  "id": "U10_clean",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "Giyo sukoon ki no bottlein aur bharofan sirb ki saakh bottlein bhej do",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_clean.ogg",
+  "sec": 0.4
+ },
+ {
+  "id": "U10_noisy",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "Giyousukoom ki maah botlein aur barofan sirb ki saath botlein bhej do",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_noisy.ogg",
+  "sec": 0.39
+ },
+ {
+  "id": "U10_harsh",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "Giyasakoon ki nai bottlein aur Baroosan sirf ki saath bottlein ke se",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_harsh.ogg",
+  "sec": 0.35
+ },
+ {
+  "id": "U11_clean",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "rejkis ke sau patte aur lipey jit ke bees dabbe",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_clean.ogg",
+  "sec": 0.3
+ },
+ {
+  "id": "U11_noisy",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "Raj kis ke sau patte aur liki jab ke visa dabde",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_noisy.ogg",
+  "sec": 0.27
+ },
+ {
+  "id": "U11_harsh",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "Rachis kis ka sau pati aur likki jit ke doosht dhalte",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_harsh.ogg",
+  "sec": 0.34
+ },
+ {
+  "id": "U12_clean",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "safs pe in chaar sau ke chay dabbe jaldi bhejna",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_clean.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "U12_noisy",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "sarf is pe in chaar sau ke chay dabbe jaldi bhejna",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_noisy.ogg",
+  "sec": 0.34
+ },
+ {
+  "id": "U12_harsh",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "saksar se in chaah se pichay rabde, jaldi bhejna",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_harsh.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "U13_clean",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "am o qasal paanch sau ke teen dabbe aur daikil o rahaan jale ke das paise",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_clean.ogg",
+  "sec": 0.45
+ },
+ {
+  "id": "U13_noisy",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "aam o kasool paanchson ke teen dabbe aur daai kilo rahaan jail ke daspes",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_noisy.ogg",
+  "sec": 0.35
+ },
+ {
+  "id": "U13_harsh",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "Aamakkuz ki paaksub ki PwP aur Daigleoran jeel ke tasveeron ke bohat bhi cheeb ne",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_harsh.ogg",
+  "sec": 0.45
+ },
+ {
+  "id": "U14_clean",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "woh rehn pachas ke pandrah dabbe aur motilm goliyan chaar dabbe",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_clean.ogg",
+  "sec": 0.34
+ },
+ {
+  "id": "U14_noisy",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "woh rangein pachaas ke pandrah dabbe aur motilum goliyan cha dabbe",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_noisy.ogg",
+  "sec": 0.34
+ },
+ {
+  "id": "U14_harsh",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "woh raaham pachaah se pandrah baithay aur motilem billon chaar bhar",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_harsh.ogg",
+  "sec": 0.37
+ },
+ {
+  "id": "R01_clean",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "clean",
+  "text": "Aslam O' Allaikum Bhai, Tend Box Ombenton aur Five Box Nixon bhej do please",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_clean.ogg",
+  "sec": 0.39
+ },
+ {
+  "id": "R01_noisy",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "Aslam O' Allahikum Bhai, ten box hobmainting aur five box Nixon bhej do please",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_noisy.ogg",
+  "sec": 0.35
+ },
+ {
+  "id": "R01_harsh",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "aaslam ko aleikum khair in box documenting hota paas box Nixon bhej dukhman",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_harsh.ogg",
+  "sec": 0.36
+ },
+ {
+  "id": "R02_clean",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "clean",
+  "text": "Flaagal ke 20 pattay aur motilum ki three bottle chahiye, urgent",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_clean.ogg",
+  "sec": 0.31
+ },
+ {
+  "id": "R02_noisy",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "Fleagal ke 20 pattay aur motelium ki three bottle chahiye urgent",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_noisy.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "R02_harsh",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "Flaagal ke 20 pattay aur motivia ki si bottle chahiye aur jangli mein phanta hi",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_harsh.ogg",
+  "sec": 0.48
+ },
+ {
+  "id": "R03_clean",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "clean",
+  "text": "bhai jaan 12 kaarhtand supreme aur ek box walosef aaj hi send kar de",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_clean.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "R03_noisy",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "bhai jaan 12 kaatan Desperin aur aik boxvelo sirf aaj hi send kar gayi",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_noisy.ogg",
+  "sec": 0.44
+ },
+ {
+  "id": "R03_harsh",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "aur ek bank regalon se aaj hi bank kar gayi",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_harsh.ogg",
+  "sec": 0.25
+ },
+ {
+  "id": "R04_clean",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "clean",
+  "text": "Wentalon Surab 6 bottle, Newken 4 bottle aur Gavaskan 2 bottle",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_clean.ogg",
+  "sec": 0.3
+ },
+ {
+  "id": "R04_noisy",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "Wentland Surabt Seeks bottle Mewkin Fou Bottle aur Gavaskan to Bottle",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_noisy.ogg",
+  "sec": 0.38
+ },
+ {
+  "id": "R04_harsh",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "waisan sarah sik bottle nuken ko bottle aur gharis kon to bottle",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_harsh.ogg",
+  "sec": 0.32
+ },
+ {
+  "id": "R05_clean",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "clean",
+  "text": "Clarisid 500 wali three dab b aur Leflox to fifty ke fifty n box",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_clean.ogg",
+  "sec": 0.32
+ },
+ {
+  "id": "R05_noisy",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "Klaarysit 500 wali 3WB aur Lefk Laks 200 ke 15 box",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_noisy.ogg",
+  "sec": 0.34
+ },
+ {
+  "id": "R05_harsh",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "aur lakh lock to 50 ke fatim bark",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_harsh.ogg",
+  "sec": 0.2
+ },
+ {
+  "id": "R06_clean",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "clean",
+  "text": "Glu ko fitz 30 box, komkoor 10 box aur lo prind 7 box chahiye",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_clean.ogg",
+  "sec": 0.35
+ },
+ {
+  "id": "R06_noisy",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "Glu ko fit 30 box, konkoor 10 box aur lo prnd 7 box chahiye.",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_noisy.ogg",
+  "sec": 0.34
+ },
+ {
+  "id": "R06_harsh",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "Glue koofle 30 box, komkozent box aur logon 7 box chahiye",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_harsh.ogg",
+  "sec": 0.34
+ },
+ {
+  "id": "R07_clean",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "clean",
+  "text": "dhai das dabbe augmenting aur paanch dabbe raaizak bhej do",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_clean.ogg",
+  "sec": 0.31
+ },
+ {
+  "id": "R07_noisy",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "bhai das dabbe augmenting aur paanch dabbe raizak bhej do",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_noisy.ogg",
+  "sec": 0.38
+ },
+ {
+  "id": "R07_harsh",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "kahi daft dil se ausamateen aur paanch se pe raahide bhej do kaate",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_harsh.ogg",
+  "sec": 0.36
+ },
+ {
+  "id": "R08_clean",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "clean",
+  "text": "biz patte phlejal aur teen bottle motelum chahiye",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_clean.ogg",
+  "sec": 0.29
+ },
+ {
+  "id": "R08_noisy",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "beez patte Flajul aur teen bottle Moutalum chahiye",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_noisy.ogg",
+  "sec": 0.35
+ },
+ {
+  "id": "R08_harsh",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "bhi sabees, fatih, pleasure aur teen bottle motelum rahe hain",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_harsh.ogg",
+  "sec": 0.35
+ },
+ {
+  "id": "R09_clean",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "clean",
+  "text": "Novidat ke do dabbe aur Polifax ki chaar qub bhejna",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_clean.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "R09_noisy",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "Naway debt ke do dabbe aur Polly Fax ki char qyu bhejna",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_noisy.ogg",
+  "sec": 0.31
+ },
+ {
+  "id": "R09_harsh",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "mauqa zahat ke do detay aur policy tax ki chaar yu hogi jana",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_harsh.ogg",
+  "sec": 0.34
+ },
+ {
+  "id": "R10_clean",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "clean",
+  "text": "sarbex ke pachaz dabbe aur broofen sirf ki saath botal",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_clean.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "R10_noisy",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "sarbex ke pachaz dabbe aur brufon sirf ki saath botan",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_noisy.ogg",
+  "sec": 0.36
+ },
+ {
+  "id": "R10_harsh",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "sardekh se bachas dabbe aur dhoofen sirf ki saath bohat",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_harsh.ogg",
+  "sec": 0.36
+ },
+ {
+  "id": "E01_clean",
+  "utt": "E01",
+  "group": "english",
+  "cond": "clean",
+  "text": "hello please send ten boxes of aubminton and five boxes of race",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_clean.ogg",
+  "sec": 0.28
+ },
+ {
+  "id": "E01_noisy",
+  "utt": "E01",
+  "group": "english",
+  "cond": "noisy",
+  "text": "hello please send ten boxes of abminton and five boxes of racing",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_noisy.ogg",
+  "sec": 0.37
+ },
+ {
+  "id": "E01_harsh",
+  "utt": "E01",
+  "group": "english",
+  "cond": "harsh",
+  "text": "Allah lo gi release Singh Singh boxers of augmenting and 5 boxers aafri sakte log log ka paasar",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_harsh.ogg",
+  "sec": 0.38
+ },
+ {
+  "id": "E02_clean",
+  "utt": "E02",
+  "group": "english",
+  "cond": "clean",
+  "text": "I ne 20 strips of flagal and three bottles of motilum",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_clean.ogg",
+  "sec": 0.27
+ },
+ {
+  "id": "E02_noisy",
+  "utt": "E02",
+  "group": "english",
+  "cond": "noisy",
+  "text": "I NEED 20 strips of flagal and three bottles of motelum",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_noisy.ogg",
+  "sec": 0.3
+ },
+ {
+  "id": "E02_harsh",
+  "utt": "E02",
+  "group": "english",
+  "cond": "harsh",
+  "text": "I NEED 20 Sips of Flagon and Three Bottle of Mujliya",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_harsh.ogg",
+  "sec": 0.3
+ },
+ {
+  "id": "E03_clean",
+  "utt": "E03",
+  "group": "english",
+  "cond": "clean",
+  "text": "send fifty boxes of discipline and to cartons of sirbexs by this evening",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_clean.ogg",
+  "sec": 0.32
+ },
+ {
+  "id": "E03_noisy",
+  "utt": "E03",
+  "group": "english",
+  "cond": "noisy",
+  "text": "send fifty boxers of the spring and to kartenz of sirbeks by dusk evening",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_noisy.ogg",
+  "sec": 0.34
+ },
+ {
+  "id": "E03_harsh",
+  "utt": "E03",
+  "group": "english",
+  "cond": "harsh",
+  "text": "Pakistan's fifty boxers of businessmen and two castings of service by the seedle of ghabran ka kaunta phirta",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_harsh.ogg",
+  "sec": 0.45
+ },
+ {
+  "id": "E04_clean",
+  "utt": "E04",
+  "group": "english",
+  "cond": "clean",
+  "text": "one box of neksam foti and four boxes of veloosif please",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_clean.ogg",
+  "sec": 0.3
+ },
+ {
+  "id": "E04_noisy",
+  "utt": "E04",
+  "group": "english",
+  "cond": "noisy",
+  "text": "one box of neksam foti and four boxes of veloosif please",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_noisy.ogg",
+  "sec": 0.31
+ },
+ {
+  "id": "E04_harsh",
+  "utt": "E04",
+  "group": "english",
+  "cond": "harsh",
+  "text": "one box of nekht sambhaathe aur four boxes of vellasubli",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_harsh.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "E05_clean",
+  "utt": "E05",
+  "group": "english",
+  "cond": "clean",
+  "text": "fifteen bottle of ventilan sirap and six bottle of muqa",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_clean.ogg",
+  "sec": 0.29
+ },
+ {
+  "id": "E05_noisy",
+  "utt": "E05",
+  "group": "english",
+  "cond": "noisy",
+  "text": "fifteen bottle of ventilant sirap and six bottle of muqa",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_noisy.ogg",
+  "sec": 0.3
+ },
+ {
+  "id": "E05_harsh",
+  "utt": "E05",
+  "group": "english",
+  "cond": "harsh",
+  "text": "tis teen bottle of ventilant se raaste hain and sich bottle of clean clean",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_harsh.ogg",
+  "sec": 0.32
+ },
+ {
+  "id": "E06_clean",
+  "utt": "E06",
+  "group": "english",
+  "cond": "clean",
+  "text": "Eit boxers of Clarisad 500 and 12 boxes of Leflox",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_clean.ogg",
+  "sec": 0.29
+ },
+ {
+  "id": "E06_noisy",
+  "utt": "E06",
+  "group": "english",
+  "cond": "noisy",
+  "text": "Eit boxers of Clarisad 500 and 12 boxes of Leflox",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_noisy.ogg",
+  "sec": 0.32
+ },
+ {
+  "id": "E06_harsh",
+  "utt": "E06",
+  "group": "english",
+  "cond": "harsh",
+  "text": "each boxers of plastic, 500 and 12 boxes of plastic",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_harsh.ogg",
+  "sec": 0.26
+ },
+ {
+  "id": "E07_clean",
+  "utt": "E07",
+  "group": "english",
+  "cond": "clean",
+  "text": "thirty boxers of Deuco Fiji and ten boxers of Comcor",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_clean.ogg",
+  "sec": 0.3
+ },
+ {
+  "id": "E07_noisy",
+  "utt": "E07",
+  "group": "english",
+  "cond": "noisy",
+  "text": "tharti boxers of view ko fit and ten boxers of komko",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_noisy.ogg",
+  "sec": 0.28
+ },
+ {
+  "id": "E07_harsh",
+  "utt": "E07",
+  "group": "english",
+  "cond": "harsh",
+  "text": "Sarakti boxers aap Youkofitz paintem boxers box ganday aus karo",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_harsh.ogg",
+  "sec": 0.36
+ },
+ {
+  "id": "E08_clean",
+  "utt": "E08",
+  "group": "english",
+  "cond": "clean",
+  "text": "please add seven boxes of loapparant to mein last order",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_clean.ogg",
+  "sec": 0.29
+ },
+ {
+  "id": "E08_noisy",
+  "utt": "E08",
+  "group": "english",
+  "cond": "noisy",
+  "text": "please add seven boxes of log print to mein last order",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_noisy.ogg",
+  "sec": 0.24
+ },
+ {
+  "id": "E08_harsh",
+  "utt": "E08",
+  "group": "english",
+  "cond": "harsh",
+  "text": "please add seven boxers of log print to mein laakhz order",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_harsh.ogg",
+  "sec": 0.31
+ },
+ {
+  "id": "E09_clean",
+  "utt": "E09",
+  "group": "english",
+  "cond": "clean",
+  "text": "Nine bottles of Gavaskan and Seven Battles of Beroofan Surah",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_clean.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "E09_noisy",
+  "utt": "E09",
+  "group": "english",
+  "cond": "noisy",
+  "text": "Nayen bottlez of gavis kon and Seven bottlez of bharoof insira",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_noisy.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "E09_harsh",
+  "utt": "E09",
+  "group": "english",
+  "cond": "harsh",
+  "text": "main bottle of lapis lazim aur shabin bottle of group tinsida",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_harsh.ogg",
+  "sec": 0.31
+ },
+ {
+  "id": "E10_clean",
+  "utt": "E10",
+  "group": "english",
+  "cond": "clean",
+  "text": "ay haanrat strips of rujax and 20 boxers of lepigat",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_clean.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "E10_noisy",
+  "utt": "E10",
+  "group": "english",
+  "cond": "noisy",
+  "text": "Ae haanrat strips of rujikis and 20 boxers of lipegat",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_noisy.ogg",
+  "sec": 0.33
+ },
+ {
+  "id": "E10_harsh",
+  "utt": "E10",
+  "group": "english",
+  "cond": "harsh",
+  "text": "e haan fit sharps of rujh and 20 boxers of flipping ait",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_harsh.ogg",
+  "sec": 0.31
+ }
+]

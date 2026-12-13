@@ -31,3 +31,5 @@ medicine_data.xlsx
 # laptop edition build (bundled server kit, installers)
 desktop/local-server/kit/
 desktop/dist-laptop/
+
+backend/build/

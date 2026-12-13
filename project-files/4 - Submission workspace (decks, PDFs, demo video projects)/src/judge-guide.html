@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Ordexa - how to try it</title><link rel="stylesheet" href="page.css">
+<style>body{font-size:10pt}ol{margin:2px 0 4px;padding-left:18px}li{margin:2px 0}.k{font-family:Consolas,monospace;background:#f1f0fb;padding:0 4px;border-radius:3px}</style></head><body>
+<div class="page">
+<header><img src="logo.svg"><div><h1>Ordexa · How to try it</h1><div class="sub">For judges: about 5 minutes · any phone or laptop, or the Windows app</div></div>
+<div class="right" style="white-space:nowrap">AI Product Market Readiness Review<br>3 December 2026</div></header>
+
+<h2>1. Open Ordexa</h2>
+<ol>
+<li><b>On any phone or laptop:</b> open <b>baqir376.github.io/Ordexa_AIprod/app</b>. Type an order, record a voice note, send a photo or pick one of the five samples; the live AI reads it and you approve the bill. If it says “Waking the live server”, give it up to a minute.</li>
+<li><b>The full desktop app (Windows 10/11):</b> on <b>baqir376.github.io/Ordexa_AIprod</b> press <b>Download for Windows</b> and run it (if Windows warns about an unsigned app: <b>More info → Run anyway</b>). It installs its own database, server and AI. On <b>Activate this PC</b> everything is filled in (business <span class="k">demo</span>, administrator <span class="k">admin</span>, password <span class="k">judge-demo-2026</span>): press <b>Activate</b>. The first start takes under a minute.</li>
+</ol>
+
+<h2>2. Send an order as a shop (Windows app)</h2>
+<ol>
+<li>Open <b>WhatsApp sign-ups → Test chat (simulator)</b>. It runs the real WhatsApp bot and AI; replies are shown instead of sent.</li>
+<li>Pick a shop phone, e.g. <span class="k">+923001110101</span> (shop 101). Shops 101–105 exist: last digits = shop code.</li>
+<li>Send <span class="k">hi</span>, then <span class="k">1</span>, then the shop code (<span class="k">101</span>). The shop is now verified.</li>
+<li>Type a sample order, or use <b>Photo / voice</b> to send a file below. Then open <b>WhatsApp orders</b> to see the draft bill.</li>
+<li>Orders from one shop add up into its open order. To start fresh, approve or reject it first, or use another shop.</li>
+</ol>
+
+<h2>3. Sample inputs (sample-inputs folder · Samples tab in the browser · zip on the website)</h2>
+<table>
+<tr><th style="width:30%">Input</th><th>What to send</th><th style="width:36%">What you should see</th></tr>
+<tr><td>1 · Roman Urdu text</td><td><span class="k">bhai 10 dabbe Augmentin 625 aur 5 patte Risek 20mg bhej do, 3 botal Gaviscon bhi</span></td><td>Augmentin and Gaviscon matched; the bot asks which Risek 20mg (capsule or sachet). Answer <span class="k">1</span> in the chat.</td></tr>
+<tr><td>2 · Urdu script text</td><td><span class="k">السلام علیکم، دس ڈبے پیناڈول ایکسٹرا اور پانچ بوتل کالپول بھیج دیں</span></td><td>Panadol Extra ×10 and Calpol ×5, ready to approve.</td></tr>
+<tr><td>3 · Photo of a handwritten list</td><td>3-photo-order-list.png</td><td>Five lines next to the picture; Risek 20mg is asked about.</td></tr>
+<tr><td>4 · Voice note, mixed language, street noise</td><td>4-voice-note-mixed-street-noise.ogg</td><td>Heard as “glue ko phage… concord… lowprint”: Glucophage and Concor matched, Loprin offered against Lowplat.</td></tr>
+<tr><td>5 · Urdu voice note, noisy</td><td>5-voice-note-urdu-noisy.ogg</td><td>Urdu transcript right to left; which Augmentin and which Risek are asked, never guessed.</td></tr>
+</table>
+
+<h2>4. Approve</h2>
+<p>On <b>WhatsApp orders</b>, pick a product where asked, then <b>Approve &amp; bill</b>. The bill appears in <b>Bills &amp; receipts → All bills (server)</b>, and the shop’s chat shows the bill PDF. Prices in the demo are placeholders.</p>
+
+<div class="foot">Backup: narrated 2-minute demo video (Ordexa-demo-video-voiceover.mp4) shows the same steps · Source: github.com/Baqir376/Ordexa_AIprod</div>
+</div></body></html>

@@ -1,0 +1,57 @@
+<template>
+  <style>
+    @font-face { font-family: "Geist"; src: url("assets/fonts/geist.woff2") format("woff2"); font-weight: 100 900; }
+    @font-face { font-family: "Nastaliq"; src: url("assets/fonts/nastaliq.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Geist", sans-serif; color: #1c1f26; background: #f5f1e8; }
+    #ec-grain { position: absolute; inset: 0; opacity: .5; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.11  0 0 0 0 0.12  0 0 0 0 0.15  0 0 0 0.07 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"); }
+    #ec-prev { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 170px; font-weight: 900; letter-spacing: -0.06em; }
+    #ec-prev em { font-style: normal; color: #5b5bf6; }
+    #ec-mark { position: absolute; left: 790px; top: 110px; width: 340px; height: 340px; overflow: visible; }
+    #ec-word { position: absolute; left: 0; right: 0; top: 470px; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 500; font-size: 118px;
+      letter-spacing: .24em; padding-left: .24em; color: #22262d; clip-path: inset(0 100% 0 0); }
+    #ec-tag { position: absolute; left: 0; right: 0; top: 640px; text-align: center; font-size: 50px; font-weight: 600; letter-spacing: -0.025em; }
+    #ec-tag span { display: inline-block; }
+    #ec-langs { position: absolute; left: 0; right: 0; top: 750px; display: flex; justify-content: center; align-items: center; gap: 26px; }
+    #root .lg { height: 86px; border-radius: 43px; padding: 0 36px; display: flex; align-items: center; font-size: 36px; font-weight: 700; color: #fff; }
+    #ec-u { background: #25d366; color: #063b2a; font-family: "Nastaliq", serif; font-size: 38px; line-height: 1; padding-top: 6px; }
+    #ec-r { background: #ffb800; color: #1c1f26; } #ec-e { background: #5b5bf6; }
+    #ec-cta { position: absolute; left: 0; right: 0; top: 900px; text-align: center; font-size: 32px; font-weight: 600; color: #6b7078; }
+    #ec-cta b { color: #1c1f26; }
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="1920" data-height="1080">
+    <div id="ec-grain"></div>
+    <div id="ec-prev"><span>One order <em>desk</em></span></div>
+    <svg id="ec-mark" viewBox="360 59 560 560">
+      <defs>
+        <clipPath id="ec-cut"><polygon points="0,0 858,0 294,848 0,848" /></clipPath>
+        <mask id="ec-draw" maskUnits="userSpaceOnUse" x="300" y="0" width="700" height="700">
+          <path id="ec-pen" d="M577.5,211 a92,122 0 1,0 0.01,0" fill="none" stroke="#fff" stroke-width="80" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" />
+        </mask>
+      </defs>
+      <g mask="url(#ec-draw)"><path clip-path="url(#ec-cut)" fill-rule="evenodd" fill="#22262d" d="M577,193 a114,140 0 1,0 0.01,0 Z M578,230 a70,104 0 1,1 -0.01,0 Z" /></g>
+      <path id="ec-blade" fill="#22262d" d="M772,155 Q659,346 527,523 Q640,332 772,155 Z" />
+      <polygon id="ec-x1" fill="#22262d" points="777,200 817,200 636,473 593,473" />
+      <polygon id="ec-x2" fill="#22262d" points="714.6,310 815,473 768,473 689,340" />
+    </svg>
+    <div id="ec-word">ORDEXA</div>
+    <div id="ec-tag"><span>The</span> <span>AI</span> <span>order</span> <span>desk</span> <span>for</span> <span>medicine</span> <span>distributors</span></div>
+    <div id="ec-langs"><span id="ec-u" class="lg">اردو</span><span id="ec-r" class="lg">Roman Urdu</span><span id="ec-e" class="lg">English</span></div>
+    <div id="ec-cta">Ordexa ERP · <b>desktop app for Windows</b> · made for Pakistan's medicine trade</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // the last line blurs away as the blade whips across
+      tl.to("#ec-prev", { opacity: 0, filter: "blur(14px)", scale: 0.96, duration: 0.3, ease: "power3.in" }, 0.15);
+      tl.fromTo("#ec-blade", { x: 1500, y: -2300 }, { x: 0, y: 0, duration: 0.55, ease: "expo.out" }, 0.25);
+      tl.fromTo("#ec-pen", { attr: { "stroke-dashoffset": 1 } }, { attr: { "stroke-dashoffset": 0 }, duration: 1.0, ease: "power2.inOut" }, 0.55);
+      tl.fromTo("#ec-x1", { y: -380, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "expo.out" }, 1.05);
+      tl.fromTo("#ec-x2", { y: 300, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "expo.out" }, 1.15);
+      tl.to("#ec-word", { clipPath: "inset(0 0% 0 0)", duration: 0.75, ease: "power2.inOut" }, 1.45);
+      tl.fromTo("#ec-tag span", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, stagger: 0.07 }, 3.2);
+      ["#ec-u", "#ec-r", "#ec-e"].forEach((id, i) => tl.fromTo(id, { scale: 0.4, opacity: 0, y: 30 }, { scale: 1, opacity: 1, y: 0, duration: 0.6, ease: "back.out(1.8)" }, [4.5, 5.3, 6.1][i]));
+      tl.fromTo("#ec-cta", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 8.2);
+      window.__timelines["endcard"] = tl;
+    })();
+  </script>
+</template>

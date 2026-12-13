@@ -1,0 +1,89 @@
+[
+ {
+  "id": "U01_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Rizit",
+    "qty": 5,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 1,
+  "tokens": 906
+ },
+ {
+  "id": "U01_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "dabba"
+   },
+   {
+    "product": "Risek",
+    "qty": 5,
+    "unit": "dabba"
+   }
+  ],
+  "ok": 2,
+  "tokens": 1138
+ },
+ {
+  "id": "U01_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "dabb"
+   },
+   {
+    "product": "Raisit",
+    "qty": 5,
+    "unit": "dabb"
+   }
+  ],
+  "ok": 1,
+  "tokens": 968
+ }
+]

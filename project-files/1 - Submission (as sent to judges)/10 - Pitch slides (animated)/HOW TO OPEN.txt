@@ -1,0 +1,3 @@
+Open index.html in Chrome or Edge.
+Arrow keys / click / scroll = next slide. F = fullscreen. R = replay a slide.
+Runs offline, no sound.

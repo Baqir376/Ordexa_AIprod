@@ -1,0 +1,25 @@
+ORDEXA - AI order desk + ERP for Pakistan's medicine distributors
+Team: Baqir Raza, Ali Reza, Murtaza Nawaz
+
+1. LIVE PRODUCT LINK
+   Try it in the browser (any phone or laptop, live AI):
+   https://baqir376.github.io/Ordexa_AIprod/app/
+
+   Website:
+   https://baqir376.github.io/Ordexa_AIprod/
+
+   Full Windows app (its own database, server and AI on your laptop):
+   on the website press "Download for Windows", or
+   https://github.com/Baqir376/Ordexa_AIprod/releases/latest/download/OrdexaERP-Laptop-Setup.exe
+   (unsigned build: if Windows warns, choose More info -> Run anyway)
+
+2. DEMO LOGIN (Windows app; pre-filled on "Activate this PC")
+   Business code: demo
+   User:          admin
+   Password:      judge-demo-2026
+
+   The browser console needs no login.
+
+SAMPLE INPUTS: folder "02 - Sample inputs" (also in the console's Samples tab).
+HOW TO TRY IT: "00 - Start here - How to try Ordexa.pdf"
+Source code: https://github.com/Baqir376/Ordexa_AIprod

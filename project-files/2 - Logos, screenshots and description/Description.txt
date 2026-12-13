@@ -1,0 +1,6 @@
+Ordexa - AI order desk + ERP for Pakistan's medicine distributors
+
+Chemist shops order on WhatsApp in Roman Urdu, Urdu voice notes and photos of handwritten lists, and distributors retype every one by hand. Ordexa reads each order against the distributor's own catalogue, asks the shop when a medicine name is unclear instead of guessing, and drafts the bill. A person approves it with one click: bill, stock and ledger update together and the PDF goes back on WhatsApp.
+
+Live: https://baqir376.github.io/Ordexa_AIprod/
+Team: Baqir Raza, Ali Reza, Murtaza Nawaz

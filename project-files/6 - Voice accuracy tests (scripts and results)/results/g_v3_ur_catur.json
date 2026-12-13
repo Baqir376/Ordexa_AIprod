@@ -1,0 +1,2234 @@
+[
+ {
+  "id": "U01_clean",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "السلام علیکم بھائی دس ڈبے آگمنٹن اور پانچ ڈبے رائزیت بھیج دیں۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.12,
+  "no_speech": 0.064
+ },
+ {
+  "id": "U01_noisy",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "السلام علیکم بھائی دس ڈبے آگمنٹن اور پانچ ڈبے رائزت بھیج دیں۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.42,
+  "avg_logprob": -0.112,
+  "no_speech": 0.027
+ },
+ {
+  "id": "U01_harsh",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "السلام علیکم بھائی دس ڈبے آگمنٹن اور پانچ ڈبے رائزت دیتے ہیں۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.4,
+  "avg_logprob": -0.201,
+  "no_speech": 0.015
+ },
+ {
+  "id": "U02_clean",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "مجھے بیس پتے فلی جل چاہیے اور تین بوتل موٹی لے۔",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.37,
+  "avg_logprob": -0.087,
+  "no_speech": 0.002
+ },
+ {
+  "id": "U02_noisy",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "مجھے بیس پتے فلی جل چاہیے اور تین بوتل موٹی لیں۔",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.37,
+  "avg_logprob": -0.094,
+  "no_speech": 0.006
+ },
+ {
+  "id": "U02_harsh",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "مجھے بیس پتے پولیجر چاہیے اور تین بوتل مانکی ہے۔",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.159,
+  "no_speech": 0.003
+ },
+ {
+  "id": "U03_clean",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "بھائی جان، پچاس ڈبے ڈسپرین اور دو کارٹن سر بیکس آج شام تک پہنچا دے۔",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.43,
+  "avg_logprob": -0.11,
+  "no_speech": 0.004
+ },
+ {
+  "id": "U03_noisy",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "بھائی جان، پچاس ڈبے ڈسپرین اور دو کارٹن سر بیکس آج شام تک پہنچا دیں۔",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.49,
+  "avg_logprob": -0.122,
+  "no_speech": 0.004
+ },
+ {
+  "id": "U03_harsh",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "ہائی جان، پچاس ڈبے ڈسپرین اور دو پارٹن سروے آج شام تک واچا دے۔",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.39,
+  "avg_logprob": -0.275,
+  "no_speech": 0.015
+ },
+ {
+  "id": "U04_clean",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "ایک دبان اکسیم چالیس اور چال دبے ویلوس ایف۔",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.35,
+  "avg_logprob": -0.335,
+  "no_speech": 0.005
+ },
+ {
+  "id": "U04_noisy",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "ایک دبان اکسیم چالیس او چال دبے ویلوسف۔",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.36,
+  "avg_logprob": -0.383,
+  "no_speech": 0.128
+ },
+ {
+  "id": "U04_harsh",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "ڈبے، پانچ بوتل، بیس پتے۔",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.34,
+  "avg_logprob": -0.281,
+  "no_speech": 0.043
+ },
+ {
+  "id": "U05_clean",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "پندرہ بوتل وینٹولین سیرپ اور چھے بوتل میوکین۔",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.36,
+  "avg_logprob": -0.162,
+  "no_speech": 0.051
+ },
+ {
+  "id": "U05_noisy",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "پندرہ بوتل بینٹویلین سیرپ اور چھے بوتل ملکی۔",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.56,
+  "avg_logprob": -0.152,
+  "no_speech": 0.055
+ },
+ {
+  "id": "U05_harsh",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "پندرہ بوتل ونٹولین، سیرپ اور چھے بوتل۔",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.35,
+  "avg_logprob": -0.303,
+  "no_speech": 0.023
+ },
+ {
+  "id": "U06_clean",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "کل لیری سٹ پانچ سو والی آٹھ ڈبے اور لی فلوکس بارہ ڈبے۔",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.144,
+  "no_speech": 0.012
+ },
+ {
+  "id": "U06_noisy",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "کھلی ریسپ پانچ سو والی آٹھ ڈبے اور لی فلوکس بارہ ڈبے۔",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.132,
+  "no_speech": 0.005
+ },
+ {
+  "id": "U06_harsh",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "کھلدیری سے پانچ سو والی آٹھ ڈبے اور لیف لوکس بارہ ڈبے۔",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.39,
+  "avg_logprob": -0.133,
+  "no_speech": 0.002
+ },
+ {
+  "id": "U07_clean",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "تیس ڈبے، گلوکوفچ اور دس ڈبے، کونیکور پانچ میلی گرام۔",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.43,
+  "avg_logprob": -0.144,
+  "no_speech": 0.034
+ },
+ {
+  "id": "U07_noisy",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "تیس ڈبے، گلوکوفچ اور دس ڈبے، کونیکور، پانچ میلی گرام۔",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.43,
+  "avg_logprob": -0.123,
+  "no_speech": 0.002
+ },
+ {
+  "id": "U07_harsh",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "دس ڈبے، پانچ بیس پتے۔",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.39,
+  "avg_logprob": -0.309,
+  "no_speech": 0.0
+ },
+ {
+  "id": "U08_clean",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "بھائی پچھ ہی دفعہ والا آردہ، بس اس میں سات ڈبے لوپرن زیادہ کردے۔",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.44,
+  "avg_logprob": -0.193,
+  "no_speech": 0.007
+ },
+ {
+  "id": "U08_noisy",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "بھائی پچھ ہی دفعہ والا آدھر بس اس میں سات دبے لپن زیادہ کردے۔",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.22,
+  "no_speech": 0.005
+ },
+ {
+  "id": "U08_harsh",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "بھائی پچھلی دفعہ والا آدھر بس اس نفسات دبے لوپن زیادہ کر جائے۔",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.336,
+  "no_speech": 0.004
+ },
+ {
+  "id": "U09_clean",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "نوویڈیٹ کی پچیس گولیوں والے دو ڈبے اور پولی فیکس کی چار ٹیوبن۔",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.43,
+  "avg_logprob": -0.089,
+  "no_speech": 0.007
+ },
+ {
+  "id": "U09_noisy",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "نوویڈیٹ کی پچیس گولیوں والے دو ڈبے اور پولی فیکس کی چار کلوگیں۔",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.158,
+  "no_speech": 0.016
+ },
+ {
+  "id": "U09_harsh",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "نووی ٹیٹ کی پچیس گولیوں والے دو ڈبے اور پولی فیکس کی جان جائے گا۔",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.39,
+  "avg_logprob": -0.18,
+  "no_speech": 0.003
+ },
+ {
+  "id": "U10_clean",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "گیو سکون کی نو بوتلیں اور بروفن سیرب کی ساتھ بوتلیں بھیج دو۔",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.4,
+  "avg_logprob": -0.122,
+  "no_speech": 0.002
+ },
+ {
+  "id": "U10_noisy",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "گیو سکون کی نو بوتلیں اور بروفن سیرب کی ساتھ بوتلیں بھیج دو۔",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.141,
+  "no_speech": 0.002
+ },
+ {
+  "id": "U10_harsh",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "گیو سکون کی نو بوتلیں اور بروفن سرپ کی ساتھ بوتلیں بیش۔",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.293,
+  "no_speech": 0.001
+ },
+ {
+  "id": "U11_clean",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "ریجکس کے سو پتے اور لپی جیٹ کے بیس ڈبے۔",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.35,
+  "avg_logprob": -0.156,
+  "no_speech": 0.085
+ },
+ {
+  "id": "U11_noisy",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "ریجکس کے سو پتے اور لپی جیب کے بیس ڈبے۔",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.37,
+  "avg_logprob": -0.127,
+  "no_speech": 0.331
+ },
+ {
+  "id": "U11_harsh",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "نائن، ریجکس کے سو پتے اور لپی جیٹ کے بیس پتے۔",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.39,
+  "avg_logprob": -0.277,
+  "no_speech": 0.015
+ },
+ {
+  "id": "U12_clean",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "سرفس پین چار سو کے چھے ڈبے جلدی بھیجنا۔",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.255,
+  "no_speech": 0.012
+ },
+ {
+  "id": "U12_noisy",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "سیف سپین چار سو کے چھے ڈبے جلدی بھیجنا۔",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.39,
+  "avg_logprob": -0.201,
+  "no_speech": 0.006
+ },
+ {
+  "id": "U12_harsh",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "سیس ایک سپس پین چار سو کے چھے ڈبے جلدی بھیجنا۔",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.45,
+  "avg_logprob": -0.441,
+  "no_speech": 0.011
+ },
+ {
+  "id": "U13_clean",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "امکسل پانچ سو کے تین ڈبے اور ڈائی کلوران جیل کے دس پیس۔",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.42,
+  "avg_logprob": -0.132,
+  "no_speech": 0.004
+ },
+ {
+  "id": "U13_noisy",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "اموکسل پانچ سو کے تین ڈبے اور ڈائی کلوران جیل کے دس پیس۔",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.4,
+  "avg_logprob": -0.142,
+  "no_speech": 0.002
+ },
+ {
+  "id": "U13_harsh",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "امکسی پانچ سو کی پین ڈبے اور ڈائیٹنوران جیل کے دستے۔",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.417,
+  "no_speech": 0.002
+ },
+ {
+  "id": "U14_clean",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "ورین پچاس کے پندرہ ڈبے اور موٹی لیم گولیاں چار ڈبے۔",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.42,
+  "avg_logprob": -0.09,
+  "no_speech": 0.002
+ },
+ {
+  "id": "U14_noisy",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "گورین پچاس کے پندرہ ڈبے اور موٹی لیم گولیاں چار ڈبے۔",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.39,
+  "avg_logprob": -0.093,
+  "no_speech": 0.007
+ },
+ {
+  "id": "U14_harsh",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "مورین پچاس سے پندرہ ڈبے اور موکرم دلیاں چار ڈبے۔",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.268,
+  "no_speech": 0.021
+ },
+ {
+  "id": "R01_clean",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "clean",
+  "text": "اسلام علیکم بھائی، ٹین باکس اگمنٹن اور فائیف باکس نیکسم بھیج دو پلیز۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.46,
+  "avg_logprob": -0.163,
+  "no_speech": 0.174
+ },
+ {
+  "id": "R01_noisy",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "اسلام علیکم بھائی، ٹین باکس اوگمنٹن اور فائی باکس نیکسن بھیج دو پلیز۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.43,
+  "avg_logprob": -0.24,
+  "no_speech": 0.189
+ },
+ {
+  "id": "R01_harsh",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "اسلام علیکم، 10 باکس اوگمنٹنگ اور 5 باکس نیکسنگ، ایچ ڈپن۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.4,
+  "avg_logprob": -0.466,
+  "no_speech": 0.001
+ },
+ {
+  "id": "R02_clean",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "clean",
+  "text": "فلاگل کے ٹوئنٹی پتے اور موٹیلیم کی ٹھری بوٹل چاہیے۔ ارجنٹ",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.42,
+  "avg_logprob": -0.198,
+  "no_speech": 0.005
+ },
+ {
+  "id": "R02_noisy",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "فلاگل کے ٹوئنٹی پتے اور موٹیلیم کی ٹھری بوٹل چاہیے۔ ارجنٹ۔",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.231,
+  "no_speech": 0.011
+ },
+ {
+  "id": "R02_harsh",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "فلاگن کے 20 پتے اور موٹلیم کی 3 بوٹل چاہیے، ارجن۔",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.36,
+  "avg_logprob": -0.277,
+  "no_speech": 0.002
+ },
+ {
+  "id": "R03_clean",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "clean",
+  "text": "بھائی جان ٹویلف کارٹن ڈسپرن اور ایٹ باکس ویلوسف آج ہی سینڈ کر دے۔",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.136,
+  "no_speech": 0.025
+ },
+ {
+  "id": "R03_noisy",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "بھائی جان ٹویلف کارٹن ڈسپرن اور ایٹ باکس ویلو سرف آج ہی سینٹ کر دے۔",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.44,
+  "avg_logprob": -0.151,
+  "no_speech": 0.087
+ },
+ {
+  "id": "R03_harsh",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "ہم جانگویر، کارٹن، ڈسپرنٹ اور ایک باکس ویلو سیف آج ہی سینٹ کر دی۔",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.43,
+  "avg_logprob": -0.301,
+  "no_speech": 0.0
+ },
+ {
+  "id": "R04_clean",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "clean",
+  "text": "ونٹلن سرپ سکس باٹل، نیوکین فور باٹل اور گاویس کانٹو باٹل۔",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.44,
+  "avg_logprob": -0.189,
+  "no_speech": 0.261
+ },
+ {
+  "id": "R04_noisy",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "ونٹلن سیرپ سکس باٹل، نیوکین فور باٹل اور گاویس کانٹو باٹل۔",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.4,
+  "avg_logprob": -0.236,
+  "no_speech": 0.089
+ },
+ {
+  "id": "R04_harsh",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "ونٹرن سرپٹک بوٹل، نیوکنٹ پو بوٹل اور گیویس کانٹو بوٹل۔",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.38,
+  "no_speech": 0.001
+ },
+ {
+  "id": "R05_clean",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "clean",
+  "text": "کلاریسیڈ 500 والی 3 ڈبے اور لیف لوکس 250 کے 15 باکس۔",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.39,
+  "avg_logprob": -0.24,
+  "no_speech": 0.124
+ },
+ {
+  "id": "R05_noisy",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "کلاریسیڈ 500 والی 3 ڈبی اور لیف لاکس ٹو 50 کے 15 باکس۔",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.318,
+  "no_speech": 0.034
+ },
+ {
+  "id": "R05_harsh",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "پلیٹیٹ پائی ہنڈرڈ والی تھری ڈبی اور لیس لاکس سو ففٹی کے ففین باکس۔",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.45,
+  "avg_logprob": -0.365,
+  "no_speech": 0.004
+ },
+ {
+  "id": "R06_clean",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "clean",
+  "text": "گلو کو فیج تھرٹی باکس، کانکور ٹین باکس اور لو پرنس سیون باکس چاہیے۔",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.45,
+  "avg_logprob": -0.195,
+  "no_speech": 0.006
+ },
+ {
+  "id": "R06_noisy",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "گلو کو فیس 30 باکس، کانکور 10 باکس اور لو پرنس 7 باکس چاہیے۔",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.208,
+  "no_speech": 0.012
+ },
+ {
+  "id": "R06_harsh",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "گلو کو پھر 30 باکس، کون کو 10 باکس اور لو پرنٹ 7 باکس چاہیے۔",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.4,
+  "avg_logprob": -0.192,
+  "no_speech": 0.002
+ },
+ {
+  "id": "R07_clean",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "clean",
+  "text": "دھائی دس ڈبے، اوگمنٹن اور پانچ ڈبے، رائزک، بھیج دو۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.136,
+  "no_speech": 0.039
+ },
+ {
+  "id": "R07_noisy",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "دھائی دس ڈبے، اوگمنٹنگ اور پانچ ڈبے، رائزک، بھیج دو۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.43,
+  "avg_logprob": -0.191,
+  "no_speech": 0.024
+ },
+ {
+  "id": "R07_harsh",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "دس ڈبے، پانچ بوتل، بیس پتے۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.4,
+  "avg_logprob": -0.225,
+  "no_speech": 0.011
+ },
+ {
+  "id": "R08_clean",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "clean",
+  "text": "بیس پتے فلیجل اور تین بوتل موٹلیم چاہیے۔",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.4,
+  "avg_logprob": -0.15,
+  "no_speech": 0.005
+ },
+ {
+  "id": "R08_noisy",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "بیس پتے فلیجل اور تین بوتل موٹلیم چاہیے۔",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.37,
+  "avg_logprob": -0.149,
+  "no_speech": 0.019
+ },
+ {
+  "id": "R08_harsh",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "دیس پتے، فلیجل اور سین بوتل موٹلیم چاہے۔",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.36,
+  "avg_logprob": -0.296,
+  "no_speech": 0.002
+ },
+ {
+  "id": "R09_clean",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "clean",
+  "text": "نوویڈیٹ کے دو ڈبے اور پولی فیکس کی چار ٹیوب بھیجنا۔",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.42,
+  "avg_logprob": -0.119,
+  "no_speech": 0.002
+ },
+ {
+  "id": "R09_noisy",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "نوویڈیٹ کے دو ڈبے اور پولیفیکس کی چار پیوب بھیجنا۔",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.37,
+  "avg_logprob": -0.179,
+  "no_speech": 0.002
+ },
+ {
+  "id": "R09_harsh",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "موگزنٹ کے دو ڈبے اور پولیسٹ بیٹس کی چار کیو او بھیجنا۔",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.4,
+  "avg_logprob": -0.38,
+  "no_speech": 0.007
+ },
+ {
+  "id": "R10_clean",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "clean",
+  "text": "سر بیکس کے پچاس ڈبے اور بروفن سرپ کی ساتھ بوتل۔",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.42,
+  "avg_logprob": -0.113,
+  "no_speech": 0.001
+ },
+ {
+  "id": "R10_noisy",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "سر بیکس کے پچاس ڈبے اور بروفن سرپ کی ساتھ بوتل۔",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.37,
+  "avg_logprob": -0.13,
+  "no_speech": 0.011
+ },
+ {
+  "id": "R10_harsh",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "سردکس کے پچاس ڈبے اور بھومن سرم کی ساتھ بوتل۔",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.288,
+  "no_speech": 0.008
+ },
+ {
+  "id": "E01_clean",
+  "utt": "E01",
+  "group": "english",
+  "cond": "clean",
+  "text": "ہیلو، پلیز سنڈ ٹین باکسز آف اگمنٹن اور فائیو باکسز آف ریسیٹ۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.42,
+  "avg_logprob": -0.14,
+  "no_speech": 0.224
+ },
+ {
+  "id": "E01_noisy",
+  "utt": "E01",
+  "group": "english",
+  "cond": "noisy",
+  "text": "ہیلو، پلیز سنڈ ٹین باکسز آف اگمنٹن اور پائی باکسز آف ریسک۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.206,
+  "no_speech": 0.039
+ },
+ {
+  "id": "E01_harsh",
+  "utt": "E01",
+  "group": "english",
+  "cond": "harsh",
+  "text": "ڈبے، پانچ بوتل، بیس پتے۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.83,
+  "avg_logprob": -0.04,
+  "no_speech": 0.023
+ },
+ {
+  "id": "E02_clean",
+  "utt": "E02",
+  "group": "english",
+  "cond": "clean",
+  "text": "میں 20 سٹرپز فلاگل اور 3 باتل موٹیلئیم کی ضرورت ہے۔",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.478,
+  "no_speech": 0.19
+ },
+ {
+  "id": "E02_noisy",
+  "utt": "E02",
+  "group": "english",
+  "cond": "noisy",
+  "text": "میں موڈلیم کے 3 باتلوں کے 20 پسٹر فلاگل اور موڈلیم کے 20 پسٹر فلاگل ضرورت کرتا ہوں۔",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.43,
+  "avg_logprob": -0.648,
+  "no_speech": 0.078
+ },
+ {
+  "id": "E02_harsh",
+  "utt": "E02",
+  "group": "english",
+  "cond": "harsh",
+  "text": "میں مجھے 20 سٹرپز موڈلیاں اور 3 بوٹل موڈلیاں ضرورت ہے۔",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.39,
+  "avg_logprob": -0.59,
+  "no_speech": 0.003
+ },
+ {
+  "id": "E03_clean",
+  "utt": "E03",
+  "group": "english",
+  "cond": "clean",
+  "text": "سنڈ ففٹی باکسز آف ڈس پرن، اینڈ ٹو کارٹنز آف سر بیکس بائی ڈس ایوننگ۔",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.46,
+  "avg_logprob": -0.145,
+  "no_speech": 0.244
+ },
+ {
+  "id": "E03_noisy",
+  "utt": "E03",
+  "group": "english",
+  "cond": "noisy",
+  "text": "سنڈ 50 باکسز آف دس پرن، اینڈ ٹو کارٹنز آف سر بیکس بائی دس ایوننگ۔",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.44,
+  "avg_logprob": -0.244,
+  "no_speech": 0.043
+ },
+ {
+  "id": "E03_harsh",
+  "utt": "E03",
+  "group": "english",
+  "cond": "harsh",
+  "text": "نئی سنٹس پفٹی باکسز آف دس پرنڈز، اینڈ ٹو کارٹنز آف سر بیٹھ بائی ڈس ایڈن اوڈ گاویس کونٹ، اینڈ ٹو کارٹنز آف سر بیٹھ بائی ڈس ایڈن اوڈ گاویس کونٹ۔",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_harsh.ogg",
+  "language": "Urdu",
+  "sec": 1.65,
+  "avg_logprob": -0.168,
+  "no_speech": 0.021
+ },
+ {
+  "id": "E04_clean",
+  "utt": "E04",
+  "group": "english",
+  "cond": "clean",
+  "text": "ایک نکسم 40 اور چھ بکسیز ویلوسیف پلیز۔",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.44,
+  "avg_logprob": -0.602,
+  "no_speech": 0.241
+ },
+ {
+  "id": "E04_noisy",
+  "utt": "E04",
+  "group": "english",
+  "cond": "noisy",
+  "text": "ایک نکسم 40 اور چھ بکسیز ویلو سف پلیز۔",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.42,
+  "avg_logprob": -0.642,
+  "no_speech": 0.141
+ },
+ {
+  "id": "E04_harsh",
+  "utt": "E04",
+  "group": "english",
+  "cond": "harsh",
+  "text": "ایک باکس نیس ام کارٹی اور چھاں باکس ویلوسیس پلی۔",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.4,
+  "avg_logprob": -0.587,
+  "no_speech": 0.021
+ },
+ {
+  "id": "E05_clean",
+  "utt": "E05",
+  "group": "english",
+  "cond": "clean",
+  "text": "15 باٹلز آف وینٹلن سیراپ اور 6 باٹلز آف میوکین۔",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.273,
+  "no_speech": 0.228
+ },
+ {
+  "id": "E05_noisy",
+  "utt": "E05",
+  "group": "english",
+  "cond": "noisy",
+  "text": "15 باٹلز ونٹلن سیراپ اور 6 باٹلز میوکین۔",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.353,
+  "no_speech": 0.013
+ },
+ {
+  "id": "E05_harsh",
+  "utt": "E05",
+  "group": "english",
+  "cond": "harsh",
+  "text": "15 ڈبے کیونکہ ونٹلن سیرا اور 6 ڈبے کیونکہ نیوٹین۔",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.4,
+  "avg_logprob": -0.477,
+  "no_speech": 0.006
+ },
+ {
+  "id": "E06_clean",
+  "utt": "E06",
+  "group": "english",
+  "cond": "clean",
+  "text": "8 باکسز آف کلاریسیڈ، 512 باکسز آف لیفلوکس۔",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.42,
+  "avg_logprob": -0.225,
+  "no_speech": 0.215
+ },
+ {
+  "id": "E06_noisy",
+  "utt": "E06",
+  "group": "english",
+  "cond": "noisy",
+  "text": "8 باکسز آف کلاریسیڈ، 512 باکسز آف لیف لکس۔",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.333,
+  "no_speech": 0.12
+ },
+ {
+  "id": "E06_harsh",
+  "utt": "E06",
+  "group": "english",
+  "cond": "harsh",
+  "text": "8 باکسز آف کلاریسٹ، 512 باکسز آف لیٹل آف۔",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.467,
+  "no_speech": 0.06
+ },
+ {
+  "id": "E07_clean",
+  "utt": "E07",
+  "group": "english",
+  "cond": "clean",
+  "text": "30 باکسز آف گلوکوفیج اور 10 باکسز آف کانکور۔",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.39,
+  "avg_logprob": -0.202,
+  "no_speech": 0.271
+ },
+ {
+  "id": "E07_noisy",
+  "utt": "E07",
+  "group": "english",
+  "cond": "noisy",
+  "text": "30 باکسز آف گیوکوپیج اور 10 باکسز آف کانکو۔",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.36,
+  "avg_logprob": -0.271,
+  "no_speech": 0.132
+ },
+ {
+  "id": "E07_harsh",
+  "utt": "E07",
+  "group": "english",
+  "cond": "harsh",
+  "text": "30 باکسز اوپیوپیٹس اور 10 باکسز کامیوپس۔",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.37,
+  "avg_logprob": -0.478,
+  "no_speech": 0.002
+ },
+ {
+  "id": "E08_clean",
+  "utt": "E08",
+  "group": "english",
+  "cond": "clean",
+  "text": "پلیز ایڈ سیون باکسز آف لو پرنٹ ٹو مائی لاسٹ آرڈر۔",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.202,
+  "no_speech": 0.218
+ },
+ {
+  "id": "E08_noisy",
+  "utt": "E08",
+  "group": "english",
+  "cond": "noisy",
+  "text": "پلیز ایڈ سیون باکسز آف لو پرنٹو مائی لاسٹ آرڈر۔",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.186,
+  "no_speech": 0.175
+ },
+ {
+  "id": "E08_harsh",
+  "utt": "E08",
+  "group": "english",
+  "cond": "harsh",
+  "text": "مجھے آخری حصہ میں سو بکسیں۔",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.35,
+  "avg_logprob": -0.772,
+  "no_speech": 0.086
+ },
+ {
+  "id": "E09_clean",
+  "utt": "E09",
+  "group": "english",
+  "cond": "clean",
+  "text": "نائن باٹلز آف گاویس کان اور سیون باٹلز آف بروفن سیرا۔",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.224,
+  "no_speech": 0.251
+ },
+ {
+  "id": "E09_noisy",
+  "utt": "E09",
+  "group": "english",
+  "cond": "noisy",
+  "text": "9 باٹل گیویس کون اور 7 باٹل بروفن سرپ۔",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.41,
+  "avg_logprob": -0.357,
+  "no_speech": 0.035
+ },
+ {
+  "id": "E09_harsh",
+  "utt": "E09",
+  "group": "english",
+  "cond": "harsh",
+  "text": "تیسے باتلز گیسپان اور سبز باتلز گروپن سڈا۔",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.38,
+  "avg_logprob": -0.735,
+  "no_speech": 0.018
+ },
+ {
+  "id": "E10_clean",
+  "utt": "E10",
+  "group": "english",
+  "cond": "clean",
+  "text": "اے ہنڈرڈ سٹرپس آف ریڈکس اینڈ ٢٠ باکسز آف لپیگیٹ۔",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.42,
+  "avg_logprob": -0.278,
+  "no_speech": 0.308
+ },
+ {
+  "id": "E10_noisy",
+  "utt": "E10",
+  "group": "english",
+  "cond": "noisy",
+  "text": "ای ہنڈرڈ سٹرپس آف ریڈکس اینڈ ٢٠ باکسز آف لپیگٹ۔",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.51,
+  "avg_logprob": -0.301,
+  "no_speech": 0.115
+ },
+ {
+  "id": "E10_harsh",
+  "utt": "E10",
+  "group": "english",
+  "cond": "harsh",
+  "text": "مجھے ایک ہنڈرڈ ٹرپز او ریڈکس اور ٹوئنٹی باکسز او فلپنگ ایٹ۔",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.82,
+  "avg_logprob": -0.117,
+  "no_speech": 0.001
+ }
+]

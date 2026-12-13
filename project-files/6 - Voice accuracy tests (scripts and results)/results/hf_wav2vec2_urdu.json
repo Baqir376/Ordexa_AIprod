@@ -1,0 +1,1928 @@
+[
+ {
+  "id": "U01_clean",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "از سلام الی کم بھائی دست بے اگمنٹن اور پنچھ ڈب بے رائزیت بھیز دیں",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_clean.ogg",
+  "sec": 5.92
+ },
+ {
+  "id": "U01_noisy",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "از سلام الیکوم بھائی دست بے اگمنٹن اور پنچھ ڈببے رائی صیت بہیزتیں",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_noisy.ogg",
+  "sec": 0.12
+ },
+ {
+  "id": "U01_harsh",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "ات علام الیکک بہائی ڈفت ٹب رے اجمینٹہن اوٹماش ڈٹے رائس کائی لےکےپبائی لے",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_harsh.ogg",
+  "sec": 0.25
+ },
+ {
+  "id": "U02_clean",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "مجھے بھی صبتے فلیجل چاہیے اور تین بوتل موٹی لہمی",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_clean.ogg",
+  "sec": 1.34
+ },
+ {
+  "id": "U02_noisy",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "مجھے بھی صبت پلیجل چاہیے اور تین بوتل موتل ہے",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_noisy.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "U02_harsh",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "لمجھے بلک پتریکت چاہرے اور تین بوسو ناکاوراچمٹیسیٹیف",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_harsh.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "U03_clean",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "بھائی جان پچاس ڈبے ڈسپریم اور دو قارٹنز سربیکس آج شام تق پہنچادےں",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_clean.ogg",
+  "sec": 0.16
+ },
+ {
+  "id": "U03_noisy",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "بھائی جان پچاس ڈب بسپریم اور دو کارڈنز سربیکس اج شام طق پہنچادےا",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_noisy.ogg",
+  "sec": 0.12
+ },
+ {
+  "id": "U03_harsh",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "ہالی فیان پکچا  جب دید یناورغروف ہادونسردئاج سافسواادیلےا",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_harsh.ogg",
+  "sec": 0.13
+ },
+ {
+  "id": "U04_clean",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "اک دبہ نے کصن چالیس اور چاہہ ڈببیویل و صیف",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_clean.ogg",
+  "sec": 0.11
+ },
+ {
+  "id": "U04_noisy",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "اک دبہ نے کسن چالیس اور چاہ ڈبیبی ل و سے",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_noisy.ogg",
+  "sec": 0.07
+ },
+ {
+  "id": "U04_harsh",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "ااٹگبہ نےکسن سالیٹ اور شا خوٹیٹیکرو سےگیا",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_harsh.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "U05_clean",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "پندرا بوتال وینٹ ولینگ سیرپ اور چھے بوتعلمیوقین",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_clean.ogg",
+  "sec": 0.26
+ },
+ {
+  "id": "U05_noisy",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "پندرا بوتال وینٹ ولین صرپ اور چھے بوتل ینکیم",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_noisy.ogg",
+  "sec": 0.14
+ },
+ {
+  "id": "U05_harsh",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "فندرا بوتالبین ویین اخیرت اور اشے بوتل لمانورےلاکپر",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_harsh.ogg",
+  "sec": 0.15
+ },
+ {
+  "id": "U06_clean",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "کھول لریسٹ پانچھ سےوالی آچھ ڈبے اور لی فلوق س بارا ڈبے",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_clean.ogg",
+  "sec": 0.23
+ },
+ {
+  "id": "U06_noisy",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "کھل لریسب پانچھ سوالی آٹھ ڈبے اور لیفلقس بارا ڈبے",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_noisy.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "U06_harsh",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "کولدرسےپانٹھ سووالی آچھ ڈبے اور لف لقس بارا ڈلٹے پلیٹےسیایوے",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_harsh.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "U07_clean",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "تیس جبے گلوقوفچھ اور دست دببے کھنی کور پانچھ ملی گیرام",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_clean.ogg",
+  "sec": 0.14
+ },
+ {
+  "id": "U07_noisy",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "تیس ڈبے گلوقوفچھ اور دس دبے کھنی کور پانچھ ملی کیران",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_noisy.ogg",
+  "sec": 0.13
+ },
+ {
+  "id": "U07_harsh",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "تب پایک رکوٹٹ اورٹ ڈس کردیانفارٹ پانچ ملئ راکے",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_harsh.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "U08_clean",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "بھائی پچھ ہی طفا والا آڈا بس سمیں ساقتھ ڈبے لو پرن زیادہ کر دھے",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_clean.ogg",
+  "sec": 0.24
+ },
+ {
+  "id": "U08_noisy",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "بھائی پچھ ہی طفا والا آ ڈب بس صمیں ساتھ دبیلوفن زیادہ کرتھے",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_noisy.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "U08_harsh",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "بہائی پچھنی تفاہ والا آئی ٹر بس اکھنکتاک دبے لوفم زیادہ کرتےے",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_harsh.ogg",
+  "sec": 0.07
+ },
+ {
+  "id": "U09_clean",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "نووی ڈیٹ کی پچیس گولیوں والے دو ڈبے اور پولی فیکس کی چار ڈیوبیں",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_clean.ogg",
+  "sec": 0.11
+ },
+ {
+  "id": "U09_noisy",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "نووی ڈیٹ کی پچیاس گولیوں والے دو ڈبے اور بوی فیکس کی چاکھ لگے",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_noisy.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "U09_harsh",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "نہنوگدت کی پرچی لوڈیوں والے ڈوٹ رڈے اور کوڈیہ کیچاکامٹنڈ سربئی جن",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_harsh.ogg",
+  "sec": 0.07
+ },
+ {
+  "id": "U10_clean",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "گیو صکھون کی نا بوتلیں اور بروفند صرپ کی سات بوتلیں بھیج تو",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_clean.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "U10_noisy",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "گیو صکون کی نابوتلیں اور بروفن صرپ کی ساتھ بوتلیں پھیجتو",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_noisy.ogg",
+  "sec": 0.1
+ },
+ {
+  "id": "U10_harsh",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "گیوسپون کی نابوٹوین اور ڈرھنسرپ کیسن موٹلے ہےالا",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_harsh.ogg",
+  "sec": 0.07
+ },
+ {
+  "id": "U11_clean",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "ریجکس کے سوپتے اور لپی جٹ کے بھی اس ڈبے",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_clean.ogg",
+  "sec": 0.14
+ },
+ {
+  "id": "U11_noisy",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "ریجکس کے سوپتھے اور لپی جیٹ کے بھی اس ڈبدے",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_noisy.ogg",
+  "sec": 0.11
+ },
+ {
+  "id": "U11_harsh",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "نبریچ لت کے سوفتیک اور لکریڈیٹ یفنسے اوویل ٹےن",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_harsh.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "U12_clean",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "سیف اسپین چاٹ سو کہ چھے ڈب بے جلدی بھی زنا",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_clean.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "U12_noisy",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "سیف اسپین چاٹسو کے چھے ڈببے جلدی بھیزنا",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_noisy.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "U12_harsh",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "ٹٹین چاس کوکےچھے ڈبلے منٹل دی پھریٹنےبارئلا",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_harsh.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "U13_clean",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "عموق ص الپاچھ تو کے تین ڈببے اور ڈائی کھلوران جیل کے دس پیس",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_clean.ogg",
+  "sec": 0.44
+ },
+ {
+  "id": "U13_noisy",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "اموقصل پاکھ سو کے تین ڈببے اور ڈائی کھلوران جیل کے د پیس",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_noisy.ogg",
+  "sec": 0.07
+ },
+ {
+  "id": "U13_harsh",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "امکفانٹ سھو کی ٹین ڈبیل اور لائکس لوڑان جیل فبائانے",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_harsh.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "U14_clean",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "وہ ان پچاس کے بندرا ڈبے اور معٹیلم گولیاں چا ڈبے",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_clean.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "U14_noisy",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "وہ ر ان پچاس کے پندرا ڈبے اور معکلم گولیاں چا ڈبے",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_noisy.ogg",
+  "sec": 0.13
+ },
+ {
+  "id": "U14_harsh",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "ورین پچاہکےبنرا ڈریل اور موقرم بولمن چھاائٹ پاکس بیکسٹن ڈیس گو",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_harsh.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "R01_clean",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "clean",
+  "text": "اصلم او الیکو بھائی ڈین باکس اوگمنٹن اار فئیف باکس نیک سم بھیٹھ دوپ لیز",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_clean.ogg",
+  "sec": 0.18
+ },
+ {
+  "id": "R01_noisy",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "مسلم او الیکمگھائی ٹین باکس ارمینٹنگ اارٹ فائنٹ باک نیکسم بھیٹھ ڈوک لیز",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_noisy.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "R01_harsh",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "ایلم اوالیک ائم گین واقٹ اولینسنگ پاٹ لانٹ باکس نیکٹن ریچ ڈا",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_harsh.ogg",
+  "sec": 0.15
+ },
+ {
+  "id": "R02_clean",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "clean",
+  "text": "فلیقل کے ٹونٹی پڑٹے اور موٹلیم کی تری بہٹل چاہیے اجنڈ",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_clean.ogg",
+  "sec": 0.1
+ },
+ {
+  "id": "R02_noisy",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "فلینکل کے ٹونٹی بٹے اور موٹلیم کی تھری باٹنل چاہیے اجنٹ",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_noisy.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "R02_harsh",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "فلانکن فسویلٹی برے اور موٹن سی بہتر چاہی اجپسرا",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_harsh.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "R03_clean",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "clean",
+  "text": "بھائی جان ٹویلت کارٹن ڈیسپرن اور ایک باکس ویلو صف آج ہی سنٹ کردی",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_clean.ogg",
+  "sec": 0.1
+ },
+ {
+  "id": "R03_noisy",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "گھاعی جان ویلٹ کارٹن ڈےسپریم اور ایک باکس ویلو صرف آج ہی سنٹ کردی",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_noisy.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "R03_harsh",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "لہای جان ویلگانڈٹنڈگرین ٹپاوٹ یک پام ویلوسسےخولان جی ینس کر یللاریپائٹ پن",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_harsh.ogg",
+  "sec": 0.07
+ },
+ {
+  "id": "R04_clean",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "clean",
+  "text": "ونٹلن سراپ سکس باٹل نیوںکن فو باٹل اور گیاوس کون ٹو باٹل",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_clean.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "R04_noisy",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "ونٹلن صرپ سکس باٹن میوںکن فو باٹل اور گیا اسکانچک باٹل",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_noisy.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "R04_harsh",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "ونٹن ٹراپ اک باٹلنیکن کو بوٹل اور گیا رسکانی باٹل ا",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_harsh.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "R05_clean",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "clean",
+  "text": "کلاری سٹ فائب ہنڈرڈ والی تھری ڈببی اور لف لانکس ٹوففٹی کے فیفتین باکز",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_clean.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "R05_noisy",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "پلیریسٹ فائنف ہنڈرڈ والی تھری ڈببی اارڈ لیف لانکس ٹوففٹی کے ففٹین باکس",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_noisy.ogg",
+  "sec": 0.1
+ },
+ {
+  "id": "R05_harsh",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "الینٹس فلڈ فائٹ ہانڈرڈ گالی تھری ڈبدی اور لس لانکس  ٹو ففٹی کے فکرین بٹ",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_harsh.ogg",
+  "sec": 0.16
+ },
+ {
+  "id": "R06_clean",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "clean",
+  "text": "گلو کو فس تھٹی باس کم کو ٹین باکس اور لوپرنز سیون باکس چاہیے",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_clean.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "R06_noisy",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "گلوںکو فنس تھاٹی باکس کم کو ٹین باکس اور لوپرسون باکس چاہیے",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_noisy.ogg",
+  "sec": 0.07
+ },
+ {
+  "id": "R06_harsh",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "لوکوفر ہاکل بکوکوٹےن برار ڈوفیلن اکٹ چیئہائی دست دیبیت",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_harsh.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "R07_clean",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "clean",
+  "text": "دھائی دست دھبے اور گمنٹن اور پانچھ دے رائی زیک بھیجھ دو",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_clean.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "R07_noisy",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "بھائی دست دھبے او گمنٹن اور پانچھ دیبے رائی زیک بھیج دو",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_noisy.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "R07_harsh",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "جنگہائی  ک یلیک اوٹ منفن ارپانچ سےبی ہئ یگیج ڈولے مانہا سہتے نپفہا",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_harsh.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "R08_clean",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "clean",
+  "text": "بیسبتی فلیجل اور تین بوتل موٹلیم چاہیے",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_clean.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "R08_noisy",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "بیس بٹے فلیجل اور تین بوتل موٹلیم چاہیئے",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_noisy.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "R08_harsh",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "بل م فلیٹن اار بورٹل موٹلیم ارن باکن کالو",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_harsh.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "R09_clean",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "clean",
+  "text": "نوبی ڈہٹ کہ دو ڈبے اور پالی فیکس کی چانٹ یو بھی جنا",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_clean.ogg",
+  "sec": 0.12
+ },
+ {
+  "id": "R09_noisy",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "نوبی ڈہنک کے دو ڈب اور پالی ٹیکس کی چانٹ کی و بھی جنا",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_noisy.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "R09_harsh",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "نونک رہی دول  ڈی  اور بالی پیکس کی چانٹایو گیجناقے",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_harsh.ogg",
+  "sec": 0.07
+ },
+ {
+  "id": "R10_clean",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "clean",
+  "text": "سربیکس کے پچانز ڈبے اور بروفن صرف کی ساںت بوتل",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_clean.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "R10_noisy",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "سربیکس کے پچان زربے اور بروفن صرف کی سانت بوتل",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_noisy.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "R10_harsh",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "ترپیک کے پٹان گبے اور ن کرفیناتھ ہھوسےچرپہان چیفھ تےے",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_harsh.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "E01_clean",
+  "utt": "E01",
+  "group": "english",
+  "cond": "clean",
+  "text": "ہیلو پلیز سنٹ ٹین باکسز ااف ابمئنٹن اینٹ فائف باک سیز افری سیٹ",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_clean.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "E01_noisy",
+  "utt": "E01",
+  "group": "english",
+  "cond": "noisy",
+  "text": "تھہیلولیز سینٹ ٹین باکسز ااف ارمئنٹن پینٹ فائنٹ باکسیز آفری سے",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_noisy.ogg",
+  "sec": 0.1
+ },
+ {
+  "id": "E01_harsh",
+  "utt": "E01",
+  "group": "english",
+  "cond": "harsh",
+  "text": "ہلولی ٹیم ٹ باسٹیاااسمئنرنگ ینٹ پائن اٹ سریود",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_harsh.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "E02_clean",
+  "utt": "E02",
+  "group": "english",
+  "cond": "clean",
+  "text": "آئینی ٹونٹی سٹرپ سافلیگل انتری باٹلز اف معٹھیلیم",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_clean.ogg",
+  "sec": 0.08
+ },
+ {
+  "id": "E02_noisy",
+  "utt": "E02",
+  "group": "english",
+  "cond": "noisy",
+  "text": "آئنی ٹونٹی سٹرپ ساففلیگل انٹری باٹلزاف معٹیلیم",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_noisy.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "E02_harsh",
+  "utt": "E02",
+  "group": "english",
+  "cond": "harsh",
+  "text": "وآئینی ویناسٹرٹفلایکل اینسی باسل سفموچھللاللیا",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_harsh.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "E03_clean",
+  "utt": "E03",
+  "group": "english",
+  "cond": "clean",
+  "text": "سنڈ ففٹی باکسیز افڈسپریناینڈ ٹوپ کارٹنز ااف سربیکس بائدس ایب نیں",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_clean.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "E03_noisy",
+  "utt": "E03",
+  "group": "english",
+  "cond": "noisy",
+  "text": "سینٹ ففٹی باک سی اف ڈسپریناین ٹوکانٹنز اا سربیکس بائڈس کیب نگیں",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_noisy.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "E03_harsh",
+  "utt": "E03",
+  "group": "english",
+  "cond": "harsh",
+  "text": "نٹن  باہوسےااسگرین اینڈ گوپکانٹنز اپٹربیکس بائٹڈکنےکیب رام  جپینڈ ابل",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_harsh.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "E04_clean",
+  "utt": "E04",
+  "group": "english",
+  "cond": "clean",
+  "text": "ون باک س افنیکم فوٹی این فور بکسن ا ویلوںسف پلیز",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_clean.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "E04_noisy",
+  "utt": "E04",
+  "group": "english",
+  "cond": "noisy",
+  "text": "ون باک سافٹنیکم وٹی اینٹفور باکس افٹ ویلوسف پلیز",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_noisy.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "E04_harsh",
+  "utt": "E04",
+  "group": "english",
+  "cond": "harsh",
+  "text": "ون فوک ساف الیک اوکی این وکٹ  اسویلٹ بلہیویرن کیناہوسوالے",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_harsh.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "E05_clean",
+  "utt": "E05",
+  "group": "english",
+  "cond": "clean",
+  "text": "ففٹین باٹلز آف وینٹلن سے راک اینڈ سکس باٹلز اف نی وکئیں",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_clean.ogg",
+  "sec": 0.06
+ },
+ {
+  "id": "E05_noisy",
+  "utt": "E05",
+  "group": "english",
+  "cond": "noisy",
+  "text": "فٹین باٹلز آف بینٹیلن سے راکھ اینڈ سکس باٹلز اف میوکیں",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_noisy.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "E05_harsh",
+  "utt": "E05",
+  "group": "english",
+  "cond": "harsh",
+  "text": "اررین باٹلز اٹ وینٹ فلنز سےرایسینڈ ٹسراٹلز آٹ لیم گیم انوالے",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_harsh.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "E06_clean",
+  "utt": "E06",
+  "group": "english",
+  "cond": "clean",
+  "text": "ایکھ باکسنز اف قلارسڈ فائیف ہنڈڈ انٹویلت باکسے اف لیف لاقز",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_clean.ogg",
+  "sec": 0.07
+ },
+ {
+  "id": "E06_noisy",
+  "utt": "E06",
+  "group": "english",
+  "cond": "noisy",
+  "text": "ایک باکسس اف قلارسڈ فائن ہنڈڈ انٹویلت باکس اف لیف لاقس",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_noisy.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "E06_harsh",
+  "utt": "E06",
+  "group": "english",
+  "cond": "harsh",
+  "text": "ا باکسٹر اف کلارسٹ فائم ہمبڈانویسٹ باکسٹر افمیٹلا",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_harsh.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "E07_clean",
+  "utt": "E07",
+  "group": "english",
+  "cond": "clean",
+  "text": "تھرٹی باکس سےز ااف ڈیو کو فرڈ ہینٹین بکس سےز اف قوم کور",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_clean.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "E07_noisy",
+  "utt": "E07",
+  "group": "english",
+  "cond": "noisy",
+  "text": "کھورٹی باکس سےز اک ڈیو کورڈ ھینٹن باکس سے اس ااف کام کو",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_noisy.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "E07_harsh",
+  "utt": "E07",
+  "group": "english",
+  "cond": "harsh",
+  "text": "اسرٹی اککلیس ااسیوکٹیسائن ٹنگ راسٹریس اٹ کانوٹ کلوڑ کپ لوتا",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_harsh.ogg",
+  "sec": 0.04
+ },
+ {
+  "id": "E08_clean",
+  "utt": "E08",
+  "group": "english",
+  "cond": "clean",
+  "text": "پلی اسانچھ سون باکسز اف لوپرن تمہائی لا سٹ آوڈا",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_clean.ogg",
+  "sec": 0.04
+ },
+ {
+  "id": "E08_noisy",
+  "utt": "E08",
+  "group": "english",
+  "cond": "noisy",
+  "text": "پلی اسینچھ سون باکسز افلوپرن تمائ لاسٹ وڈا",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_noisy.ogg",
+  "sec": 0.03
+ },
+ {
+  "id": "E08_harsh",
+  "utt": "E08",
+  "group": "english",
+  "cond": "harsh",
+  "text": "ورےای فینک فرن باکسرتپلون کمائ نہ سولیاوڑچا",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_harsh.ogg",
+  "sec": 0.09
+ },
+ {
+  "id": "E09_clean",
+  "utt": "E09",
+  "group": "english",
+  "cond": "clean",
+  "text": "نائن باٹلز آف گیوس قان اینڈ سیبن باٹلز اف بروفن سے را",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_clean.ogg",
+  "sec": 0.07
+ },
+ {
+  "id": "E09_noisy",
+  "utt": "E09",
+  "group": "english",
+  "cond": "noisy",
+  "text": "نائن باٹلز آف ڈیوس کان اینڈ سبن باٹلز اف بروفن سے را",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_noisy.ogg",
+  "sec": 0.04
+ },
+ {
+  "id": "E09_harsh",
+  "utt": "E09",
+  "group": "english",
+  "cond": "harsh",
+  "text": "نائن اٹل اوریاگری بانمین گریبن اٹل ااف گرودن سراہرٹی باکپ",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_harsh.ogg",
+  "sec": 0.04
+ },
+ {
+  "id": "E10_clean",
+  "utt": "E10",
+  "group": "english",
+  "cond": "clean",
+  "text": "ایہنڈرڈ سٹرپ سافروجکس انٹونٹی باکسز اف لپگ گیٹ",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_clean.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "E10_noisy",
+  "utt": "E10",
+  "group": "english",
+  "cond": "noisy",
+  "text": "ایہنڈرڈ سٹرپ سافریجکس انٹونٹی باکس افلمپگ گیٹ",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_noisy.ogg",
+  "sec": 0.05
+ },
+ {
+  "id": "E10_harsh",
+  "utt": "E10",
+  "group": "english",
+  "cond": "harsh",
+  "text": "فٹ ساریٹکس اینوینٹی یکٹ کروساٹلپنگیمایڈار بہک کےباہے دل",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_harsh.ogg",
+  "sec": 0.05
+ }
+]

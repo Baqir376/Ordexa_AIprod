@@ -1,0 +1,80 @@
+<template>
+  <style>
+@font-face { font-family: "IT"; src: url("assets/fonts/it-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "IT"; src: url("assets/fonts/it-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "IT"; src: url("assets/fonts/it-800.woff2") format("woff2"); font-weight: 800; }
+@font-face { font-family: "JBM"; src: url("assets/fonts/jbmono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "NQ"; src: url("assets/fonts/noto-nastaliq-urdu.woff2") format("woff2"); font-weight: 500; }
+#root { position: absolute; inset: 0; overflow: hidden; font-family: "IT", sans-serif; color: #141414; background: transparent; }
+#root > .fx { position: absolute; inset: 0; overflow: hidden; background: #f5f3ee; will-change: opacity; }
+#root .bgb { position: absolute; inset: 0; background: radial-gradient(900px 640px at 82% 12%, rgba(207,233,218,.75), transparent 70%), radial-gradient(800px 600px at 6% 96%, rgba(239,224,195,.7), transparent 70%); }
+#root .mono { font-family: "JBM", monospace; letter-spacing: .12em; text-transform: uppercase; }
+#root .g { background: linear-gradient(100deg, #0e7a4f 0%, #23b373 45%, #b08d57 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+#root .cap { position: absolute; font-weight: 800; letter-spacing: -.04em; line-height: 1.02; }
+#root .kick { position: absolute; font-size: 22px; color: #0e7a4f; }
+#root .ln { display: block; overflow: hidden; padding-bottom: .12em; margin-bottom: -.12em; }
+#root .ln > span { display: inline-block; }
+/* phone */
+#root .phone { position: absolute; width: 400px; height: 820px; border-radius: 66px; background: linear-gradient(145deg, #2b2b2b, #0b0b0b 40%, #1d1d1d); padding: 13px; box-shadow: 0 0 0 2px #3a3a3a inset, 0 80px 120px -50px rgba(0,0,0,.45), 0 30px 50px -30px rgba(0,0,0,.35); }
+#root .scr { position: relative; width: 100%; height: 100%; border-radius: 54px; overflow: hidden; background: #efeae2; }
+#root .isl { position: absolute; left: 50%; top: 12px; width: 118px; height: 34px; margin-left: -59px; border-radius: 20px; background: #000; z-index: 9; }
+#root .sb { height: 54px; display: flex; justify-content: space-between; align-items: center; padding: 8px 34px 0; font-weight: 600; font-size: 16px; background: #f7f6f3; }
+#root .hd { height: 66px; background: #f7f6f3; display: flex; align-items: center; gap: 12px; padding: 0 16px; border-bottom: 1px solid #e4e1da; }
+#root .av { width: 42px; height: 42px; border-radius: 50%; background: #c48b3a; color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 15px; }
+#root .hd b { display: block; font-size: 21px; font-weight: 600; }
+#root .hd small { font-size: 13px; color: #8b8a85; }
+#root .msgs { position: absolute; left: 12px; right: 12px; bottom: 78px; display: flex; flex-direction: column; gap: 9px; }
+#root .bb { max-width: 88%; padding: 11px 14px 8px; border-radius: 14px; font-size: 23px; line-height: 1.35; background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.08); align-self: flex-start; border-top-left-radius: 4px; }
+#root .bb.me { align-self: flex-end; background: #d9fdd3; border-top-left-radius: 14px; border-top-right-radius: 4px; }
+#root .bb small { display: block; text-align: right; font-size: 14px; color: #8b8a85; margin-top: 2px; }
+#root .inp { position: absolute; left: 0; right: 0; bottom: 0; height: 74px; background: #f7f6f3; display: flex; align-items: center; gap: 10px; padding: 0 14px 12px; }
+#root .inp div { flex: 1; height: 42px; border-radius: 21px; background: #fff; color: #a3a19b; font-size: 16px; display: flex; align-items: center; padding: 0 16px; }
+#root .inp i { width: 42px; height: 42px; border-radius: 50%; background: #25d366; }
+#root .pdf { display: flex; gap: 12px; align-items: center; width: 260px; }
+#root .pdf i { width: 38px; height: 46px; border-radius: 6px; background: #d9462b; color: #fff; font-style: normal; font-size: 11px; font-weight: 800; display: grid; place-items: center; }
+#root .pdf b { font-size: 20px; display: block; } #root .pdf span { font-size: 17px; color: #6f6d67; }
+/* real app frame */
+#root .app { position: absolute; left: 0; top: 0; width: 1584px; height: 961px; transform-origin: 0 0; }
+#root .app img { position: absolute; left: 0; top: 0; width: 1584px; height: 961px; }
+#root .hl { position: absolute; border-radius: 16px; border: 4px solid #23b373; box-shadow: 0 0 0 10px rgba(35,179,115,.18); opacity: 0; }
+#root .capcard { position: absolute; left: 90px; bottom: 80px; padding: 30px 40px; border-radius: 30px; background: rgba(20,20,20,.9); color: #f5f3ee; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); }
+#root .capcard b { display: block; font-size: 58px; font-weight: 800; letter-spacing: -.04em; line-height: 1.04; }
+#root .capcard span { display: block; font-size: 32px; font-weight: 600; color: #8ee6b8; margin-top: 10px; letter-spacing: -.02em; }
+
+
+#root > .fx { background: #eef0fb; }
+#ap-cur { position: absolute; left: 0; top: 0; width: 64px; height: 76px; z-index: 6; }
+#ap-rip { position: absolute; left: 1330px; top: 305px; width: 20px; height: 20px; margin: -10px; border-radius: 50%; border: 4px solid #23b373; opacity: 0; }
+#ap-st { position: absolute; right: 120px; top: 560px; padding: 14px 34px; border: 8px solid #0e7a4f; color: #0e7a4f; border-radius: 22px; font-weight: 800; font-size: 76px; letter-spacing: .05em; background: rgba(255,255,255,.92); opacity: 0; z-index: 7; }
+
+  </style>
+  <div id="root" data-composition-id="approve" data-width="1920" data-height="1080">
+    <div id="approve-fx" class="fx">
+    <div class="bgb"></div>
+
+    <div id="ap-app" class="app"><img src="assets/img/app-ready.png" alt="Ordexa app: Approve and bill" /><div id="ap-rip"></div></div>
+    <svg id="ap-cur" viewBox="0 0 34 40"><path d="M3 2 L3 32 L11 25 L16 37 L22 34 L17 23 L28 23 Z" fill="#141414" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" /></svg>
+    <div id="ap-st">APPROVED</div>
+    <div id="ap-cap" class="capcard"><b>A person approves every bill.</b><span>One click. The AI never bills on its own.</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
+      tl.fromTo("#approve-fx", { opacity: 0 }, { opacity: 1, duration: .55, ease: "power1.inOut" }, 0);
+
+      tl.fromTo("#ap-app", { x: 70, y: 0, scale: 1.1238 }, { x: 70, y: 0, scale: 1.1238, duration: .01 }, 0);
+      tl.to("#ap-app", { x: -979, y: -16, scale: 1.686, duration: 1, ease: "power3.inOut" }, .5);
+      tl.fromTo("#ap-cap", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: .6, ease: "expo.out" }, .9);
+      tl.fromTo("#ap-cur", { x: 1900, y: 1100 }, { x: 1263 - 3, y: 498 - 2, duration: .9, ease: "power3.out" }, 1.3);
+      tl.to("#ap-cur", { scale: .82, transformOrigin: "10% 5%", duration: .08, yoyo: true, repeat: 1 }, 2.25);
+      tl.fromTo("#ap-rip", { opacity: 1, scale: 0 }, { opacity: 0, scale: 9, duration: .7, ease: "power2.out" }, 2.3);
+      tl.fromTo("#ap-st", { opacity: 0, scale: 2.4, rotation: -26 }, { opacity: 1, scale: 1, rotation: -10, duration: .35, ease: "power4.in" }, 2.6);
+      tl.to("#ap-app", { x: -985, duration: .05, yoyo: true, repeat: 3 }, 2.95);
+
+      tl.set({}, {}, 5.55);
+      window.__timelines["approve"] = tl;
+    })();
+  </script>
+</template>

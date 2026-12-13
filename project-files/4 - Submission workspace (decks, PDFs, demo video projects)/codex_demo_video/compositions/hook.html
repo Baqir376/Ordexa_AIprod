@@ -1,0 +1,88 @@
+<template>
+  <style>
+    @font-face { font-family: "Geist"; src: url("assets/fonts/geist.woff2") format("woff2"); font-weight: 100 900; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Geist", sans-serif; color: #1c1f26; }
+    #root .field { position: absolute; inset: 0; }
+    #hk-f1 { background: #25d366; }
+    #hk-f2 { background: #ffb800; clip-path: circle(0px at 454px 650px); }
+    #hk-f3 { background: #5b5bf6; clip-path: circle(0px at 1310px 520px); }
+    #root .giant { position: absolute; left: 0; right: 0; top: 290px; text-align: center; font-weight: 900; font-size: 430px;
+      letter-spacing: -0.06em; line-height: 1; transform: translateY(-50%); white-space: nowrap; }
+    #hk-g1 { color: #1fb957; }
+    #hk-g2 { color: #eea900; }
+    #hk-g3 { color: #5050e6; }
+    /* voice-note bubble (WhatsApp incoming) */
+    #hk-voice { position: absolute; left: 330px; top: 500px; width: 1260px; height: 300px; background: #fff; border-radius: 44px;
+      box-shadow: 0 40px 80px rgba(10, 60, 30, .28), 0 8px 18px rgba(10, 60, 30, .14); display: flex; align-items: center; padding: 0 64px; gap: 44px; }
+    #hk-play { width: 120px; height: 120px; border-radius: 50%; background: #25d366; flex: none; position: relative; }
+    #hk-play::after { content: ""; position: absolute; left: 46px; top: 34px; border-left: 44px solid #fff; border-top: 26px solid transparent; border-bottom: 26px solid transparent; }
+    #hk-bars { flex: 1; height: 150px; display: flex; align-items: center; gap: 9px; }
+    #hk-bars i { display: block; flex: 1; border-radius: 6px; background: #c9d3cc; }
+    #hk-bars i.on { background: #128c7e; }
+    #hk-vmeta { position: absolute; left: 248px; bottom: 30px; font-size: 30px; color: #667781; font-weight: 500; }
+    #hk-vtime { position: absolute; right: 44px; bottom: 30px; font-size: 30px; color: #667781; font-weight: 500; }
+    /* photo */
+    #hk-photo { position: absolute; left: 560px; top: 300px; width: 800px; border-radius: 18px; overflow: hidden;
+      box-shadow: 0 50px 90px rgba(90, 60, 0, .35), 0 10px 22px rgba(90, 60, 0, .2); }
+    #hk-photo img { display: block; width: 100%; }
+    /* text bubble (WhatsApp outgoing) */
+    #hk-text { position: absolute; left: 380px; top: 480px; width: 1160px; min-height: 250px; background: #d9fdd3; border-radius: 40px;
+      padding: 44px 56px 70px; font-size: 52px; line-height: 1.3; font-weight: 500; color: #111b21;
+      box-shadow: 0 40px 80px rgba(20, 20, 90, .35), 0 8px 18px rgba(20, 20, 90, .18); }
+    #hk-text .meta { position: absolute; right: 40px; bottom: 22px; font-size: 28px; color: #53735a; }
+    #hk-caret { display: inline-block; width: 4px; height: 56px; background: #128c7e; vertical-align: -8px; margin-left: 4px; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+    <div id="hk-f1" class="field"><div id="hk-g1" class="giant" data-layout-allow-overlap>VOICE</div>
+      <div id="hk-voice">
+        <div id="hk-play"></div>
+        <div id="hk-bars"></div>
+        <div id="hk-vmeta">0:06 · Urdu</div>
+        <div id="hk-vtime">9:44 pm</div>
+      </div>
+    </div>
+    <div id="hk-f2" class="field"><div id="hk-g2" class="giant" data-layout-allow-overlap>PHOTO</div>
+      <div id="hk-photo"><img src="assets/img/handwritten-list.png" alt="" /></div>
+    </div>
+    <div id="hk-f3" class="field"><div id="hk-g3" class="giant" data-layout-allow-overlap>TEXT</div>
+      <div id="hk-text"><span id="hk-typed"></span><span id="hk-caret"></span><span class="meta">9:44 pm ✓✓</span></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      // waveform heights: a fixed, seeded shape (deterministic)
+      const H = [22,40,64,90,72,48,96,120,88,60,104,140,112,80,58,92,130,150,118,84,62,98,126,104,70,52,86,110,74,46,34,58,40,26];
+      const bars = document.getElementById("hk-bars");
+      H.forEach((h) => { const i = document.createElement("i"); i.style.height = h + "px"; bars.appendChild(i); });
+      const typed = "bhai 10 dabbe Augmentin 625 aur 5 patte Risek 20mg bhej do, 3 botal Gaviscon bhi";
+      const tEl = document.getElementById("hk-typed");
+      const tl = gsap.timeline({ paused: true });
+
+      // beat 1: voice note — first frame already readable (thumbnail), the giant word arrives with the play
+      tl.fromTo("#hk-voice", { scale: 0.92, y: 30 }, { scale: 1, y: 0, duration: 0.9, ease: "expo.out" }, 0);
+      tl.fromTo("#hk-g1", { opacity: 0.0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 1.0, ease: "expo.out" }, 0.05);
+      const prog = { p: 0 };
+      tl.to(prog, { p: 1, duration: 3.1, ease: "none", onUpdate: () => {
+        const n = Math.round(prog.p * H.length);
+        bars.querySelectorAll("i").forEach((b, k) => b.classList.toggle("on", k < n));
+      } }, 0.1);
+      tl.to("#hk-bars i", { scaleY: (k) => 0.55 + 0.45 * Math.abs(Math.sin(k * 1.7)), duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 15, stagger: { each: 0.02 } }, 0.1);
+
+      // beat 2: iris from the play button into marigold; the real photo drops in
+      tl.to("#hk-f2", { clipPath: "circle(2300px at 454px 650px)", duration: 0.55, ease: "power3.in" }, 3.0);
+      tl.fromTo("#hk-g2", { opacity: 0, scale: 1.1 }, { opacity: 1, scale: 1, duration: 0.8, ease: "expo.out" }, 3.35);
+      tl.fromTo("#hk-photo", { y: -900, rotation: -14 }, { y: 0, rotation: -5, duration: 0.85, ease: "back.out(1.25)" }, 3.3);
+
+      // beat 3: iris from the photo corner into indigo; the order types itself
+      tl.to("#hk-f3", { clipPath: "circle(2300px at 1310px 520px)", duration: 0.5, ease: "power3.in" }, 4.55);
+      tl.fromTo("#hk-g3", { opacity: 0, scale: 1.1 }, { opacity: 1, scale: 1, duration: 0.8, ease: "expo.out" }, 4.85);
+      tl.fromTo("#hk-text", { scale: 0.6, y: 120, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.7, ease: "expo.out" }, 4.8);
+      const ty = { n: 0 };
+      tl.to(ty, { n: typed.length, duration: 2.0, ease: "none", onUpdate: () => { tEl.textContent = typed.slice(0, Math.round(ty.n)); } }, 4.95);
+      tl.fromTo("#hk-caret", { opacity: 1 }, { opacity: 0, duration: 0.1 }, 7.0);
+      // hand-off: the giant word clears so pain opens on the same bubble
+      tl.to("#hk-g3", { opacity: 0, duration: 0.3, ease: "power2.in" }, 7.05);
+      window.__timelines["hook"] = tl;
+    })();
+  </script>
+</template>

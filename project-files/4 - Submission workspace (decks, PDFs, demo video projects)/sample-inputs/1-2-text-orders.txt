@@ -1,0 +1,11 @@
+Sample 1 - Roman Urdu text:
+bhai 10 dabbe Augmentin 625 aur 5 patte Risek 20mg bhej do, 3 botal Gaviscon bhi
+
+Sample 2 - Urdu script text:
+السلام علیکم، دس ڈبے پیناڈول ایکسٹرا اور پانچ بوتل کالپول بھیج دیں
+
+Sample 3 - photo: 3-photo-order-list.png
+Sample 4 - voice note: 4-voice-note-mixed-street-noise.ogg
+Sample 5 - voice note: 5-voice-note-urdu-noisy.ogg
+
+Send them in the app: WhatsApp sign-ups -> Test chat (simulator). See Ordexa-judge-guide.pdf.

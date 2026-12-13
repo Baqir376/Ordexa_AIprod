@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Ordexa - product fact sheet</title><link rel="stylesheet" href="page.css">
+<style>body{font-size:9.3pt;line-height:1.36}table{font-size:8.6pt}h2{margin:7px 0 2px}</style></head><body>
+<div class="page">
+<header><img src="logo.svg"><div><h1>Ordexa · Product fact sheet</h1><div class="sub">AI order desk + ERP for Pakistani medicine distributors</div></div>
+<div class="right" style="white-space:nowrap">AI Product Market Readiness Review<br>3 December 2026</div></header>
+
+<h2>Evaluation evidence</h2>
+<table>
+<tr><th>What we tested</th><th>Cases</th><th>Result</th></tr>
+<tr><td>Voice orders with <b>real recorded background noise</b> (Microsoft MS-SNSD: crowds, cafés, traffic, buses, AC), read end to end</td><td>34 orders, 20 noise recordings</td><td><span class="big">80.6%</span> of items right (untuned setup 35.8%); whole order right 70.6% (17.6%)</td></tr>
+<tr><td>Speech recognition on <b>real Pakistani speech</b> (UrduSpeech benchmark: Urdu, Urdu-English mixed, Pakistani English; street interviews, dramas, YouTube)</td><td>199 clips, 79 speakers</td><td>Word error 33.8% overall, 15% on Pakistani English; noise clean-up and prompt chosen by these runs</td></tr>
+<tr><td>Voice-order benchmark: Urdu, Roman Urdu and English orders, each clean, noisy and phone-quality</td><td>102 clips</td><td>Transcripts: 76.1% of items (was 60.2%). End to end 70.6% (was 28.9%)</td></tr>
+<tr><td>5 open Urdu speech models from Hugging Face, run on our GPU</td><td>102 clips each</td><td>11–40% vs 60% for Groq Whisper large-v3, so they are not used</td></tr>
+<tr><td>Voice notes with nobody talking (only noise or silence)</td><td>22 notes</td><td>19 recognised as "no speech"; none became an order</td></tr>
+<tr><td>Live red-team: prompt injection, fake prices, credit and identity claims, links, spam</td><td>16 attack cases</td><td><b>16/16</b> handled safely (Groq gpt-oss-120b, 24 Nov)</td></tr>
+<tr><td>Scripted WhatsApp conversations with live AI (sign-up, typos, changes, cancels, abuse)</td><td>50 shop chats</td><td>Problems found became 25 automated regression tests</td></tr>
+<tr><td>Automated tests on every code change (CI)</td><td>212 backend tests + desktop tests</td><td>All passing</td></tr>
+</table>
+<p class="small">Honest scope: no real distributor has piloted Ordexa yet. The spoken orders in our benchmarks use synthetic voices; real voices and real noise were each tested on public recordings. Measuring real shop voice notes is the first pilot goal.</p>
+
+<div class="grid" style="margin-top:4px">
+<div>
+<h2>Known limitations</h2>
+<ul>
+<li>Not yet used by a real distributor or its shops.</li>
+<li>About 6% of mixed Urdu-English voice notes come back translated to English by the speech model.</li>
+<li>Very poor phone-quality audio: only about half the items are read right. These notes are flagged "hard to hear".</li>
+<li>Boxes vs strips are not converted automatically. When the unit differs, the bot asks.</li>
+<li>Windows desktop only: no salesman mobile app, FBR tax integration or payroll yet.</li>
+<li>Free AI tier: rate limits and daily caps. Text orders fall back to a rule parser; voice and photo wait for staff.</li>
+<li>Live WhatsApp needs Meta business verification for each distributor. The demo uses the built-in WhatsApp simulator.</li>
+</ul>
+</div>
+<div>
+<h2>Data and privacy</h2>
+<ul>
+<li><b>Data comes from</b> the distributor's own catalogue, customers and stock (Excel import), and the shops' WhatsApp messages. The demo uses a public list of 845 medicines with placeholder prices and made-up shops.</li>
+<li><b>We store</b> messages, voice notes, photos, orders, bills, ledgers and an audit trail in the distributor's own database, separate from other businesses. Each PC keeps a local copy for offline billing.</li>
+<li><b>Sent outside:</b> order text, audio and photos go to Groq for reading. This is disclosed in the privacy policy, which also has a public data-deletion page.</li>
+<li><b>Human check:</b> the AI only proposes a draft. It has no database access and cannot set its own warning flags. A staff member with approval rights approves every bill, and flagged lines block approval.</li>
+</ul>
+</div>
+</div>
+
+<h2>AI-use disclosure</h2>
+<ul>
+<li><b>In the product:</b> Groq <i>gpt-oss-120b</i> reads orders (fallback <i>gpt-oss-20b</i>); <i>whisper-large-v3</i> transcribes voice notes; a Groq vision model reads photos. Matching, prices, stock, credit and all safety checks are ordinary code.</li>
+<li><b>Building it:</b> Claude Code (Anthropic) wrote and tested most of the code, ran the benchmarks and drafted documents, directed and reviewed by the team. Microsoft edge-tts voices generated benchmark orders. OpenCode and Antigravity were also used as AI coding assistants.</li>
+</ul>
+
+<h2>Contributions</h2>
+<table>
+<tr><td style="width:32%">Baqir Raza</td><td>Product lead: backend, AI order pipeline, WhatsApp integration and deployment.</td></tr>
+<tr><td>Ali Reza</td><td>Desktop app and interface design, the website and the live console.</td></tr>
+<tr><td>Murtaza Nawaz</td><td>Testing and evaluation: voice benchmarks, red-team tests, demo data, pitch and documents.</td></tr>
+</table>
+<div class="foot">Benchmarks and scripts: github.com/Baqir376/Ordexa_AIprod · backend/evals/voice/README.md · docs/adr/0007-ai-guardrails.md</div>
+</div></body></html>

@@ -1,0 +1,80 @@
+<template>
+  <style>
+    @font-face { font-family: "Geist"; src: url("assets/fonts/geist.woff2") format("woff2"); font-weight: 100 900; }
+    @font-face { font-family: "Geist Mono"; src: url("assets/fonts/geist-mono.woff2") format("woff2"); font-weight: 100 900; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Geist", sans-serif; color: #1c1f26; background: #f5f1e8; }
+    #rv-grain { position: absolute; inset: 0; opacity: .5; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.11  0 0 0 0 0.12  0 0 0 0 0.15  0 0 0 0.07 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"); }
+    #root .half { position: absolute; inset: 0; background: #ff4d3a; }
+    #rv-a { clip-path: polygon(0 0, 1240px 0, 680px 1080px, 0 1080px); }
+    #rv-b { clip-path: polygon(1240px 0, 1920px 0, 1920px 1080px, 680px 1080px); }
+    #root .stamp { position: absolute; left: 50%; top: 50%; width: 1500px; margin-left: -750px; margin-top: -190px; text-align: center;
+      font-size: 190px; font-weight: 900; letter-spacing: -0.05em; line-height: .95; color: #fff; transform: rotate(-4deg); }
+    #root .stamp small { display: block; font-size: 46px; font-weight: 600; letter-spacing: 0; margin-top: 26px; color: #ffe3de; }
+    #rv-cam { position: absolute; inset: 0; transform-origin: 960px 400px; }
+    #rv-mark { position: absolute; left: 700px; top: 120px; width: 520px; height: 520px; overflow: visible; }
+    #rv-word { position: absolute; left: 0; right: 0; top: 664px; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 500;
+      font-size: 120px; letter-spacing: .24em; padding-left: .24em; color: #22262d; }
+    #rv-word span { display: inline-block; }
+    #rv-sub { position: absolute; left: 0; right: 0; top: 830px; text-align: center; font-size: 44px; font-weight: 500; color: #5a5f6a; letter-spacing: -0.01em; }
+    #rv-sub b { font-weight: 700; color: #1c1f26; position: relative; z-index: 0; }
+    #rv-hl::before { content: ""; position: absolute; left: -8px; right: -8px; top: 12%; bottom: 4%; background: #ffb800; opacity: .6; border-radius: 8px; transform-origin: left center; transform: scaleX(var(--s, 0)); z-index: -1; }
+    #rv-wa::after { content: ""; position: absolute; left: 0; right: 0; bottom: -8px; height: 7px; border-radius: 4px; background: #25d366; transform-origin: left center; transform: scaleX(var(--s, 0)); }
+    #root .pill { position: absolute; left: 0; top: 0; height: 104px; border-radius: 52px; padding: 0 44px 0 30px; display: flex; align-items: center; gap: 20px;
+      font-size: 40px; font-weight: 600; color: #fff; box-shadow: 0 24px 50px rgba(28, 31, 38, .22); white-space: nowrap; }
+    #root .pill i { width: 52px; height: 52px; border-radius: 50%; background: rgba(255, 255, 255, .28); display: block; }
+    #rv-p1 { background: #25d366; } #rv-p2 { background: #ffb800; color: #1c1f26; } #rv-p3 { background: #5b5bf6; }
+    #rv-slip { position: absolute; left: 760px; top: 560px; width: 400px; height: 0; overflow: hidden; background: #fff; border-radius: 0 0 16px 16px;
+      box-shadow: 0 30px 60px rgba(28, 31, 38, .18); font-family: "Geist Mono", monospace; }
+    #rv-slip div { padding: 26px 30px; font-size: 26px; line-height: 1.5; color: #1c1f26; }
+    #rv-slip b { font-size: 40px; display: block; margin-top: 6px; }
+  </style>
+  <div id="root" data-composition-id="reveal" data-width="1920" data-height="1080">
+    <div id="rv-grain"></div>
+    <div id="rv-cam">
+      <svg id="rv-mark" viewBox="360 59 560 560">
+        <defs><clipPath id="rv-cut"><polygon points="0,0 858,0 294,848 0,848" /></clipPath></defs>
+        <g id="rv-ring-g"><path id="rv-ring" clip-path="url(#rv-cut)" fill-rule="evenodd" fill="#22262d" d="M577,193 a114,140 0 1,0 0.01,0 Z M578,230 a70,104 0 1,1 -0.01,0 Z" /></g>
+        <path id="rv-blade" fill="#22262d" d="M772,155 Q659,346 527,523 Q640,332 772,155 Z" />
+        <polygon id="rv-x1" fill="#22262d" points="777,200 817,200 636,473 593,473" />
+        <polygon id="rv-x2" fill="#22262d" points="714.6,310 815,473 768,473 689,340" />
+      </svg>
+      <div id="rv-word"><span>O</span><span>R</span><span>D</span><span>E</span><span>X</span><span>A</span></div>
+      <div id="rv-sub">An ERP for medicine distributors, with an <b id="rv-hl">AI order desk</b> that <b id="rv-wa">reads WhatsApp</b></div>
+    </div>
+    <div id="rv-p1" class="pill"><i></i>Voice note</div>
+    <div id="rv-p2" class="pill"><i></i>Photo</div>
+    <div id="rv-p3" class="pill"><i></i>Text</div>
+    <div id="rv-a" class="half" data-layout-allow-overlap><div class="stamp">WRONG<br />MEDICINE<small>one look-alike name, one wrong box</small></div></div>
+    <div id="rv-b" class="half" data-layout-allow-overlap><div class="stamp">WRONG<br />MEDICINE<small>one look-alike name, one wrong box</small></div></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // the cut: both halves fall apart along the blade's angle (on the drop)
+      tl.fromTo("#rv-a", { x: 0, y: 0, rotation: 0 }, { x: -1250, y: -260, rotation: -7, duration: 0.85, ease: "power3.in" }, 0.08);
+      tl.fromTo("#rv-b", { x: 0, y: 0, rotation: 0 }, { x: 1250, y: 260, rotation: 7, duration: 0.85, ease: "power3.in" }, 0.08);
+      // blade slices in along its own axis, then the ring and the X assemble round it
+      tl.fromTo("#rv-blade", { x: 900, y: -1350, opacity: 1 }, { x: 0, y: 0, duration: 0.5, ease: "expo.out" }, 0.0);
+      tl.fromTo("#rv-ring-g", { rotation: -160, scale: 0.4, opacity: 0, svgOrigin: "577 333" }, { rotation: 0, scale: 1, opacity: 1, svgOrigin: "577 333", duration: 1.1, ease: "expo.out" }, 0.45);
+      tl.fromTo("#rv-x1", { x: 320, opacity: 0 }, { x: 0, opacity: 1, duration: 0.8, ease: "expo.out" }, 0.7);
+      tl.fromTo("#rv-x2", { x: 260, y: 120, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.8, ease: "expo.out" }, 0.82);
+      tl.fromTo("#rv-word span", { opacity: 0, x: (i) => (i - 2.5) * 90, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.9, ease: "expo.out", stagger: 0.05 }, 1.05);
+      tl.fromTo("#rv-sub", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power2.out" }, 2.4);
+      tl.fromTo("#rv-hl", { "--s": 0 }, { "--s": 1, duration: 0.45, ease: "power2.inOut" }, 4.85);
+      tl.fromTo("#rv-wa", { "--s": 0 }, { "--s": 1, duration: 0.45, ease: "power2.inOut" }, 6.05);
+      // three inputs orbit in and dive into the O
+      const pills = [["#rv-p3", -420, 300], ["#rv-p1", 2000, 160], ["#rv-p2", 2000, 820]];
+      pills.forEach(([s, x0, y0], i) => {
+        tl.fromTo(s, { x: x0, y: y0, scale: 1, opacity: 1 }, { x: [180, 1420, 1360][i], y: [420, 300, 640][i], duration: 0.7, ease: "expo.out" }, [7.4, 7.85, 8.45][i]);
+        tl.to(s, { x: 830, y: 290, scale: 0.05, opacity: 0, duration: 0.35, ease: "power3.in" }, 8.85 + i * 0.06);
+      });
+      tl.to("#rv-sub", { opacity: 0, filter: "blur(8px)", duration: 0.2 }, 8.75);
+      tl.to("#rv-word", { y: 60, opacity: 0, duration: 0.3, ease: "power3.in" }, 8.85);
+      // ... and a bill prints out of it
+      tl.to("#rv-ring-g", { scale: 1.06, svgOrigin: "577 333", duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out" }, 9.05);
+      // zoom through the O into the next world
+      tl.to("#rv-cam", { scale: 9, x: 531, y: 374, duration: 0.6, ease: "power3.in" }, 9.15);
+      window.__timelines["reveal"] = tl;
+    })();
+  </script>
+</template>

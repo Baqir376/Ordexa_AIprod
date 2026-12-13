@@ -1,0 +1,110 @@
+<template>
+  <style>
+    @font-face { font-family: "Geist"; src: url("assets/fonts/geist.woff2") format("woff2"); font-weight: 100 900; }
+    @font-face { font-family: "Geist Mono"; src: url("assets/fonts/geist-mono.woff2") format("woff2"); font-weight: 100 900; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Geist", sans-serif; color: #fff; background: #075e54; }
+    #vc-stage { position: absolute; inset: 0; }
+    #vc-label { position: absolute; left: 160px; top: 110px; display: flex; gap: 16px; }
+    #root .chip { height: 64px; border-radius: 32px; padding: 0 28px; display: flex; align-items: center; gap: 12px; font-size: 30px; font-weight: 600;
+      background: rgba(255, 255, 255, .12); color: #e7fff3; white-space: nowrap; }
+    #vc-chip-real { background: #ffb800; color: #1c1f26; }
+    #vc-wave { position: absolute; left: 160px; top: 210px; width: 1600px; height: 300px; }
+    #vc-wave i { position: absolute; bottom: 50%; width: 11px; border-radius: 6px; transform-origin: 50% 100%; }
+    #vc-wave i.r { background: #b7e9d2; }
+    #vc-wave i.c { background: #7cf0b0; }
+    #vc-wave i.mi { top: 50%; bottom: auto; transform-origin: 50% 0%; }
+    #vc-play { position: absolute; left: 160px; top: 200px; width: 4px; height: 320px; background: #fff; border-radius: 2px; }
+    #vc-time { position: absolute; right: 160px; top: 124px; font-size: 34px; font-weight: 600; color: #a7e8cc; font-variant-numeric: tabular-nums; }
+    #vc-sweep { position: absolute; left: 160px; top: 190px; width: 90px; height: 340px; background: linear-gradient(90deg, rgba(124,240,176,0), rgba(124,240,176,.55)); opacity: 0; }
+    #vc-heard { position: absolute; left: 160px; right: 160px; top: 540px; height: 190px; background: #f5f1e8; border-radius: 30px; color: #1c1f26;
+      clip-path: inset(0 100% 0 0 round 30px); }
+    #vc-heard .lbl { position: absolute; left: 50px; top: 26px; font-size: 28px; font-weight: 700; letter-spacing: .12em; color: #7a7f88; line-height: 1; }
+    #vc-text { position: absolute; left: 50px; top: 74px; font-family: "Geist Mono", monospace; font-size: 50px; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap; }
+    #vc-gloss { position: absolute; left: 50px; top: 140px; font-size: 26px; font-weight: 500; color: #7a7f88; white-space: nowrap; }
+    #vc-verdict { position: absolute; left: 160px; top: 770px; display: flex; align-items: center; gap: 22px; }
+    #root .tag { height: 96px; border-radius: 26px; padding: 0 34px; display: flex; align-items: center; gap: 16px; font-size: 38px; font-weight: 800; white-space: nowrap;
+      box-shadow: 0 24px 50px rgba(0, 30, 20, .35); }
+    #vc-q { background: #ffb800; color: #1c1f26; }
+    #vc-nobill { background: #ffffff; color: #1c1f26; }
+    #vc-nobill s { color: #ff4d3a; text-decoration-thickness: 5px; }
+    #vc-team { background: #5b5bf6; color: #fff; }
+    #vc-arrow { font-size: 50px; color: #7cf0b0; font-weight: 800; }
+    #vc-reply { position: absolute; left: 160px; top: 900px; width: 1100px; background: #ffffff; color: #111b21; border-radius: 6px 26px 26px 26px; padding: 22px 30px 22px;
+      font-size: 32px; line-height: 1.35; box-shadow: 0 24px 50px rgba(0, 30, 20, .35); }
+    #vc-grid2 { position: absolute; inset: 0; }
+    #vc-grid { position: absolute; left: 0; right: 0; top: 190px; bottom: 60px; display: grid; grid-template-columns: repeat(7, 220px); gap: 22px; justify-content: center; align-content: center; }
+    #vc-grid i { height: 112px; border-radius: 22px; background: #0b7a6c; display: block; position: relative; overflow: hidden; }
+    #vc-grid i::after { content: ""; position: absolute; left: 22px; right: 22px; top: 50%; height: 40px; margin-top: -20px;
+      background: repeating-linear-gradient(90deg, #7cf0b0 0 6px, transparent 6px 12px); -webkit-mask-image: linear-gradient(90deg, #000 0 20%, rgba(0,0,0,.35) 20% 30%, #000 30% 70%, rgba(0,0,0,.4) 70% 80%, #000 80%); }
+    #vc-gridcap { position: absolute; left: 0; right: 0; top: 70px; text-align: center; font-size: 44px; font-weight: 800; letter-spacing: -0.02em; }
+    #vc-reply b { display: block; font-size: 22px; color: #5b5bf6; margin-bottom: 4px; }
+    #vc-reply span { color: #667781; font-size: 22px; margin-left: 14px; }
+  </style>
+  <div id="root" data-composition-id="voice" data-width="1920" data-height="1080">
+    <div id="vc-stage">
+      <div id="vc-label"><span class="chip">WhatsApp voice note · Urdu</span><span id="vc-chip-real" class="chip">real speaker</span></div>
+      <div id="vc-time">0:00 / 0:03</div>
+      <div id="vc-wave"></div>
+      <div id="vc-sweep"></div>
+      <div id="vc-play"></div>
+      <div id="vc-heard"><span class="lbl">WHAT ORDEXA HEARD</span>
+        <div id="vc-text">kuchh duai hain ya fitanes hai kya hai?</div>
+        <div id="vc-gloss">“Is it some medicines, or is it fitness?”</div></div>
+      <div id="vc-verdict">
+        <div id="vc-q" class="tag">A question, not an order</div>
+        <div id="vc-nobill" class="tag"><s>Bill</s>&nbsp;nothing billed</div>
+        <div id="vc-arrow">→</div>
+        <div id="vc-team" class="tag">Messages · for your team</div>
+      </div>
+      <div id="vc-reply"><b>Bot · to the shop</b>Aap ka message hamari team ko bhej diya hai, woh jald jawab degi.<span>✓✓</span></div>
+    </div>
+    <div id="vc-grid2"><div id="vc-gridcap">34 voice orders · real street noise</div><div id="vc-grid"></div></div>
+  </div>
+  <script>
+    (function () {
+      // real envelopes of a real Urdu speaker's 3.4 s clip (UrduSpeech, CC BY 4.0), before and after Ordexa's clean-up filter
+      const RAW = [0.29,0.47,0.05,0.29,0.52,0.5,0.35,0.26,0.14,0.06,0.03,0.02,0.01,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0.02,0.05,0.05,0.77,0.98,0.91,1.0,0.7,0.62,0.88,0.79,0.69,0.6,0.38,0.25,0.39,0.5,0.37,0.36,0.43,0.45,0.51,0.4,0.42,0.42,0.48,0.4,0.49,0.73,0.81,0.83,0.73,0.73,0.73,0.69,0.71,0.71,0.66,0.55,0.37,0.26,0.12,0.03,0.08,0.86,0.67,0.06,0.03,0.29,0.74,0.8,0.34,0.1,0.48,0.86,0.25,0.06,0.09,0.63,0.78,0.69,0.64,0.42,0.12,0.08,0.34,0.32,0.24,0.11,0.12];
+      const CLN = [0,0.39,0.22,0.07,0.31,0.45,0.37,0.27,0.19,0.07,0.03,0.01,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.02,0.04,0.12,0.91,0.88,0.91,0.95,0.64,0.66,0.86,0.81,0.72,0.54,0.37,0.25,0.48,0.53,0.4,0.42,0.51,0.53,0.55,0.47,0.49,0.49,0.54,0.43,0.71,0.87,0.94,0.91,0.8,0.88,0.79,0.74,0.81,0.74,0.7,0.5,0.42,0.17,0.06,0.03,0.18,1.0,0.34,0.04,0.05,0.41,0.77,0.63,0.19,0.09,0.6,0.66,0.14,0.04,0.29,0.61,0.65,0.57,0.52,0.24,0.07,0.12,0.29,0.27,0.17,0.08];
+      // cue times (scene seconds), set from the narration's word timings
+      const T = { play: 4.0, sweep: 8.45, heard: 9.3, q: 11.45, nobill: 13.35, team: 14.7, reply: 16.0 };
+      const DUR = 3.44;
+      const wave = document.getElementById("vc-wave");
+      const step = 1600 / RAW.length;
+      const mk = (cls, h, k) => { const i = document.createElement("i"); i.className = cls; i.style.left = k * step + "px"; i.style.height = Math.max(6, h * 145) + "px"; wave.appendChild(i); return i; };
+      RAW.forEach((h, k) => { mk("r", h, k); mk("r mi", h, k); });
+      CLN.forEach((h, k) => { mk("c", h, k); mk("c mi", h, k); });
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#vc-label .chip", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: "expo.out", stagger: 0.12 }, 0.4);
+      tl.fromTo("#vc-wave i.r", { scaleY: 0 }, { scaleY: 1, duration: 0.9, ease: "expo.out", stagger: { each: 0.008, from: "start" } }, 0.7);
+      tl.set("#vc-wave i.c", { scaleY: 0 }, 0);
+      // the real clip plays: playhead and clock
+      tl.fromTo("#vc-play", { x: 0 }, { x: 1600, duration: DUR, ease: "none" }, T.play);
+      const tm = { s: 0 };
+      tl.to(tm, { s: 3, duration: DUR, ease: "none", onUpdate: () => { document.getElementById("vc-time").textContent = "0:0" + Math.floor(tm.s) + " / 0:03"; } }, T.play);
+      tl.to("#vc-play", { opacity: 0, duration: 0.2 }, T.play + DUR + 0.1);
+      // clean-up sweep: the raw bars give way to the cleaned ones
+      tl.set("#vc-sweep", { opacity: 1 }, T.sweep);
+      tl.fromTo("#vc-sweep", { x: -90 }, { x: 1600, duration: 1.3, ease: "power2.inOut" }, T.sweep);
+      tl.to("#vc-wave i.r", { scaleY: 0, duration: 0.3, ease: "power3.in", stagger: { each: 1.2 / 192 } }, T.sweep + 0.1);
+      tl.to("#vc-wave i.c", { scaleY: 1, duration: 0.5, ease: "expo.out", stagger: { each: 1.2 / 192 } }, T.sweep + 0.2);
+      tl.set("#vc-sweep", { opacity: 0 }, T.sweep + 1.35);
+      // exactly what it heard, then its translation
+      tl.to("#vc-heard", { clipPath: "inset(0 0% 0 0 round 30px)", duration: 1.0, ease: "power2.inOut" }, T.heard);
+      tl.fromTo("#vc-gloss", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.heard + 1.0);
+      // the verdict: a question, so nothing is billed; it goes to the team; the shop gets the real reply
+      tl.fromTo("#vc-q", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.55, ease: "back.out(1.8)" }, T.q);
+      tl.fromTo("#vc-nobill", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.55, ease: "back.out(1.8)" }, T.nobill);
+      tl.fromTo("#vc-arrow", { x: -30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, T.team - 0.1);
+      tl.fromTo("#vc-team", { x: 120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.6, ease: "expo.out" }, T.team);
+      tl.fromTo("#vc-reply", { y: 60, opacity: 0, scale: 0.9, transformOrigin: "0% 0%" }, { y: 0, opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.5)" }, T.reply);
+      // lead-in to the benchmark: the stage clears, 34 real recordings tile in
+      const grid = document.getElementById("vc-grid");
+      for (let k = 0; k < 34; k++) grid.appendChild(document.createElement("i"));
+      tl.to("#vc-stage", { scale: 0.92, opacity: 0, filter: "blur(8px)", duration: 0.45, ease: "power3.in" }, 18.9);
+      tl.fromTo("#vc-grid i", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.7)", stagger: { each: 0.035, from: "center", grid: [5, 7] } }, 19.25);
+      tl.fromTo("#vc-gridcap", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25 }, 19.9);
+      tl.to("#vc-grid2", { scale: 1.08, opacity: 0, duration: 0.4, ease: "power3.in" }, 20.85);
+      window.__timelines["voice"] = tl;
+    })();
+  </script>
+</template>

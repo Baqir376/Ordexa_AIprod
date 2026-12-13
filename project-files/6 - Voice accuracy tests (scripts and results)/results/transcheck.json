@@ -1,0 +1,882 @@
+[
+ {
+  "key": "cs_roman:CS_SPEAKER_004_ROADSIDE_INTERVIEW_0063",
+  "en": "Thanks for waking me up so early. So what's this event that you've invited me for?",
+  "ur": "مجھے اپ سو ارلیا کیسا؟ تو یہاں کیا یہاں ایک ایونٹ ہے جو آپ نے میرے پاس جانا ہے؟",
+  "sim": 0.5,
+  "translated": false,
+  "group": "CS"
+ },
+ {
+  "key": "cs_roman:CS_SPEAKER_004_ROADSIDE_INTERVIEW_0083",
+  "en": "This is the origin of the entire monolith.",
+  "ur": "جو سنبھی مرکز ہے تو پیٹنے پر خواہنا مانس.",
+  "sim": 0.531,
+  "translated": false,
+  "group": "CS"
+ },
+ {
+  "key": "cs_roman:CS_SPEAKER_010_ROADSIDE_INTERVIEW_0275",
+  "en": "I think that nowadays there is no love, it's not true, that's what I think.",
+  "ur": "میں اعتقد ہوں کہ آج کل محبت نہیں ہوتا، حقیقت نہیں ہے۔",
+  "sim": 0.269,
+  "translated": true,
+  "group": "CS"
+ },
+ {
+  "key": "cs_roman:CS_SPEAKER_010_ROADSIDE_INTERVIEW_0244",
+  "en": "I love you.",
+  "ur": "اولو، موسیقی",
+  "sim": 0.25,
+  "translated": true,
+  "group": "CS"
+ },
+ {
+  "key": "cs_roman:CS_SPEAKER_014_ROADSIDE_INTERVIEW_0379",
+  "en": "High heels and these things do matter.",
+  "ur": "ہائی ہیلز اور یہ چیزیں مطلب ہیں۔",
+  "sim": 0.378,
+  "translated": false,
+  "group": "CS"
+ },
+ {
+  "key": "cs_roman:CS_SPEAKER_010_COMEDYSHOW_0289",
+  "en": "I want to talk to you, give me the phone number, give me the phone number, give me the phone number, because it's my life.",
+  "ur": "بات کرنا چاہتا ہوں فن نمبر دو، فن نمبر دو، فن نمبر دو، کیونکہ It's My Life",
+  "sim": 0.661,
+  "translated": true,
+  "group": "CS"
+ },
+ {
+  "key": "cs_roman:CS_SPEAKER_001_FILM_0018",
+  "en": "Sabari? Yes, benda, yes.",
+  "ur": "سبارے؟ بندہ؟",
+  "sim": 0.778,
+  "translated": false,
+  "group": "CS"
+ },
+ {
+  "key": "cs_roman:CS_SPEAKER_003_FILM_0038",
+  "en": "Bas gare?",
+  "ur": "بس کریں، یہ لے لے، جیسے اس کو داست کریں، دین کے نام چلیں۔",
+  "sim": 0.19,
+  "translated": true,
+  "group": "CS"
+ },
+ {
+  "key": "cs_roman:CS_SPEAKER_007_DRAMA_0043",
+  "en": "Hello, Sabaaq, how are you?",
+  "ur": "مرحبا بارکاہ رہے ہیں",
+  "sim": 0.5,
+  "translated": true,
+  "group": "CS"
+ },
+ {
+  "key": "real_gentle:CS_SPEAKER_004_ROADSIDE_INTERVIEW_0063",
+  "en": "Thanks for waking me up so early. So what's this event that you've invited me for?",
+  "ur": "مجھے اپ سو ارلیا کیسا؟ تو یہاں کیا یہاں ایک ایونٹ ہے جو آپ نے میرے پاس جانا ہے؟",
+  "sim": 0.5,
+  "translated": false,
+  "group": "CS"
+ },
+ {
+  "key": "real_gentle:CS_SPEAKER_004_ROADSIDE_INTERVIEW_0083",
+  "en": "This is the origin of the entire monolith.",
+  "ur": "بیگرڈڈڈا چیتے پر پانائیماڈیز",
+  "sim": 0.308,
+  "translated": false,
+  "group": "CS"
+ },
+ {
+  "key": "real_gentle:CS_SPEAKER_010_ROADSIDE_INTERVIEW_0275",
+  "en": "I think that nowadays there is no love, it's not true, that's what I think.",
+  "ur": "میں اعتقد ہوں کہ آج کل محبت نہیں ہوتا، حقیقت نہیں ہے۔",
+  "sim": 0.269,
+  "translated": true,
+  "group": "CS"
+ },
+ {
+  "key": "real_gentle:CS_SPEAKER_010_ROADSIDE_INTERVIEW_0244",
+  "en": "I love you.",
+  "ur": "اولو، موسیقی",
+  "sim": 0.25,
+  "translated": true,
+  "group": "CS"
+ },
+ {
+  "key": "real_gentle:CS_SPEAKER_014_ROADSIDE_INTERVIEW_0379",
+  "en": "High heels and these things do matter.",
+  "ur": "ہائی ہیلز اور یہ چیزیں مطلب ہیں۔",
+  "sim": 0.378,
+  "translated": false,
+  "group": "CS"
+ },
+ {
+  "key": "real_gentle:CS_SPEAKER_010_COMEDYSHOW_0289",
+  "en": "I want to talk to you, give me the phone number, give me the phone number, give me the phone number, because it's my life.",
+  "ur": "بات کرنا چاہتا ہوں فن نمبر دو، فن نمبر دو، فن نمبر دو، کیونکہ It's My Life",
+  "sim": 0.661,
+  "translated": true,
+  "group": "CS"
+ },
+ {
+  "key": "real_gentle:CS_SPEAKER_001_FILM_0018",
+  "en": "Sabari? Yes, benda, yes.",
+  "ur": "سبارے؟ بندہ؟",
+  "sim": 0.778,
+  "translated": false,
+  "group": "CS"
+ },
+ {
+  "key": "real_gentle:CS_SPEAKER_003_FILM_0038",
+  "en": "Bas gare?",
+  "ur": "بس کریں، یہ لے لے، جیسے اس کو داست کریں، دین کے نام چلیں۔",
+  "sim": 0.19,
+  "translated": true,
+  "group": "CS"
+ },
+ {
+  "key": "real_gentle:CS_SPEAKER_007_DRAMA_0043",
+  "en": "Hello, Sabaaq, how are you?",
+  "ur": "مرحبا بارکاہ رہے ہیں",
+  "sim": 0.5,
+  "translated": true,
+  "group": "CS"
+ },
+ {
+  "key": "real_gentle:Std_SPEAKER_010_ROADSIDE_INTERVIEW_0251",
+  "en": "Sabic.",
+  "ur": "سلام علیکم.",
+  "sim": 0.4,
+  "translated": true,
+  "group": "Std"
+ },
+ {
+  "key": "real_gentle:Std_SPEAKER_000_FILM_0000",
+  "en": "I have been to the",
+  "ur": "جو سننے سننے میں جو چارے کر جائیں گا، تیزن کرنے جائیں گا، گوڑی جائیں گا، ایسا ہوتے آئیں گا۔ گوڑے لینا کو یقینی زیرے آئیں گے، جن پر ملاسان کے۔",
+  "sim": 0.11,
+  "translated": true,
+  "group": "Std"
+ },
+ {
+  "key": "real_gentle:Std_SPEAKER_008_FILM_0126",
+  "en": "Copy Nost, copy Handyman.",
+  "ur": "کوبی نوز کوبی ہنڈی من",
+  "sim": 0.786,
+  "translated": true,
+  "group": "Std"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_004_ROADSIDE_INTERVIEW_0060",
+  "en": "Okay, so this event is about bridging the gap between the privileged and the underprivileged?",
+  "ur": "حسین ہے کہ یہ بروجنگ کیا ہے درخواست اور درخواست کے بارے میں۔",
+  "sim": 0.264,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_008_ROADSIDE_INTERVIEW_0195",
+  "en": "The only coke we have is a black drink.",
+  "ur": "ہنڈا جاتا ہے کہ ہمارا پھارک بارہ آئے۔",
+  "sim": 0.421,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0390",
+  "en": "Yeah, yeah, right. Right, right. So you sometimes are wearing bad clothes yourself too then? Yeah. No offense.",
+  "ur": "ہاں ہاں صحیح ہے صحیح ہے تو آپ کبھی بھی برداری پیش کر رہے ہیں تو ہاں ہاں برداری نہیں",
+  "sim": 0.404,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_004_ROADSIDE_INTERVIEW_0080",
+  "en": "I could be here and you don't have to see.",
+  "ur": "ہاں",
+  "sim": 0.095,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_008_ROADSIDE_INTERVIEW_0203",
+  "en": "On behalf of all boys, I apologize.",
+  "ur": "سب سے بہترین بھائیوں کے سامنے میں میں آسان ہوں۔",
+  "sim": 0.348,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0367",
+  "en": "If you're different, that's okay. Just be yourself actually.",
+  "ur": "اور آپ دیفرنٹ ہیں، اچھا ہے۔ آپ خود بھی رہیں۔",
+  "sim": 0.566,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0423",
+  "en": "It's written on the box in the picture.",
+  "ur": "یہ صرف وہی ہے",
+  "sim": 0.148,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0426",
+  "en": "More accepting towards others.",
+  "ur": "اور دوسروں کو اقسیب کریں۔",
+  "sim": 0.278,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0366",
+  "en": "And it's okay if you don't fit in. It's really okay if you don't.",
+  "ur": "اور یہ اچھا ہے اگر آپ اسے نہیں ملتے ہیں۔ یہ اچھا ہے اگر آپ نہیں ملتے ہیں۔",
+  "sim": 0.455,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0393",
+  "en": "If you had a superpower, what would it be and why?",
+  "ur": "اگر آپ کو سپر پاور تھا تو کیا ہوگا؟",
+  "sim": 0.583,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0425",
+  "en": "Stop being fake man, just be yourself.",
+  "ur": "بیٹھو ایساں جو ایساں ہو جائے۔",
+  "sim": 0.333,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0402",
+  "en": "And high heels hurt. Why do they matter?",
+  "ur": "اور سوچاں گوشتوں کیوں انتخاب کرتے ہیں؟",
+  "sim": 0.356,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0422",
+  "en": "Yeah, smoking doesn't kill us.",
+  "ur": "ہاں سموکنگ ڈیزن کلز بین.",
+  "sim": 0.788,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0428",
+  "en": "I guess they have an exclusive festival that they pretty much like.",
+  "ur": "میں اعتماد کرتا ہوں کہ وہ ایک ایکسکلیوزیوزیوزی ہے جو وہ بہت سے پسند کرتے ہیں۔",
+  "sim": 0.533,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0356",
+  "en": "NCA have open environment like people, family together work in.",
+  "ur": "نیویسی ایمپرنسی کا مفرد ہے جو اپنی عوامی کے ساتھ مرکز کرتے ہیں۔",
+  "sim": 0.405,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0420",
+  "en": "I don't know, I would want to be invisible.",
+  "ur": "میں نہیں ہوں، میں انویزیبل ہونے چاہتا ہوں",
+  "sim": 0.261,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0403",
+  "en": "It's right there.",
+  "ur": "یہ صرف وہاں ہے۔",
+  "sim": 0.286,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0421",
+  "en": "I don't wanna change it man. I guess two invisible people can see each other. I wanna change it man.",
+  "ur": "میں یہ نہیں چینجا چاہتا۔ میں امید کرتا ہوں کہ کچھ ایسے غیر ترین لوگوں کو دیکھ سکتے ہیں۔ میں یہ چینجا چاہتا ہوں۔",
+  "sim": 0.574,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_014_ROADSIDE_INTERVIEW_0354",
+  "en": "My name is Vijiha, I am the department of SLAS, I am doing MS2.",
+  "ur": "مجیہ ہے، میں سلیس کے دیپارٹمنٹ ہوں، میں ایم ایم ایس ٹو کر رہا ہوں۔",
+  "sim": 0.507,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_000_YOUTUBEREVIEWS_0223",
+  "en": "No, bottom line is I'm still enjoying it. I'm intrigued to see where this goes. I'm curious.",
+  "ur": "نہیں، اپنی پیشنی میں بھی ملتا ہوں۔ میں اسے جو کہیں جا رہا ہوں۔ میں مستحق ہوں۔",
+  "sim": 0.316,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_001_YOUTUBEREVIEWS_1033",
+  "en": "When will we see Mavra on the big screen again?",
+  "ur": "جب ہم مولا بھی بڑی سکرین پر مرد کریں گے؟",
+  "sim": 0.414,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_004_YOUTUBEREVIEWS_0635",
+  "en": "Attention to detail. The guy has attention to the",
+  "ur": "دیکھنے کے لئے امتحان ہے۔",
+  "sim": 0.111,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_005_YOUTUBEREVIEWS_0773",
+  "en": "Taking you shopping, holding all your bags.",
+  "ur": "آپ کو کھولنے والے گھوٹیں گے۔",
+  "sim": 0.378,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_000_YOUTUBEREVIEWS_0207",
+  "en": "But Ira was not completely honest with him at that point.",
+  "ur": "لیکن آئرہ اس کے پاس اس کے پاس کمپیٹی غیر صحیح نہیں تھا۔",
+  "sim": 0.418,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_001_YOUTUBEREVIEWS_0926",
+  "en": "And you were getting married in a few months.",
+  "ur": "اور آپ کمیاری کر رہے تھے۔",
+  "sim": 0.513,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_004_YOUTUBEREVIEWS_0712",
+  "en": "No, they made sure that...",
+  "ur": "نہیں، وہ صرف اجابت کر رہے ہیں۔",
+  "sim": 0.444,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_005_YOUTUBEREVIEWS_0895",
+  "en": "Often when I feel that this might be detrimental, that's the only time I say no, but that's often and that's unfortunate.",
+  "ur": "اکثر جب میں اجازت کرتا ہوں کہ یہ افرادی ہو رہا ہے۔ یہ اکثر جب میں اجازت کرتا ہوں کہ یہ افرادی ہو رہا ہے۔",
+  "sim": 0.314,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_000_YOUTUBEREVIEWS_0159",
+  "en": "So that's why I wouldn't preempt where the story is going to go.",
+  "ur": "اسی لئے میں اس کی وجہ سے کہ میں اس قصدے کی جوانی کی جوانی کی جوانی نہیں کرتا ہوں گا۔",
+  "sim": 0.276,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_001_YOUTUBEREVIEWS_0521",
+  "en": "And you play up positive so far. It seems. It appears, more or less.",
+  "ur": "اور آپ پوزیٹیو پیش کرتے ہیں، یہ ایسا ہے، یہ ایسا ہے، اتنا سا ہے۔",
+  "sim": 0.444,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_004_YOUTUBEREVIEWS_0596",
+  "en": "Hi everyone, I'm Junaid Khan and you're watching me on Something Hot.",
+  "ur": "ہاں جنید خان ہوں جنید خان ہوں اور آپ میرے پاس کچھ بڑا چیز کے پاس دیکھ رہے ہیں",
+  "sim": 0.353,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_005_YOUTUBEREVIEWS_0894",
+  "en": "No, no, they bring me all kinds of strips. And I do say no when...",
+  "ur": "نہیں نہیں وہ میرے ہمارے ساتھ سوالوں سے آئیں گے اور میں نہیں کہہ رہا ہوں جب",
+  "sim": 0.487,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_003_FILM_0039",
+  "en": "Ready, one, two, three.",
+  "ur": "جیسے واں، دو، سری۔",
+  "sim": 0.526,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_008_FILM_0119",
+  "en": "Here, put your head. Just get some sleep.",
+  "ur": "یہاں بجھے ہے۔ جسٹ کٹ سپ سلیم۔",
+  "sim": 0.6,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_011_FILM_0140",
+  "en": "Keeping in mind that your closest exit may be behind you.",
+  "ur": "اتنابی کریں کہ آپ کے پاس کبھی اتنابی نہیں ہے۔",
+  "sim": 0.179,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_003_FILM_0035",
+  "en": "How are you? You don't have to...",
+  "ur": "آپ کیسے ہیں؟ آپ کو نہیں کرنا ہے۔",
+  "sim": 0.222,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_011_FILM_0139",
+  "en": "Please take a moment to find the exit closest to you.",
+  "ur": "بسیاری دلکی محضور کریں جو آپ کے قریبی ایسی طرف پہنچیں",
+  "sim": 0.246,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "real_gentle:EngPk_SPEAKER_003_FILM_0080",
+  "en": "First say sorry. Oh for God's sake Zara. Jeannie you really think I'm gonna",
+  "ur": "پہلے ساری بولو. اوہ، جیسا اللہ کے لئے، جیوی، آپ بھولتے ہیں کہ میں",
+  "sim": 0.507,
+  "translated": false,
+  "group": "EngPk"
+ },
+ {
+  "key": "syn_roman:R01_noisy",
+  "en": "Aslam o Alaikum Bhai, 10 box Augmentin or 5 box Nexum Bhage Duplis.",
+  "ur": "اسلام علیکم بھائی، 10 box augmentin اور 5 box nexum بھیج دو پلیز",
+  "sim": 0.949,
+  "translated": null,
+  "group": "roman"
+ },
+ {
+  "key": "syn_roman:R04_clean",
+  "en": "Ventolin syrup 6 bottle, Nucin 4 bottle or Gaviscon 2 bottle.",
+  "ur": "ونٹلن سرپ سکس باٹل، نیوکین فور باٹل اور گاویس کانٹو باٹل",
+  "sim": 0.842,
+  "translated": null,
+  "group": "roman"
+ },
+ {
+  "key": "syn_roman:R04_noisy",
+  "en": "Ventolin syrup 6 bottle, Mucin 4 bottle or Gaviscon 2 bottle.",
+  "ur": "ونٹلن سرپ سکس باٹل، نیوکین فور باٹل اور گاویس کانٹو باٹل",
+  "sim": 0.711,
+  "translated": null,
+  "group": "roman"
+ },
+ {
+  "key": "syn_roman:R04_harsh",
+  "en": "Ventrin, Serum, 6 bottles, Nucin, 4 bottles or Gaviscon, 2 bottles.",
+  "ur": "بجھائی، ونٹرنگ، سرپسکٹ، بوٹل، نیوکن، فو بوٹل اور گیویس کانڈو بوٹل",
+  "sim": 0.734,
+  "translated": null,
+  "group": "roman"
+ },
+ {
+  "key": "syn_roman:R05_clean",
+  "en": "Clarisid 500 Wally 3 dubbi or leflox to 50k 15 box.",
+  "ur": "Clarisid 500 Wally 3 dubbi or Leflox 250K15 box.",
+  "sim": 0.962,
+  "translated": null,
+  "group": "roman"
+ },
+ {
+  "key": "syn_roman:R05_noisy",
+  "en": "Clarisid 500 Wally 3 dubbi or left locks to 50k 15 box.",
+  "ur": "Clarisid 500 Wally 3 W or Left Locks to 50K15 Box.",
+  "sim": 0.947,
+  "translated": null,
+  "group": "roman"
+ },
+ {
+  "key": "syn_roman:R05_harsh",
+  "en": "Planted 500 Wally 3W or less locks to 50K15 box.",
+  "ur": "Aclaricid 500 والی 3 ڈبی or less locks to 50k-15 box.",
+  "sim": 0.815,
+  "translated": null,
+  "group": "roman"
+ },
+ {
+  "key": "syn_roman:E01_clean",
+  "en": "Hello, please send 10 boxes of Augmentin and 5 boxes of Risek.",
+  "ur": "ہیلو، اگمینٹن کے 10 باکسیں اور ریسیٹ کے 5 باکسیں پسند کریں۔",
+  "sim": 0.479,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E01_noisy",
+  "en": "Hello, please send 10 boxes of Augmentin and 5 boxes of Risek.",
+  "ur": "ہیلو، پلیز سنڈ ٹین باکسز آف اگمنٹن اور ٹین باکسز آف ریسک.",
+  "sim": 0.892,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E01_harsh",
+  "en": "Hello, please send 10 boxes of Augmentin and 5 boxes of Risek.",
+  "ur": "ہیلو، پسوئیس، ٹین باکسز اوگمنٹنگ اور پائن باکسز اوگریسٹرنگ.",
+  "sim": 0.694,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E02_clean",
+  "en": "I need 20 strips of flagyl and 3 bottles of motilium.",
+  "ur": "میں 20 پیٹی فلاگل اور 3 باٹل موٹیلیم کی ضرورت ہے۔",
+  "sim": 0.621,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E02_noisy",
+  "en": "I need 20 strips of flagyl and 3 bottles of motilium.",
+  "ur": "میں 20 سٹرپز فلاگل اور 3 باٹل موٹیلئم کی ضرورت ہے",
+  "sim": 0.721,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E02_harsh",
+  "en": "I need 20 strips of Fragil and 3 bottles of Mucilium.",
+  "ur": "میں اپنے پاس 20 سٹرپز اوگر اور 3 باتلز موچلیوں کو ضرورت ہے۔",
+  "sim": 0.537,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E03_clean",
+  "en": "Send 50 boxes of Disprin and 2 cartons of Surbex by this evening.",
+  "ur": "50 کسی دیسپرن اور سربیکس کا کارٹن کے بعد 50 کسی دیسپرن اور سربیکس کا کارٹن کے بعد.",
+  "sim": 0.46,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E03_noisy",
+  "en": "Send 50 boxes of this prin and 2 cartons of surbex by this evening.",
+  "ur": "سند 50 باکس دی سپرن اور سبکہ سبکہ دی سبکہ دیتے ہیں۔",
+  "sim": 0.564,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E03_harsh",
+  "en": "950 boxes of Disprin and 2 cartons of Cervix by this evening of Gaviscon and 7 boxes of",
+  "ur": "نائن سنٹس فٹی باکسز آف دس پرنز، اینڈ ٹو کارٹنز آف سر بیٹ بائی ڈس ایڈنو کورٹ، اینڈ سیونڈ",
+  "sim": 0.661,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E04_clean",
+  "en": "1 box of Nexum 40 and 4 boxes of Velocef please.",
+  "ur": "ایک نکسم 40 اور چھ باکس ویلوسف بلیز",
+  "sim": 0.706,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E04_noisy",
+  "en": "1 box of Nexum 40 and 4 boxes of VeloCif please.",
+  "ur": "ایک نکسم 40 اور چھ باکس ویلو سف پلیز",
+  "sim": 0.731,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E04_harsh",
+  "en": "One box of Nexum 40 and four boxes of VeloCis Gleek.",
+  "ur": "ایک نکس نکس اوٹی اور او باکس ویلوس اوٹی.",
+  "sim": 0.305,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E05_clean",
+  "en": "15 bottles of Ventolin syrup and 6 bottles of mucin.",
+  "ur": "15 ڈاٹلز ونٹلن سرپ اور 6 ڈاٹلز موکین.",
+  "sim": 0.727,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E05_noisy",
+  "en": "15 bottles of Ventolin Syrup and 6 bottles of Mucaine.",
+  "ur": "15 ڈاٹلز ونٹلن سیراپ اور 6 ڈاٹلز میوکین.",
+  "sim": 0.764,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E05_harsh",
+  "en": "15 bottles of Ventilin Serape and 6 bottles of Neutin.",
+  "ur": "15 ڈاٹلز ونٹلن سیراپی اور 6 ڈاٹلز نیوٹینی.",
+  "sim": 0.764,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E06_clean",
+  "en": "8 boxes of Claracid 512 boxes of Leflox.",
+  "ur": "8 کلارسیڈ کلارسیڈ 512 کلارسیڈ لیفلوکس",
+  "sim": 0.739,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E06_noisy",
+  "en": "8 boxes of Claracid, 512 boxes of Leflox.",
+  "ur": "8 کلاریسیڈ باقی 512 کلاریسیڈ باقی.",
+  "sim": 0.55,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E06_harsh",
+  "en": "Eight boxes of Claricid, 512 boxes of Pletlok.",
+  "ur": "8 boxes of clarsid, 512 boxes of fleshlocker.",
+  "sim": 0.84,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E07_clean",
+  "en": "30 boxes of Glucophage and 10 boxes of Concore.",
+  "ur": "30 باکسز آف گلوکوفیج اینڈ ٹین باکسز آف کانکور",
+  "sim": 0.906,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E07_noisy",
+  "en": "30 boxes of Glucophage and 10 boxes of Concorde.",
+  "ur": "30 باکسز آف گیوکوپیج اور 10 باکسز آف کامکو",
+  "sim": 0.735,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E07_harsh",
+  "en": "30 boxes of Nucleophage and 10 boxes of Cognos.",
+  "ur": "30 باکسز آف نیوکوپیٹس اینڈ 10 باکسز آف کامپیوٹس",
+  "sim": 0.784,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E08_clean",
+  "en": "Please add 7 boxes of Loprin to my last order.",
+  "ur": "Please add 7 boxes of Loprin to my last order.",
+  "sim": 1.0,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E08_noisy",
+  "en": "Please add 7 boxes of Loprin to my last order.",
+  "ur": "Please add 7 boxes of Loprin to my last order.",
+  "sim": 1.0,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E08_harsh",
+  "en": "Please add 7 boxes of Loprin to my last order.",
+  "ur": "Please add 7 boxes of Loprin to my last order.",
+  "sim": 1.0,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E09_clean",
+  "en": "9 bottles of Gaviscon and 7 bottles of Brufen Syrah.",
+  "ur": "گوشن کے 9 کٹا کے 7 کٹا کے گروفن سرر کے.",
+  "sim": 0.364,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E09_noisy",
+  "en": "9 bottles of Gaviscon and 7 bottles of Brufen syrup.",
+  "ur": "9 ڈاٹل گاویس کون اور 7 ڈاٹل گروفن سرپ.",
+  "sim": 0.702,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E09_harsh",
+  "en": "Nine bottles of Gaviscon and seven bottles of Brufen Sida.",
+  "ur": "نین باتلز او گیابیس کون این سیون باتلز او گروپن سیڈا",
+  "sim": 0.817,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E10_clean",
+  "en": "A hundred strips of Rigix and twenty boxes of Lippiget.",
+  "ur": "100 حصہ ریجکس اور 20 کپی خریدی اور 20 کپی لپیگیٹ.",
+  "sim": 0.317,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E10_noisy",
+  "en": "A hundred strips of Rijix and twenty boxes of Lippiget.",
+  "ur": "سو سٹرپز رجکز اور سو سٹرپز لپیگٹ کے باقی بکسیں",
+  "sim": 0.541,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "syn_roman:E10_harsh",
+  "en": "800 strips of rigix and 20 boxes of flipping it.",
+  "ur": "ایہنڈ سٹرپس آف ریجکس اینڈ ٢٠ باکسز آف لپیگیٹ",
+  "sim": 0.862,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "street_roman:U04_street",
+  "en": "Iqdaba, Nixin, Chalice, Ochal, Dabbe, Velocid.",
+  "ur": "اگر بان اکسنچالیس اوچار دبیوی لو سید",
+  "sim": 0.723,
+  "translated": null,
+  "group": "urdu"
+ },
+ {
+  "key": "street_roman:U06_street",
+  "en": "Kullirisit 500 wali 8 dabbe or li floks 12 dabbe.",
+  "ur": "کلیری سے پانچ سو والی آٹھ دبے اور لی فلوکس بارہ دبے",
+  "sim": 0.702,
+  "translated": null,
+  "group": "urdu"
+ },
+ {
+  "key": "street_roman:R01_street",
+  "en": "Aslam o Alaikum Bhai, 10 box Augmentin or 5 box Nexum H Duplex.",
+  "ur": "اسلام علیکم بھائی، 10 box augmentin اور 5 box nexum h duplex.",
+  "sim": 0.986,
+  "translated": null,
+  "group": "roman"
+ },
+ {
+  "key": "street_roman:R04_street",
+  "en": "Ventolin syrup 6 bottle, Nucin 4 bottle or Gaviscon 2 bottle.",
+  "ur": "ونٹلن سرپ سکس بوٹل، نیوکین فور بوٹل اور گاویس کونٹو بوٹل",
+  "sim": 0.842,
+  "translated": null,
+  "group": "roman"
+ },
+ {
+  "key": "street_roman:R05_street",
+  "en": "Clarisid 500 Bali 3 W or Leflox 250 K15 box.",
+  "ur": "Clarisid 500 Bali 3 W or Leflox 250 K15 Box",
+  "sim": 1.0,
+  "translated": null,
+  "group": "roman"
+ },
+ {
+  "key": "street_roman:E01_street",
+  "en": "Hello, please send 10 boxes of augmentin and 5 boxes of Risek.",
+  "ur": "ہیلو، پلیز سنگ ٹیم باکسز آف اگمنٹم اور پائیٹ باکسز آف ریسیٹ.",
+  "sim": 0.784,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "street_roman:E02_street",
+  "en": "I need 20 strips of flagyl and 3 bottles of motilium.",
+  "ur": "میں موڈلیم کے 3 باٹل موڈلیم کے 20 باٹل موڈلیم کے ضرورت ہے",
+  "sim": 0.369,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "street_roman:E03_street",
+  "en": "Send 50 boxes of this print and 2 cartons of Surbex by this evening.",
+  "ur": "سنڈ 50 باکسز آف دی سپرنگ اینڈ ٹو کارٹنز آف سر بیکس بائی ڈس ایڈنئٹ.",
+  "sim": 0.831,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "street_roman:E04_street",
+  "en": "One box of Nexum 40 and four boxes of VeloCiv Kleens.",
+  "ur": "ایک نکسم ۴۴ اور اربعہ نکسم ویلوسیف پلنگز",
+  "sim": 0.59,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "street_roman:E05_street",
+  "en": "15 bottles of Ventolin Syrup and 6 bottles of Nuclein.",
+  "ur": "15 ڈاٹلز بینٹلن سرپ اور 6 ڈاٹلز نیوٹنگ",
+  "sim": 0.69,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "street_roman:E06_street",
+  "en": "8 boxes of claricid, 512 boxes of leflox.",
+  "ur": "8 کلاریسیٹ باکسیٹ 512 لیف لکس",
+  "sim": 0.7,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "street_roman:E07_street",
+  "en": "30 boxes of Glucophage and 10 boxes of Concord.",
+  "ur": "30 گلوکو فجر اور 10 گلوکو فجر.",
+  "sim": 0.455,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "street_roman:E08_street",
+  "en": "Please add 7 boxes of Loprin to my last order.",
+  "ur": "پلیز ایڈ سیون باکسز آف لو پرنٹ ٹو مائی لاسٹ آرڈر",
+  "sim": 0.918,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "street_roman:E09_street",
+  "en": "9 bottles of Gaviscon and 7 bottles of Brufen syrup.",
+  "ur": "9 ڈاٹل گیویس کون اور 7 ڈاٹل بروفن سیرپ.",
+  "sim": 0.679,
+  "translated": null,
+  "group": "english"
+ },
+ {
+  "key": "street_roman:E10_street",
+  "en": "A hundred strips of Rijix and twenty boxes of Lippiget.",
+  "ur": "اہنڈرڈ سٹرپس آف ریجکس اینڈ ٢٠ باکسز آف لپیگیٹ.",
+  "sim": 0.925,
+  "translated": null,
+  "group": "english"
+ }
+]

@@ -1,0 +1,25 @@
+Our AI Product Development course at FAST-NUCES, Islamabad Campus gave us one rule: don't build a project, build a product. Something a real business would pay for.
+
+On 3 December, we presented ours to an industry panel at the AI Product Market Readiness Review.
+
+Meet Ordexa: an AI order desk for medicine distributors in Pakistan.
+
+Every day, chemist shops send hundreds of orders on WhatsApp: Roman Urdu texts, Urdu voice notes, photos of handwritten lists. At the distributor, someone types every one of them again by hand. One look-alike medicine name typed wrong, and the wrong medicine ships.
+
+Ordexa reads each order the moment it arrives, whether it's text, a voice note or a photo. It matches every item to the distributor's own stock list. When two medicines look alike, it doesn't guess: it asks the shop on WhatsApp. Then a person checks the bill and approves it with one click, and the bill goes straight back to the shop. The AI never bills on its own.
+
+What we have today:
+✅ A working product: a Windows app, a live web demo and WhatsApp ordering, with billing, stock and shop accounts built in
+✅ Tested on real Pakistani speech and real street noise: 81% of items read correctly, up from 36% when we started
+✅ 16 out of 16 attempts to trick the system were blocked in our testing
+
+What comes next:
+➡️ A pilot with real distributors and their order desks, to measure accuracy and time saved on real daily orders
+
+Thank you to my teammate Ali Reza for building this with me.
+
+Thank you to our judges for their time and honest feedback: Muhammad Farooq Muhammad, Hafsa Mushtaq, Mohammad Malik and Ramil Ahmad Malik.
+
+And a special thank you to our instructor, Azka Atiq, for pushing us to think like product builders, not students.
+
+#AI #HealthTech #Pakistan #WhatsApp #Startup #AIProductDevelopment #FASTNUCES

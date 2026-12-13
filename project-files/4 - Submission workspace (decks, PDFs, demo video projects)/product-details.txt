@@ -1,0 +1,17 @@
+ORDEXA - product details (item 7)
+
+Product name:  Ordexa
+One-line pitch (126 characters):
+  AI order desk for Pakistani medicine distributors: WhatsApp texts, Urdu voice notes and photos become bills a person approves.
+Domain:        Business & Retail   (alternative: Health & Fitness)
+Team members:  Baqir Raza, Ali Reza, Murtaza Nawaz
+
+Logo:          form-images/logo.png (app icon), form-images/logo-full.png (logo with name)
+Screenshots:   form-images/1-voice-note-order.png  - a noisy Urdu voice note read and matched to products
+               form-images/2-photo-order.png       - a photo of a handwritten list next to its order lines
+               form-images/3-whatsapp-chats.png    - every WhatsApp chat with every shop
+               form-images/4-dashboard.png         - the distributor's dashboard
+
+Demo login (item 2):   business code  demo   ·  user  admin  ·  password  judge-demo-2026
+Live product (item 1): https://baqir376.github.io/Ordexa_AIprod/app/   (works on any phone or laptop, live AI)
+                       https://baqir376.github.io/Ordexa_AIprod/   (website; "Download for Windows" = full desktop app with its own server and AI)

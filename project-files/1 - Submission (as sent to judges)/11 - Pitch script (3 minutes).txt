@@ -1,0 +1,49 @@
+ORDEXA - 3-MINUTE PITCH SCRIPT (6 slides)
+Bold-feeling lines in quotes are written on the slide itself - just read them.
+
+SLIDE 1 - Opening (about 20 seconds)
+"WhatsApp orders in. Approved bills out."
+We are Ordexa: the AI order desk for Pakistan's medicine distributors.
+Roman Urdu texts, Urdu voice notes and photos of handwritten lists become bills that a person approves.
+
+SLIDE 2 - The problem (about 30 seconds)
+"Every order is typed twice."
+Who suffers? The order desk of every medicine distributor.
+A shop sends an order on WhatsApp, and staff type it again, line by line.
+One look-alike name - Risek or Rovista - and the wrong box ships.
+Money lost, and a shop that stops trusting you.
+We heard this in 3 conversations with distributor owners and order-desk staff - and today's ERPs, like 4M, only send bills out. None of them can read an order coming in.
+
+SLIDE 3 - The solution and live demo (about 40 seconds)
+"One message in. One approved bill out."
+Shopkeepers write and speak freely, in three languages. Rules can't read that. Our AI can.
+Watch one order, start to finish:
+1. The shop sends a voice note.
+2. Ordexa reads it, and matches every item to the distributor's own product list.
+3. If two medicines look alike, it asks the shop. It never guesses.
+4. A person approves. That is our human check.
+5. The bill goes back to the shop on WhatsApp.
+You can try this live right now - the link is on our last slide.
+
+SLIDE 4 - Proof and safeguards (about 35 seconds)
+"It works on real orders, safely."
+81% of ordered items read right, even over real street noise. Off-the-shelf AI gets 36%.
+We tested on 199 real Pakistani speakers, and pilot data is used only with each distributor's written consent.
+What could go wrong? An unclear voice note - we ask the shop again. A made-up product or price - impossible, prices come from the distributor's own records. Trick messages - 16 out of 16 blocked.
+And 100% of bills are approved by a person.
+
+SLIDE 5 - Market and money (about 35 seconds)
+"Who pays, and how we reach our first 100."
+The distributor pays: 10 to 25 thousand rupees a month, plus a one-time setup.
+Our closest competitor, 4M ERP, costs up to 600 thousand rupees - and still makes staff type every order.
+We're hard to copy: we understand how Pakistani shops really order, we learn each distributor's product names, and we're a complete ERP.
+Our first 100: 3 pilots, 10 referrals, 30 through ERP and tax consultants, and 100 through our own demos.
+
+SLIDE 6 - Our ask (about 20 seconds)
+"Help us put Ordexa on its first real order desks."
+We ask for three things: introductions to three distributors for a four-week pilot, real shop voice notes, and your feedback on pricing.
+Scan the code to try it live.
+"Shukriya."
+
+TOTAL: about 3 minutes (about 430 words).
+TIP: on each slide, start by reading the big headline - the rest follows from what is on screen.

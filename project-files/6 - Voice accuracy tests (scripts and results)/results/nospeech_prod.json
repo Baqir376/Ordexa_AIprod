@@ -1,0 +1,462 @@
+[
+ {
+  "id": "N00_nospeech",
+  "group": "none",
+  "cond": "AirConditioner_3",
+  "items": [],
+  "file": "clips/N00_nospeech.ogg",
+  "text": "موسیقی",
+  "language": "Urdu",
+  "avg_logprob": -0.455,
+  "no_speech": 0.178,
+  "passes": [
+   {
+    "text": "Звук вулиці Берліна.",
+    "language": "Ukrainian",
+    "avg_logprob": -1.258,
+    "no_speech": 0.178
+   },
+   {
+    "text": "موسیقی",
+    "language": "Urdu",
+    "avg_logprob": -0.455,
+    "no_speech": 0.178
+   }
+  ]
+ },
+ {
+  "id": "N01_nospeech",
+  "group": "none",
+  "cond": "AirConditioner_8",
+  "items": [],
+  "file": "clips/N01_nospeech.ogg",
+  "text": "The",
+  "language": "English",
+  "avg_logprob": -2.318,
+  "no_speech": 0.369,
+  "passes": [
+   {
+    "text": "The",
+    "language": "English",
+    "avg_logprob": -2.318,
+    "no_speech": 0.369
+   }
+  ]
+ },
+ {
+  "id": "N02_nospeech",
+  "group": "none",
+  "cond": "AirportAnnouncements_1",
+  "items": [],
+  "file": "clips/N02_nospeech.ogg",
+  "text": "The",
+  "language": "English",
+  "avg_logprob": -2.364,
+  "no_speech": 0.216,
+  "passes": [
+   {
+    "text": "The",
+    "language": "English",
+    "avg_logprob": -2.364,
+    "no_speech": 0.216
+   }
+  ]
+ },
+ {
+  "id": "N03_nospeech",
+  "group": "none",
+  "cond": "Babble_1",
+  "items": [],
+  "file": "clips/N03_nospeech.ogg",
+  "text": "اسلام علیکم.",
+  "language": "Urdu",
+  "avg_logprob": -0.74,
+  "no_speech": 0.12,
+  "passes": [
+   {
+    "text": "...",
+    "language": "Italian",
+    "avg_logprob": -0.614,
+    "no_speech": 0.12
+   },
+   {
+    "text": "اسلام علیکم.",
+    "language": "Urdu",
+    "avg_logprob": -0.74,
+    "no_speech": 0.12
+   }
+  ]
+ },
+ {
+  "id": "N04_nospeech",
+  "group": "none",
+  "cond": "Babble_3",
+  "items": [],
+  "file": "clips/N04_nospeech.ogg",
+  "text": "It's a good time.",
+  "language": "English",
+  "avg_logprob": -1.28,
+  "no_speech": 0.15,
+  "passes": [
+   {
+    "text": "It's a good time.",
+    "language": "English",
+    "avg_logprob": -1.28,
+    "no_speech": 0.15
+   }
+  ]
+ },
+ {
+  "id": "N05_nospeech",
+  "group": "none",
+  "cond": "Babble_4",
+  "items": [],
+  "file": "clips/N05_nospeech.ogg",
+  "text": "موسیقی",
+  "language": "Urdu",
+  "avg_logprob": -0.715,
+  "no_speech": 0.023,
+  "passes": [
+   {
+    "text": "¡Por esto es como! Pero... ¡Lan 60-70!",
+    "language": "Spanish",
+    "avg_logprob": -0.907,
+    "no_speech": 0.023
+   },
+   {
+    "text": "موسیقی",
+    "language": "Urdu",
+    "avg_logprob": -0.715,
+    "no_speech": 0.023
+   }
+  ]
+ },
+ {
+  "id": "N06_nospeech",
+  "group": "none",
+  "cond": "Babble_5",
+  "items": [],
+  "file": "clips/N06_nospeech.ogg",
+  "text": ".",
+  "language": "English",
+  "avg_logprob": -1.045,
+  "no_speech": 0.143,
+  "passes": [
+   {
+    "text": ".",
+    "language": "English",
+    "avg_logprob": -1.045,
+    "no_speech": 0.143
+   }
+  ]
+ },
+ {
+  "id": "N07_nospeech",
+  "group": "none",
+  "cond": "Bus_1",
+  "items": [],
+  "file": "clips/N07_nospeech.ogg",
+  "text": "موسیقی",
+  "language": "Urdu",
+  "avg_logprob": -0.583,
+  "no_speech": 0.127,
+  "passes": [
+   {
+    "text": "...",
+    "language": "French",
+    "avg_logprob": -1.046,
+    "no_speech": 0.127
+   },
+   {
+    "text": "موسیقی",
+    "language": "Urdu",
+    "avg_logprob": -0.583,
+    "no_speech": 0.127
+   }
+  ]
+ },
+ {
+  "id": "N08_nospeech",
+  "group": "none",
+  "cond": "Cafe_1",
+  "items": [],
+  "file": "clips/N08_nospeech.ogg",
+  "text": "موسیقی",
+  "language": "Urdu",
+  "avg_logprob": -0.649,
+  "no_speech": 0.137,
+  "passes": [
+   {
+    "text": "お腹いっぱいです。",
+    "language": "Japanese",
+    "avg_logprob": -1.076,
+    "no_speech": 0.137
+   },
+   {
+    "text": "موسیقی",
+    "language": "Urdu",
+    "avg_logprob": -0.649,
+    "no_speech": 0.137
+   }
+  ]
+ },
+ {
+  "id": "N09_nospeech",
+  "group": "none",
+  "cond": "CafeTeria_1",
+  "items": [],
+  "file": "clips/N09_nospeech.ogg",
+  "text": "موسیقی",
+  "language": "Urdu",
+  "avg_logprob": -0.627,
+  "no_speech": 0.155,
+  "passes": [
+   {
+    "text": "Acesse o site www.sorba.com.br para mais informações.",
+    "language": "Portuguese",
+    "avg_logprob": -1.118,
+    "no_speech": 0.155
+   },
+   {
+    "text": "موسیقی",
+    "language": "Urdu",
+    "avg_logprob": -0.627,
+    "no_speech": 0.155
+   }
+  ]
+ },
+ {
+  "id": "N10_nospeech",
+  "group": "none",
+  "cond": "Car_1",
+  "items": [],
+  "file": "clips/N10_nospeech.ogg",
+  "text": "The",
+  "language": "English",
+  "avg_logprob": -2.162,
+  "no_speech": 0.254,
+  "passes": [
+   {
+    "text": "The",
+    "language": "English",
+    "avg_logprob": -2.162,
+    "no_speech": 0.254
+   }
+  ]
+ },
+ {
+  "id": "N11_nospeech",
+  "group": "none",
+  "cond": "Metro_1",
+  "items": [],
+  "file": "clips/N11_nospeech.ogg",
+  "text": "Thank you for watching!",
+  "language": "English",
+  "avg_logprob": -1.034,
+  "no_speech": 0.177,
+  "passes": [
+   {
+    "text": "Thank you for watching!",
+    "language": "English",
+    "avg_logprob": -1.034,
+    "no_speech": 0.177
+   }
+  ]
+ },
+ {
+  "id": "N12_nospeech",
+  "group": "none",
+  "cond": "Neighbor_1",
+  "items": [],
+  "file": "clips/N12_nospeech.ogg",
+  "text": "A 10-inch, like a, I mean, get you a trucker in, put it underneath there, weld it in the, I need to get with my brother.",
+  "language": "English",
+  "avg_logprob": -0.279,
+  "no_speech": 0.016,
+  "passes": [
+   {
+    "text": "A 10-inch, like a, I mean, get you a trucker in, put it underneath there, weld it in the, I need to get with my brother.",
+    "language": "English",
+    "avg_logprob": -0.279,
+    "no_speech": 0.016
+   }
+  ]
+ },
+ {
+  "id": "N13_nospeech",
+  "group": "none",
+  "cond": "Neighbor_3",
+  "items": [],
+  "file": "clips/N13_nospeech.ogg",
+  "text": "falling into you know deep depressions and things like that because they",
+  "language": "English",
+  "avg_logprob": -0.229,
+  "no_speech": 0.051,
+  "passes": [
+   {
+    "text": "falling into you know deep depressions and things like that because they",
+    "language": "English",
+    "avg_logprob": -0.229,
+    "no_speech": 0.051
+   }
+  ]
+ },
+ {
+  "id": "N14_nospeech",
+  "group": "none",
+  "cond": "Restaurant_1",
+  "items": [],
+  "file": "clips/N14_nospeech.ogg",
+  "text": "Thank you for watching!",
+  "language": "English",
+  "avg_logprob": -0.897,
+  "no_speech": 0.239,
+  "passes": [
+   {
+    "text": "Thank you for watching!",
+    "language": "English",
+    "avg_logprob": -0.897,
+    "no_speech": 0.239
+   }
+  ]
+ },
+ {
+  "id": "N15_nospeech",
+  "group": "none",
+  "cond": "ShuttingDoor_4",
+  "items": [],
+  "file": "clips/N15_nospeech.ogg",
+  "text": "We have a new video for you.",
+  "language": "English",
+  "avg_logprob": -1.821,
+  "no_speech": 0.113,
+  "passes": [
+   {
+    "text": "We have a new video for you.",
+    "language": "English",
+    "avg_logprob": -1.821,
+    "no_speech": 0.113
+   }
+  ]
+ },
+ {
+  "id": "N16_nospeech",
+  "group": "none",
+  "cond": "Square_1",
+  "items": [],
+  "file": "clips/N16_nospeech.ogg",
+  "text": "Ups!",
+  "language": "English",
+  "avg_logprob": -1.617,
+  "no_speech": 0.156,
+  "passes": [
+   {
+    "text": "Ups!",
+    "language": "English",
+    "avg_logprob": -1.617,
+    "no_speech": 0.156
+   }
+  ]
+ },
+ {
+  "id": "N17_nospeech",
+  "group": "none",
+  "cond": "Station_1",
+  "items": [],
+  "file": "clips/N17_nospeech.ogg",
+  "text": "The",
+  "language": "English",
+  "avg_logprob": -2.265,
+  "no_speech": 0.595,
+  "passes": [
+   {
+    "text": "The",
+    "language": "English",
+    "avg_logprob": -2.265,
+    "no_speech": 0.595
+   }
+  ]
+ },
+ {
+  "id": "N18_nospeech",
+  "group": "none",
+  "cond": "Traffic_1",
+  "items": [],
+  "file": "clips/N18_nospeech.ogg",
+  "text": "The",
+  "language": "English",
+  "avg_logprob": -2.258,
+  "no_speech": 0.111,
+  "passes": [
+   {
+    "text": "The",
+    "language": "English",
+    "avg_logprob": -2.258,
+    "no_speech": 0.111
+   }
+  ]
+ },
+ {
+  "id": "N19_nospeech",
+  "group": "none",
+  "cond": "VacuumCleaner_1",
+  "items": [],
+  "file": "clips/N19_nospeech.ogg",
+  "text": "The",
+  "language": "English",
+  "avg_logprob": -2.342,
+  "no_speech": 0.421,
+  "passes": [
+   {
+    "text": "The",
+    "language": "English",
+    "avg_logprob": -2.342,
+    "no_speech": 0.421
+   }
+  ]
+ },
+ {
+  "id": "S0_nospeech",
+  "group": "none",
+  "cond": "silence",
+  "items": [],
+  "file": "clips/S0_nospeech.ogg",
+  "text": ".",
+  "language": "English",
+  "avg_logprob": -0.755,
+  "no_speech": 0.087,
+  "passes": [
+   {
+    "text": ".",
+    "language": "English",
+    "avg_logprob": -0.755,
+    "no_speech": 0.087
+   }
+  ]
+ },
+ {
+  "id": "S1_nospeech",
+  "group": "none",
+  "cond": "silence",
+  "items": [],
+  "file": "clips/S1_nospeech.ogg",
+  "text": "موسیقی",
+  "language": "Urdu",
+  "avg_logprob": -0.299,
+  "no_speech": 0.358,
+  "passes": [
+   {
+    "text": "ご視聴ありがとうございました。",
+    "language": "Japanese",
+    "avg_logprob": -0.689,
+    "no_speech": 0.358
+   },
+   {
+    "text": "موسیقی",
+    "language": "Urdu",
+    "avg_logprob": -0.299,
+    "no_speech": 0.358
+   }
+  ]
+ }
+]

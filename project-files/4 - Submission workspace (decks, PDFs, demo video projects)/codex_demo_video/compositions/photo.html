@@ -1,0 +1,64 @@
+<template>
+  <style>
+    @font-face { font-family: "Geist"; src: url("assets/fonts/geist.woff2") format("woff2"); font-weight: 100 900; }
+    @font-face { font-family: "Geist Mono"; src: url("assets/fonts/geist-mono.woff2") format("woff2"); font-weight: 100 900; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Geist", sans-serif; color: #1c1f26; background: #f5f1e8; }
+    #ph-grain { position: absolute; inset: 0; opacity: .5; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.11  0 0 0 0 0.12  0 0 0 0 0.15  0 0 0 0.07 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"); }
+    #ph-gold { position: absolute; inset: 0; background: #ffb800; }
+    #ph-pic { position: absolute; left: 110px; top: 120px; width: 1000px; height: 844px; border-radius: 22px; overflow: hidden;
+      box-shadow: 0 50px 90px rgba(28, 31, 38, .28), 0 10px 22px rgba(28, 31, 38, .14); }
+    #ph-pic img { display: block; width: 1000px; height: 844px; }
+    #root .hb { position: absolute; height: 44px; background: #ffb800; opacity: 0; mix-blend-mode: multiply; border-radius: 8px; transform-origin: 0% 50%; }
+    #ph-scan { position: absolute; left: 0; width: 1000px; height: 6px; background: #5b5bf6; box-shadow: 0 0 0 1px rgba(91,91,246,.3); top: 0; opacity: 0; }
+    #ph-scantrail { position: absolute; left: 0; width: 1000px; height: 120px; background: linear-gradient(180deg, rgba(91,91,246,0), rgba(91,91,246,.18)); top: -120px; opacity: 0; }
+    #ph-lines { position: absolute; left: 1180px; top: 190px; width: 640px; }
+    #root .ln { height: 112px; border-radius: 22px; background: #fff; margin-bottom: 22px; display: flex; align-items: center; gap: 22px; padding: 0 30px;
+      font-size: 34px; font-weight: 650; box-shadow: 0 24px 48px rgba(28, 31, 38, .13), 0 5px 12px rgba(28, 31, 38, .07); }
+    #root .ln b { font-family: "Geist Mono", monospace; color: #5b5bf6; font-size: 32px; min-width: 150px; }
+    #root .ln small { margin-left: auto; font-size: 22px; font-weight: 700; color: #138a4a; background: #ddf7e8; padding: 8px 14px; border-radius: 12px; }
+    #ph-app { position: absolute; left: 0; top: 0; width: 1920px; height: 1200px; transform-origin: 0 0; clip-path: inset(0 0 0 100%); }
+    #ph-app img { width: 1920px; height: 1200px; display: block; }
+  </style>
+  <div id="root" data-composition-id="photo" data-width="1920" data-height="1080">
+    <div id="ph-grain"></div>
+    <div id="ph-pic"><img src="assets/img/handwritten-list.png" alt="" />
+      <div id="ph-h1" class="hb" style="left:192px;top:324px;width:370px;transform:rotate(-2deg) scaleX(0)"></div>
+      <div id="ph-h2" class="hb" style="left:192px;top:368px;width:300px;transform:rotate(-2deg) scaleX(0)"></div>
+      <div id="ph-h3" class="hb" style="left:192px;top:406px;width:370px;transform:rotate(-2deg) scaleX(0)"></div>
+      <div id="ph-h4" class="hb" style="left:192px;top:450px;width:340px;transform:rotate(-2deg) scaleX(0)"></div>
+      <div id="ph-h5" class="hb" style="left:192px;top:494px;width:300px;transform:rotate(-2deg) scaleX(0)"></div>
+      <div id="ph-scantrail"></div><div id="ph-scan"></div>
+    </div>
+    <div id="ph-lines">
+      <div class="ln"><b>10 box</b>Augmentin 625<small>read</small></div>
+      <div class="ln"><b>5 box</b>Risek 20mg<small>read</small></div>
+      <div class="ln"><b>12 box</b>Panadol Extra<small>read</small></div>
+      <div class="ln"><b>6 botal</b>Gaviscon syp<small>read</small></div>
+      <div class="ln"><b>4 box</b>Flagyl 400<small>read</small></div>
+    </div>
+    <div id="ph-app"><img src="assets/img/11-photo-order.png" alt="" /></div>
+    <div id="ph-gold"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // marigold lifts away like a sheet; the photo lands
+      tl.fromTo("#ph-gold", { yPercent: 0 }, { yPercent: -100, duration: 0.6, ease: "power3.inOut" }, 0.0);
+      tl.fromTo("#ph-pic", { y: 500, rotation: 6 }, { y: 0, rotation: -2, duration: 0.95, ease: "expo.out" }, 0.15);
+      // scan down the list; each line lights as the bar passes it
+      tl.set(["#ph-scan", "#ph-scantrail"], { opacity: 1 }, 1.4);
+      tl.fromTo(["#ph-scan", "#ph-scantrail"], { y: 230 }, { y: 600, duration: 2.6, ease: "power1.inOut" }, 1.4);
+      tl.to(["#ph-scan", "#ph-scantrail"], { opacity: 0, duration: 0.25 }, 4.0);
+      [1, 2, 3, 4, 5].forEach((k, i) => {
+        const t = 1.85 + i * 0.42;
+        tl.fromTo("#ph-h" + k, { opacity: 0.55, scaleX: 0, rotation: -2 }, { opacity: 0.55, scaleX: 1, rotation: -2, duration: 0.35, ease: "power2.out" }, t);
+        tl.fromTo("#ph-lines .ln:nth-child(" + k + ")", { x: -560, opacity: 0, scale: 0.7 }, { x: 0, opacity: 1, scale: 1, duration: 0.8, ease: "expo.out" }, t + 0.2);
+      });
+      // into the real order screen: the desk wipes over, camera pushes to the order header
+      tl.to("#ph-app", { clipPath: "inset(0 0 0 0%)", duration: 0.7, ease: "power3.inOut" }, 7.0);
+      tl.fromTo("#ph-app", { x: 0, y: 0, scale: 1 }, { x: -1671, y: -416, scale: 1.85, duration: 1.8, ease: "power2.inOut" }, 8.6);
+      tl.to("#ph-app", { x: -1325, y: -1140, scale: 1.85, duration: 1.6, ease: "power2.inOut" }, 11.6);
+      window.__timelines["photo"] = tl;
+    })();
+  </script>
+</template>

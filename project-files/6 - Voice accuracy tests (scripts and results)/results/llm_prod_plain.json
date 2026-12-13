@@ -1,0 +1,2896 @@
+[
+ {
+  "id": "U01_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Rizit",
+    "qty": 5,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 1,
+  "tokens": 828
+ },
+ {
+  "id": "U01_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "dabba"
+   },
+   {
+    "product": "Risek",
+    "qty": 5,
+    "unit": "dabba"
+   }
+  ],
+  "ok": 2,
+  "tokens": 727
+ },
+ {
+  "id": "U01_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Raisit",
+    "qty": 5,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 1,
+  "tokens": 984
+ },
+ {
+  "id": "U02_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "Fuly Jal",
+    "qty": 20,
+    "unit": "packets"
+   },
+   {
+    "product": "Moti Lem",
+    "qty": 3,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 0,
+  "tokens": 1196
+ },
+ {
+  "id": "U02_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "Fuli Jal",
+    "qty": 20,
+    "unit": "packets"
+   },
+   {
+    "product": "Muthi",
+    "qty": 3,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 0,
+  "tokens": 556
+ },
+ {
+  "id": "U02_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "Plijar",
+    "qty": 20,
+    "unit": "packets"
+   },
+   {
+    "product": "Bussel",
+    "qty": 3,
+    "unit": "units"
+   }
+  ],
+  "ok": 0,
+  "tokens": 901
+ },
+ {
+  "id": "U03_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "Discrom",
+    "qty": 50,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Sarex",
+    "qty": 2,
+    "unit": "carton"
+   }
+  ],
+  "ok": 0,
+  "tokens": 592
+ },
+ {
+  "id": "U03_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "Disprim",
+    "qty": 50,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Servex",
+    "qty": 2,
+    "unit": "carton"
+   }
+  ],
+  "ok": 0,
+  "tokens": 534
+ },
+ {
+  "id": "U03_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "out": [],
+  "ok": 0,
+  "tokens": 1054
+ },
+ {
+  "id": "U04_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Nexium",
+    "qty": 1,
+    "unit": "dabba"
+   },
+   {
+    "product": "Ocular",
+    "qty": 1,
+    "unit": "dabba"
+   },
+   {
+    "product": "Vilosev",
+    "qty": 1,
+    "unit": "dabba"
+   }
+  ],
+  "ok": 0,
+  "tokens": 631
+ },
+ {
+  "id": "U04_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Simchalis",
+    "qty": 1,
+    "unit": "dabba"
+   },
+   {
+    "product": "Bilose",
+    "qty": 1,
+    "unit": "dabba"
+   }
+  ],
+  "ok": 0,
+  "tokens": 785
+ },
+ {
+  "id": "U04_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Simeprevir",
+    "qty": 10,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 608
+ },
+ {
+  "id": "U05_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "Ventolin",
+    "qty": 15,
+    "unit": "bottle"
+   },
+   {
+    "product": "Muciin",
+    "qty": 6,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 1,
+  "tokens": 527
+ },
+ {
+  "id": "U05_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "Bentivillin Syrup",
+    "qty": 15,
+    "unit": "bottles"
+   },
+   {
+    "product": "Milky",
+    "qty": 6,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 0,
+  "tokens": 500
+ },
+ {
+  "id": "U05_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "Ventolin Syrup",
+    "qty": 15,
+    "unit": "bottle"
+   },
+   {
+    "product": "Bose",
+    "qty": 6,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 1,
+  "tokens": 701
+ },
+ {
+  "id": "U06_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "out": [
+   {
+    "product": "Kulliy Reset 500",
+    "qty": 8,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Li-Flox",
+    "qty": 12,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 540
+ },
+ {
+  "id": "U06_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "out": [
+   {
+    "product": "Resep 500",
+    "qty": 8,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Liflox",
+    "qty": 12,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 722
+ },
+ {
+  "id": "U06_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "out": [
+   {
+    "product": "Khalidiri 500",
+    "qty": 8,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Liflox",
+    "qty": 12,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 550
+ },
+ {
+  "id": "U07_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "Glucophage",
+    "qty": 30,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Concor",
+    "qty": 10,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 2,
+  "tokens": 487
+ },
+ {
+  "id": "U07_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "Glucophage",
+    "qty": 30,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Concor",
+    "qty": 10,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 2,
+  "tokens": 494
+ },
+ {
+  "id": "U07_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "out": [],
+  "ok": 0,
+  "tokens": 1132
+ },
+ {
+  "id": "U08_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [],
+  "ok": 0,
+  "tokens": 690
+ },
+ {
+  "id": "U08_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Lepan",
+    "qty": 7,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 513
+ },
+ {
+  "id": "U08_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [],
+  "ok": 0,
+  "tokens": 556
+ },
+ {
+  "id": "U09_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Novidate",
+    "qty": 2,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Polifax",
+    "qty": 4,
+    "unit": "tube"
+   }
+  ],
+  "ok": 1,
+  "tokens": 536
+ },
+ {
+  "id": "U09_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Novidate",
+    "qty": 2,
+    "unit": "box"
+   },
+   {
+    "product": "Polifax",
+    "qty": 4,
+    "unit": "pouch"
+   }
+  ],
+  "ok": 1,
+  "tokens": 516
+ },
+ {
+  "id": "U09_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Novvit",
+    "qty": 25,
+    "unit": "tablet"
+   },
+   {
+    "product": "Polyfix",
+    "qty": 25,
+    "unit": "tablet"
+   }
+  ],
+  "ok": 0,
+  "tokens": 570
+ },
+ {
+  "id": "U10_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Gio Sukoon",
+    "qty": 9,
+    "unit": "bottle"
+   },
+   {
+    "product": "Barufan Syrup",
+    "qty": 7,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 0,
+  "tokens": 563
+ },
+ {
+  "id": "U10_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Gio Sukoon",
+    "qty": 10,
+    "unit": "bottle"
+   },
+   {
+    "product": "Barufan Syrup",
+    "qty": 10,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 0,
+  "tokens": 627
+ },
+ {
+  "id": "U10_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Gevo Skoon",
+    "qty": 9,
+    "unit": "bottle"
+   },
+   {
+    "product": "Buprofene syrup",
+    "qty": 1,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 0,
+  "tokens": 681
+ },
+ {
+  "id": "U11_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "out": [
+   {
+    "product": "Rexcise",
+    "qty": 20,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Lipitor",
+    "qty": 20,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 690
+ },
+ {
+  "id": "U11_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "out": [
+   {
+    "product": "Rexcys",
+    "qty": 1,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Lipi Jep",
+    "qty": 20,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 701
+ },
+ {
+  "id": "U11_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "out": [
+   {
+    "product": "Nexium",
+    "qty": 100,
+    "unit": "tablet"
+   },
+   {
+    "product": "Lapi Jet",
+    "qty": 20,
+    "unit": "tablet"
+   }
+  ],
+  "ok": 0,
+  "tokens": 868
+ },
+ {
+  "id": "U12_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "out": [],
+  "ok": 0,
+  "tokens": 944
+ },
+ {
+  "id": "U12_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "सर्फ स्पेन",
+    "qty": 406,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 850
+ },
+ {
+  "id": "U12_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "C C Spend",
+    "qty": 6,
+    "unit": "dabble"
+   }
+  ],
+  "ok": 0,
+  "tokens": 905
+ },
+ {
+  "id": "U13_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "Amoxicillin 500",
+    "qty": 3,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Dichloran gel",
+    "qty": 10,
+    "unit": "pes"
+   }
+  ],
+  "ok": 0,
+  "tokens": 550
+ },
+ {
+  "id": "U13_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "Mokasal 5",
+    "qty": 3,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Daikiloran Jail",
+    "qty": 10,
+    "unit": "paes"
+   }
+  ],
+  "ok": 0,
+  "tokens": 961
+ },
+ {
+  "id": "U13_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "Amoxicillin",
+    "qty": 10,
+    "unit": "boxes"
+   },
+   {
+    "product": "Dietorane Gel",
+    "qty": 10,
+    "unit": "packs"
+   }
+  ],
+  "ok": 0,
+  "tokens": 692
+ },
+ {
+  "id": "U14_clean",
+  "group": "urdu",
+  "cond": "clean",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "वो रेन 50",
+    "qty": 15,
+    "unit": "dabbe"
+   },
+   {
+    "product": "मोटी लेम गोलियां",
+    "qty": 4,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 1109
+ },
+ {
+  "id": "U14_noisy",
+  "group": "urdu",
+  "cond": "noisy",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Goren 50",
+    "qty": 15,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Motilem",
+    "qty": 4,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 733
+ },
+ {
+  "id": "U14_harsh",
+  "group": "urdu",
+  "cond": "harsh",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "out": [],
+  "ok": 0,
+  "tokens": 939
+ },
+ {
+  "id": "R01_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "Nexam",
+    "qty": 5,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 603
+ },
+ {
+  "id": "R01_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "Nexam",
+    "qty": 5,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 606
+ },
+ {
+  "id": "R01_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "Nexon H2O",
+    "qty": 5,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 497
+ },
+ {
+  "id": "R02_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "Flagel",
+    "qty": 20,
+    "unit": "पट्टे"
+   },
+   {
+    "product": "Motilium",
+    "qty": 3,
+    "unit": "बॉटल"
+   }
+  ],
+  "ok": 1,
+  "tokens": 583
+ },
+ {
+  "id": "R02_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "Flagell",
+    "qty": 20,
+    "unit": "पट्टे"
+   },
+   {
+    "product": "Motilium",
+    "qty": 3,
+    "unit": "बॉटल"
+   }
+  ],
+  "ok": 1,
+  "tokens": 584
+ },
+ {
+  "id": "R02_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "Flagon",
+    "qty": 20,
+    "unit": "strip"
+   },
+   {
+    "product": "Motilium",
+    "qty": 3,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 1,
+  "tokens": 513
+ },
+ {
+  "id": "R03_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "out": [
+   {
+    "product": "Disprin",
+    "qty": 12,
+    "unit": "carton"
+   },
+   {
+    "product": "Velosef",
+    "qty": 8,
+    "unit": "box"
+   }
+  ],
+  "ok": 2,
+  "tokens": 501
+ },
+ {
+  "id": "R03_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "out": [
+   {
+    "product": "Disprin",
+    "qty": 12,
+    "unit": "carton"
+   },
+   {
+    "product": "Velo",
+    "qty": 8,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 526
+ },
+ {
+  "id": "R03_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "out": [
+   {
+    "product": "Jangowar",
+    "qty": 1,
+    "unit": "carton"
+   },
+   {
+    "product": "Basparin",
+    "qty": 1,
+    "unit": "carton"
+   },
+   {
+    "product": "Volo",
+    "qty": 1,
+    "unit": "box"
+   }
+  ],
+  "ok": 0,
+  "tokens": 632
+ },
+ {
+  "id": "R04_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "Ventolin syrup",
+    "qty": 6,
+    "unit": "bottle"
+   },
+   {
+    "product": "Nucin",
+    "qty": 4,
+    "unit": "bottle"
+   },
+   {
+    "product": "Gaviscon",
+    "qty": 2,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 2,
+  "tokens": 490
+ },
+ {
+  "id": "R04_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "Ventolin syrup",
+    "qty": 6,
+    "unit": "bottle"
+   },
+   {
+    "product": "Mucin",
+    "qty": 4,
+    "unit": "bottle"
+   },
+   {
+    "product": "Gaviscon",
+    "qty": 2,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 2,
+  "tokens": 490
+ },
+ {
+  "id": "R04_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "Ventrin",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Serum",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Stix",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Bottle",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Nuke-in",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Gaviscon",
+    "qty": 10,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 0,
+  "tokens": 600
+ },
+ {
+  "id": "R05_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "out": [
+   {
+    "product": "Claricid 500",
+    "qty": 3,
+    "unit": "dabbi"
+   }
+  ],
+  "ok": 0,
+  "tokens": 939
+ },
+ {
+  "id": "R05_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "out": [
+   {
+    "product": "Claricid 500",
+    "qty": 3,
+    "unit": "dabbi"
+   }
+  ],
+  "ok": 0,
+  "tokens": 909
+ },
+ {
+  "id": "R05_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "out": [
+   {
+    "product": "Klaricid 500",
+    "qty": 50,
+    "unit": "box"
+   }
+  ],
+  "ok": 0,
+  "tokens": 526
+ },
+ {
+  "id": "R06_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Glue",
+    "qty": 30,
+    "unit": "box"
+   },
+   {
+    "product": "Concord",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "Lowprint",
+    "qty": 7,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 767
+ },
+ {
+  "id": "R06_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Glue",
+    "qty": 30,
+    "unit": "box"
+   },
+   {
+    "product": "Concord",
+    "qty": 10,
+    "unit": "box"
+   },
+   {
+    "product": "Lowprint",
+    "qty": 7,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 710
+ },
+ {
+  "id": "R06_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [],
+  "ok": 0,
+  "tokens": 434
+ },
+ {
+  "id": "R07_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Rizik",
+    "qty": 5,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 1,
+  "tokens": 1323
+ },
+ {
+  "id": "R07_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Rifaximin",
+    "qty": 5,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 1,
+  "tokens": 496
+ },
+ {
+  "id": "R07_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Rize",
+    "qty": 5,
+    "unit": "dabbe"
+   }
+  ],
+  "ok": 1,
+  "tokens": 929
+ },
+ {
+  "id": "R08_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "Flazel",
+    "qty": 20,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Motilium",
+    "qty": 3,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 1,
+  "tokens": 625
+ },
+ {
+  "id": "R08_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "Flazel",
+    "qty": 20,
+    "unit": "sheets"
+   },
+   {
+    "product": "Motilium",
+    "qty": 3,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 1,
+  "tokens": 562
+ },
+ {
+  "id": "R08_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "Piro",
+    "qty": 1,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Bheej",
+    "qty": 1,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Patt",
+    "qty": 1,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Flejal",
+    "qty": 1,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Bhotiam",
+    "qty": 3,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 0,
+  "tokens": 744
+ },
+ {
+  "id": "R09_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Novidat",
+    "qty": 2,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Polifax",
+    "qty": 4,
+    "unit": "tube"
+   }
+  ],
+  "ok": 1,
+  "tokens": 535
+ },
+ {
+  "id": "R09_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Novidat",
+    "qty": 2,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Polifax",
+    "qty": 4,
+    "unit": "pubs"
+   }
+  ],
+  "ok": 1,
+  "tokens": 591
+ },
+ {
+  "id": "R09_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Moxifloxacin",
+    "qty": 2,
+    "unit": "pack"
+   },
+   {
+    "product": "Policyst Bites",
+    "qty": 4,
+    "unit": "QO"
+   }
+  ],
+  "ok": 0,
+  "tokens": 663
+ },
+ {
+  "id": "R10_clean",
+  "group": "roman",
+  "cond": "clean",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Sarbex",
+    "qty": 50,
+    "unit": "box"
+   },
+   {
+    "product": "Bromfen Syrup",
+    "qty": 7,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 0,
+  "tokens": 648
+ },
+ {
+  "id": "R10_noisy",
+  "group": "roman",
+  "cond": "noisy",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Sir Becks",
+    "qty": 50,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Brufen syrup",
+    "qty": 7,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 1,
+  "tokens": 811
+ },
+ {
+  "id": "R10_harsh",
+  "group": "roman",
+  "cond": "harsh",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Sardak",
+    "qty": 50,
+    "unit": "dabbe"
+   },
+   {
+    "product": "Bhoman Serum",
+    "qty": 1,
+    "unit": "bottle"
+   },
+   {
+    "product": "Boper",
+    "qty": 1,
+    "unit": "bottle"
+   }
+  ],
+  "ok": 0,
+  "tokens": 709
+ },
+ {
+  "id": "E01_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "boxes"
+   },
+   {
+    "product": "Risik",
+    "qty": 5,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 1,
+  "tokens": 950
+ },
+ {
+  "id": "E01_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "boxes"
+   },
+   {
+    "product": "Risek",
+    "qty": 5,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 1328
+ },
+ {
+  "id": "E01_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "out": [
+   {
+    "product": "Augmentin",
+    "qty": 10,
+    "unit": "boxes"
+   },
+   {
+    "product": "Risek",
+    "qty": 5,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 1046
+ },
+ {
+  "id": "E02_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "Flagyl",
+    "qty": 20,
+    "unit": "strips"
+   },
+   {
+    "product": "Motilium",
+    "qty": 3,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 2,
+  "tokens": 479
+ },
+ {
+  "id": "E02_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "Flagyl",
+    "qty": 20,
+    "unit": "strips"
+   },
+   {
+    "product": "Modi-??",
+    "qty": 3,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 1,
+  "tokens": 820
+ },
+ {
+  "id": "E02_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "out": [
+   {
+    "product": "Draught",
+    "qty": 20,
+    "unit": "strips"
+   },
+   {
+    "product": "Mujib",
+    "qty": 3,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 0,
+  "tokens": 560
+ },
+ {
+  "id": "E03_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "Print",
+    "qty": 50,
+    "unit": "boxes"
+   },
+   {
+    "product": "Cerbex",
+    "qty": 50,
+    "unit": "cartons"
+   }
+  ],
+  "ok": 0,
+  "tokens": 592
+ },
+ {
+  "id": "E03_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "Paracetamol",
+    "qty": 50,
+    "unit": "boxes"
+   },
+   {
+    "product": "Cervex",
+    "qty": 2,
+    "unit": "cartons"
+   }
+  ],
+  "ok": 0,
+  "tokens": 664
+ },
+ {
+  "id": "E03_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "out": [
+   {
+    "product": "Print",
+    "qty": 50,
+    "unit": "boxes"
+   },
+   {
+    "product": "Serbet",
+    "qty": 2,
+    "unit": "cartons"
+   },
+   {
+    "product": "Gaviscon",
+    "qty": 1,
+    "unit": "unit"
+   }
+  ],
+  "ok": 0,
+  "tokens": 859
+ },
+ {
+  "id": "E04_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Nexum 40",
+    "qty": 1,
+    "unit": "box"
+   },
+   {
+    "product": "Velosif",
+    "qty": 4,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 525
+ },
+ {
+  "id": "E04_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Nexum 40",
+    "qty": 1,
+    "unit": "box"
+   },
+   {
+    "product": "Velosif",
+    "qty": 4,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 565
+ },
+ {
+  "id": "E04_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "out": [
+   {
+    "product": "Nexum 40",
+    "qty": 1,
+    "unit": "box"
+   },
+   {
+    "product": "Velocis",
+    "qty": 4,
+    "unit": "box"
+   }
+  ],
+  "ok": 1,
+  "tokens": 501
+ },
+ {
+  "id": "E05_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "Ventolin syrup",
+    "qty": 15,
+    "unit": "bottles"
+   },
+   {
+    "product": "mucin",
+    "qty": 6,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 1,
+  "tokens": 441
+ },
+ {
+  "id": "E05_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "Ventolin syrup",
+    "qty": 15,
+    "unit": "bottles"
+   },
+   {
+    "product": "mucin",
+    "qty": 6,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 1,
+  "tokens": 441
+ },
+ {
+  "id": "E05_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "out": [
+   {
+    "product": "Ventolin syrup",
+    "qty": 15,
+    "unit": "bottles"
+   },
+   {
+    "product": "Nutanil",
+    "qty": 6,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 1,
+  "tokens": 445
+ },
+ {
+  "id": "E06_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "out": [
+   {
+    "product": "Claricid",
+    "qty": 8,
+    "unit": "boxes"
+   },
+   {
+    "product": "Leflox",
+    "qty": 12,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 1,
+  "tokens": 589
+ },
+ {
+  "id": "E06_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "out": [
+   {
+    "product": "Claracid",
+    "qty": 8,
+    "unit": "boxes"
+   },
+   {
+    "product": "Leflox",
+    "qty": 512,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 0,
+  "tokens": 480
+ },
+ {
+  "id": "E06_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "out": [
+   {
+    "product": "Claracid",
+    "qty": 8,
+    "unit": "boxes"
+   },
+   {
+    "product": "Letlock",
+    "qty": 512,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 0,
+  "tokens": 430
+ },
+ {
+  "id": "E07_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "Glucophage",
+    "qty": 30,
+    "unit": "boxes"
+   },
+   {
+    "product": "Concor",
+    "qty": 10,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 2,
+  "tokens": 444
+ },
+ {
+  "id": "E07_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "Bucofide",
+    "qty": 30,
+    "unit": "boxes"
+   },
+   {
+    "product": "Concord",
+    "qty": 10,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 1,
+  "tokens": 640
+ },
+ {
+  "id": "E07_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "out": [
+   {
+    "product": "U-Coffits",
+    "qty": 30,
+    "unit": "boxes"
+   },
+   {
+    "product": "Condoms",
+    "qty": 10,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 0,
+  "tokens": 587
+ },
+ {
+  "id": "E08_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Loperamide",
+    "qty": 7,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 0,
+  "tokens": 1315
+ },
+ {
+  "id": "E08_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Low Print",
+    "qty": 7,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 0,
+  "tokens": 1374
+ },
+ {
+  "id": "E08_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Loperamide",
+    "qty": 7,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 0,
+  "tokens": 442
+ },
+ {
+  "id": "E09_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Gaviscon",
+    "qty": 9,
+    "unit": "bottles"
+   },
+   {
+    "product": "Brufen Syrup",
+    "qty": 7,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 2,
+  "tokens": 551
+ },
+ {
+  "id": "E09_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Gaviscon",
+    "qty": 9,
+    "unit": "bottles"
+   },
+   {
+    "product": "Brufen syrup",
+    "qty": 7,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 2,
+  "tokens": 445
+ },
+ {
+  "id": "E09_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "out": [
+   {
+    "product": "Dabba Corn",
+    "qty": 9,
+    "unit": "bottles"
+   },
+   {
+    "product": "Grapten Soda",
+    "qty": 7,
+    "unit": "bottles"
+   }
+  ],
+  "ok": 0,
+  "tokens": 799
+ },
+ {
+  "id": "E10_clean",
+  "group": "english",
+  "cond": "clean",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "out": [
+   {
+    "product": "Rex",
+    "qty": 100,
+    "unit": "strips"
+   },
+   {
+    "product": "Lipitor",
+    "qty": 20,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 0,
+  "tokens": 830
+ },
+ {
+  "id": "E10_noisy",
+  "group": "english",
+  "cond": "noisy",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "out": [
+   {
+    "product": "Rejiks",
+    "qty": 100,
+    "unit": "strips"
+   },
+   {
+    "product": "Lipiget",
+    "qty": 20,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 1,
+  "tokens": 942
+ },
+ {
+  "id": "E10_harsh",
+  "group": "english",
+  "cond": "harsh",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "out": [
+   {
+    "product": "Rets",
+    "qty": 100,
+    "unit": "strips"
+   },
+   {
+    "product": "Fluorid",
+    "qty": 20,
+    "unit": "boxes"
+   }
+  ],
+  "ok": 0,
+  "tokens": 942
+ }
+]

@@ -1,0 +1,54 @@
+<template>
+  <style>
+    @font-face { font-family: "Geist"; src: url("assets/fonts/geist.woff2") format("woff2"); font-weight: 100 900; }
+    @font-face { font-family: "Geist Mono"; src: url("assets/fonts/geist-mono.woff2") format("woff2"); font-weight: 100 900; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Geist", sans-serif; color: #1c1f26; background: #ffb800; }
+    #nb-top { position: absolute; left: 0; right: 0; top: 96px; text-align: center; font-size: 40px; font-weight: 600; letter-spacing: -0.01em; }
+    #nb-big { position: absolute; left: 0; right: 0; top: 150px; text-align: center; font-family: "Geist", sans-serif; font-weight: 900; font-size: 300px;
+      letter-spacing: -0.06em; line-height: 1; font-variant-numeric: tabular-nums; }
+    #nb-big small { font-size: 150px; letter-spacing: -0.03em; }
+    #nb-pills { position: absolute; left: 50%; top: 520px; width: 1390px; margin-left: -695px; display: flex; gap: 30px; }
+    #root .pl { width: 109px; height: 300px; border-radius: 55px; background: rgba(28, 31, 38, .14); position: relative; overflow: hidden; }
+    #root .pl i { position: absolute; left: 0; right: 0; bottom: 0; height: 100%; background: #1c1f26; transform-origin: 50% 100%; transform: scaleY(0); }
+    #nb-cap { position: absolute; left: 0; right: 0; top: 860px; display: flex; justify-content: center; gap: 70px; font-size: 36px; font-weight: 600; }
+    #nb-cap span b { font-family: "Geist Mono", monospace; font-weight: 800; margin-right: 12px; }
+    #nb-before { opacity: .55; }
+    #nb-items { position: absolute; left: 0; right: 0; top: 940px; text-align: center; font-size: 40px; font-weight: 700; opacity: 0; }
+    #nb-items b { font-family: "Geist Mono", monospace; font-weight: 800; }
+    #nb-src { position: absolute; left: 0; right: 0; bottom: 44px; text-align: center; font-size: 24px; font-weight: 500; color: rgba(28, 31, 38, .6); }
+  </style>
+  <div id="root" data-composition-id="number" data-width="1920" data-height="1080">
+    <div id="nb-top">Whole orders read right · real street noise</div>
+    <div id="nb-big"><span id="nb-n">17.6</span><small>%</small></div>
+    <div id="nb-pills"></div>
+    <div id="nb-cap"><span id="nb-before"><b>17.6%</b>before tuning</span><span id="nb-after"><b>70.6%</b>after</span></div>
+    <div id="nb-items">Items read right: <b>35.8%</b> → <b id="nb-i">35.8</b><b>%</b></div>
+    <div id="nb-src">Ordexa voice benchmark: 34 spoken orders mixed with real recorded street noise (MS-SNSD), scored end to end</div>
+  </div>
+  <script>
+    (function () {
+      const box = document.getElementById("nb-pills");
+      for (let k = 0; k < 10; k++) { const d = document.createElement("div"); d.className = "pl"; d.innerHTML = "<i></i>"; box.appendChild(d); }
+      const fills = document.querySelectorAll("#nb-pills i");
+      const set = (v) => fills.forEach((f, k) => { f.style.transform = "scaleY(" + Math.max(0, Math.min(1, v - k)) + ")"; });
+      const tl = gsap.timeline({ paused: true });
+      // slam on the drop
+      tl.fromTo("#nb-big", { scale: 1.5, opacity: 0, filter: "blur(14px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 0.0);
+      tl.fromTo("#nb-pills .pl", { y: 260, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "expo.out", stagger: 0.035 }, 0.1);
+      tl.fromTo("#nb-top", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25 }, 0.5);
+      const v = { x: 0 };
+      tl.to(v, { x: 1.76, duration: 0.8, ease: "power2.out", onUpdate: () => set(v.x) }, 1.55);
+      tl.fromTo("#nb-before", { opacity: 0 }, { opacity: 0.55, duration: 0.3 }, 2.05);
+      // ... to seven in ten
+      const n = { x: 17.6 };
+      tl.to(v, { x: 7.06, duration: 1.4, ease: "expo.out", onUpdate: () => set(v.x) }, 2.95);
+      tl.to(n, { x: 70.6, duration: 1.4, ease: "expo.out", onUpdate: () => { document.getElementById("nb-n").textContent = n.x.toFixed(1); } }, 2.95);
+      tl.fromTo("#nb-after", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, 3.5);
+      tl.fromTo("#nb-src", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 1.2);
+      tl.fromTo("#nb-items", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 5.6);
+      const it = { x: 35.8 };
+      tl.to(it, { x: 80.6, duration: 1.6, ease: "power3.out", onUpdate: () => { document.getElementById("nb-i").textContent = it.x.toFixed(1); } }, 5.9);
+      window.__timelines["number"] = tl;
+    })();
+  </script>
+</template>

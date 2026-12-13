@@ -1,0 +1,2234 @@
+[
+ {
+  "id": "U01_clean",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "Assalamu alaikum brother, send 10 boxes of Augmentin and 5 boxes of Raijat.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.46,
+  "avg_logprob": -0.59,
+  "no_speech": 0.084
+ },
+ {
+  "id": "U01_noisy",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "السلام علیکم بھائی دس ڈبے آگمنٹن اور پانچ ڈبے رائزت بھیج دیں",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.8,
+  "avg_logprob": -0.175,
+  "no_speech": 0.042
+ },
+ {
+  "id": "U01_harsh",
+  "utt": "U01",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "السلام علیکم بھائی دس ڈبے آگمنٹن اور پانچ ڈبے رائزت دیتے ہیں۔",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/U01_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.47,
+  "avg_logprob": -0.253,
+  "no_speech": 0.079
+ },
+ {
+  "id": "U02_clean",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "मुझे 20 पते फुल्ली जल चाहिए और 3 बोतल मूठी लेम।",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.56,
+  "avg_logprob": -0.177,
+  "no_speech": 0.017
+ },
+ {
+  "id": "U02_noisy",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "मुझे 20 पते फुल्ली जल चाहिए और 3 बोतल मुखी लें।",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.48,
+  "avg_logprob": -0.177,
+  "no_speech": 0.009
+ },
+ {
+  "id": "U02_harsh",
+  "utt": "U02",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "مجھے 20 پتے پلیجر چاہیے اور 3 بوسن مانکی ہے۔",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/U02_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.49,
+  "avg_logprob": -0.434,
+  "no_speech": 0.064
+ },
+ {
+  "id": "U03_clean",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "भाई जान, 50 डब्बे डिस्क्रीम और 2 कार्टन सर्वेक्स आज शाम तक पहुचा दे।",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_clean.ogg",
+  "language": "Hindi",
+  "sec": 1.36,
+  "avg_logprob": -0.156,
+  "no_speech": 0.004
+ },
+ {
+  "id": "U03_noisy",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "भाई जान, 50 दब्बे डिस्प्रीम और 2 कार्टन सर्वेक्स आज शाम तक पहुचा दें।",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.56,
+  "avg_logprob": -0.168,
+  "no_speech": 0.009
+ },
+ {
+  "id": "U03_harsh",
+  "utt": "U03",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "ہائی جان، پچاس ڈبڑے ڈسپرین اور دو کارٹن سروے آج شام تک پہنچا دے گا۔",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/U03_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.51,
+  "avg_logprob": -0.346,
+  "no_speech": 0.076
+ },
+ {
+  "id": "U04_clean",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "IK DABA NEK SIM ČALIS OČAL DABE VELOSEF.",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_clean.ogg",
+  "language": "Slovenian",
+  "sec": 0.42,
+  "avg_logprob": -0.415,
+  "no_speech": 0.058
+ },
+ {
+  "id": "U04_noisy",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "Ik dabba next simchalis o chal dabbe Velocef.",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_noisy.ogg",
+  "language": "Tagalog",
+  "sec": 0.74,
+  "avg_logprob": -0.496,
+  "no_speech": 0.184
+ },
+ {
+  "id": "U04_harsh",
+  "utt": "U04",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "Slick, Dabba, Nexim, Chalis, Ochal, Tabde, Velo, Sete.",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/U04_harsh.ogg",
+  "language": "Spanish",
+  "sec": 0.44,
+  "avg_logprob": -0.625,
+  "no_speech": 0.181
+ },
+ {
+  "id": "U05_clean",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "15 बोतल वेंट्विलीन सीरप और 6 बोतल म्यूकीन.",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.46,
+  "avg_logprob": -0.194,
+  "no_speech": 0.077
+ },
+ {
+  "id": "U05_noisy",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "15 बोतल बेंट्विलीन सीरप और 6 बोतल मिलकी.",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.46,
+  "avg_logprob": -0.22,
+  "no_speech": 0.054
+ },
+ {
+  "id": "U05_harsh",
+  "utt": "U05",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "پندرہ بوتل ونٹولین سیرپ اور چھے بوتل بروس مارچ موڈیوڈا",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/U05_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.73,
+  "avg_logprob": -0.584,
+  "no_speech": 0.191
+ },
+ {
+  "id": "U06_clean",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "Kullirisit 500 wali 8 dabbe aur li Flux 12 dabbe.",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.5,
+  "avg_logprob": -0.542,
+  "no_speech": 0.01
+ },
+ {
+  "id": "U06_noisy",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "खुली रिसिप 500 वाली 8 डब्बे और ली फ्लोक्स 12 डब्बे.",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.55,
+  "avg_logprob": -0.187,
+  "no_speech": 0.008
+ },
+ {
+  "id": "U06_harsh",
+  "utt": "U06",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "کھلدیری سے پانچ سو والی آٹھ ڈبے اور لیف لوکس بارہ ڈبے۔",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/U06_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.48,
+  "avg_logprob": -0.194,
+  "no_speech": 0.046
+ },
+ {
+  "id": "U07_clean",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "تیس دبے گلوکوفج اور دس دبے کونیکور پانچ میلی گرام",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.44,
+  "avg_logprob": -0.208,
+  "no_speech": 0.033
+ },
+ {
+  "id": "U07_noisy",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "تیس دبے گلوکوفچ اور دس دبے کونیکور پانچ میلی گرام",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.73,
+  "avg_logprob": -0.192,
+  "no_speech": 0.01
+ },
+ {
+  "id": "U07_harsh",
+  "utt": "U07",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "تصبح محللًا.",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/U07_harsh.ogg",
+  "language": "Arabic",
+  "sec": 0.42,
+  "avg_logprob": -1.797,
+  "no_speech": 0.172
+ },
+ {
+  "id": "U08_clean",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "بھای پیش هی دفعه والا آده، بس اسم سات دبه لپرن زیاده کرده.",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_clean.ogg",
+  "language": "Persian",
+  "sec": 0.52,
+  "avg_logprob": -0.289,
+  "no_speech": 0.015
+ },
+ {
+  "id": "U08_noisy",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "بھائی پچھ ہی دفع والا آرد بس اس میں سات دبے لوپن زیادہ کردے۔",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.5,
+  "avg_logprob": -0.259,
+  "no_speech": 0.038
+ },
+ {
+  "id": "U08_harsh",
+  "utt": "U08",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "بھائی پچھلی دفعہ والا آدر بس اس نفسات دبے لوپن زیادہ کر گئے۔",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/U08_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.49,
+  "avg_logprob": -0.346,
+  "no_speech": 0.061
+ },
+ {
+  "id": "U09_clean",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "Novidate की 25 गोलियों वाले 2 डब्बे और Polifax की 4 ट्यूबिंग",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.49,
+  "avg_logprob": -0.148,
+  "no_speech": 0.012
+ },
+ {
+  "id": "U09_noisy",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "Novidate की 25 गोलियों वाले 2 डब्बे और Polifax की 4 प्यूवें",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.5,
+  "avg_logprob": -0.209,
+  "no_speech": 0.021
+ },
+ {
+  "id": "U09_harsh",
+  "utt": "U09",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "نووی ٹیٹ کی پچیس گولیوں والے دو طلبے اور پولی فیکس کی جان کا اردن سربے آج...",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/U09_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.79,
+  "avg_logprob": -0.36,
+  "no_speech": 0.059
+ },
+ {
+  "id": "U10_clean",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "गियो सुकून की नव बोतलें और बरुफन सिरप की साथ बोतलें भेज दो।",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.5,
+  "avg_logprob": -0.18,
+  "no_speech": 0.01
+ },
+ {
+  "id": "U10_noisy",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "गियो सुकून की मा बोतलें और बरुफन सिरप की साथ बोतलें भेज दो।",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.52,
+  "avg_logprob": -0.182,
+  "no_speech": 0.005
+ },
+ {
+  "id": "U10_harsh",
+  "utt": "U10",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "گیو سکون کی نو بوٹلیں اور بروفن سرپ کی ساتھ بوٹلیں بیشترہ ہو رہے ہیں۔",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/U10_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.47,
+  "avg_logprob": -0.366,
+  "no_speech": 0.044
+ },
+ {
+  "id": "U11_clean",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "Régis के सौ पते और लिपी जेट के 20 डब्बे",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.44,
+  "avg_logprob": -0.36,
+  "no_speech": 0.055
+ },
+ {
+  "id": "U11_noisy",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "Régis's 100 leaves and 20 boxes of sticky pockets.",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.44,
+  "avg_logprob": -1.044,
+  "no_speech": 0.264
+ },
+ {
+  "id": "U11_harsh",
+  "utt": "U11",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "ریجکس کے سوپتے اور لپی جیٹ کے بیس گل رہا ہے۔",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/U11_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.45,
+  "avg_logprob": -0.438,
+  "no_speech": 0.132
+ },
+ {
+  "id": "U12_clean",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "Cefspan 400 के 6 दब्बे जल्दी भेजना.",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.5,
+  "avg_logprob": -0.218,
+  "no_speech": 0.018
+ },
+ {
+  "id": "U12_noisy",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "Cefspan 400 के 6 डब्बे जल्दी भेजना.",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.46,
+  "avg_logprob": -0.169,
+  "no_speech": 0.022
+ },
+ {
+  "id": "U12_harsh",
+  "utt": "U12",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "سیسی سپس پین چاس کوکی چھے ڈبلے جلدی بھیجنا.",
+  "items": [
+   [
+    "cefspan",
+    6
+   ]
+  ],
+  "file": "clips/U12_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.46,
+  "avg_logprob": -0.588,
+  "no_speech": 0.094
+ },
+ {
+  "id": "U13_clean",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "امکسل پانچ سو کے تین ڈبے اور ڈائی کلوران جیل کے دس پیس",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_clean.ogg",
+  "language": "Urdu",
+  "sec": 0.52,
+  "avg_logprob": -0.172,
+  "no_speech": 0.009
+ },
+ {
+  "id": "U13_noisy",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "Amoxil 500 کے 3 ڈبے اور ڈائی کلوران جیل کے 10 پیس",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_noisy.ogg",
+  "language": "Urdu",
+  "sec": 0.45,
+  "avg_logprob": -0.233,
+  "no_speech": 0.009
+ },
+ {
+  "id": "U13_harsh",
+  "utt": "U13",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "امکسی پاکسو کی تین ڈبے اور ڈائیڈی نوران جیل کے دستے۔",
+  "items": [
+   [
+    "amoxil",
+    3
+   ],
+   [
+    "dicloran",
+    10
+   ]
+  ],
+  "file": "clips/U13_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.46,
+  "avg_logprob": -0.549,
+  "no_speech": 0.059
+ },
+ {
+  "id": "U14_clean",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "clean",
+  "text": "Voren 50-15 box and Motilium 4 box.",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.41,
+  "avg_logprob": -0.514,
+  "no_speech": 0.007
+ },
+ {
+  "id": "U14_noisy",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "noisy",
+  "text": "50-15 box, 4 box.",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.43,
+  "avg_logprob": -0.747,
+  "no_speech": 0.005
+ },
+ {
+  "id": "U14_harsh",
+  "utt": "U14",
+  "group": "urdu",
+  "cond": "harsh",
+  "text": "مورین 50 سے 15 دردیر اور موکرین دلیاں 4 دردیر.",
+  "items": [
+   [
+    "voren",
+    15
+   ],
+   [
+    "motilium",
+    4
+   ]
+  ],
+  "file": "clips/U14_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.44,
+  "avg_logprob": -0.491,
+  "no_speech": 0.116
+ },
+ {
+  "id": "R01_clean",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "clean",
+  "text": "Assalam o alaikum bhai, 10 box augmentin or 5 box nexum bhej do please.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.46,
+  "avg_logprob": -0.377,
+  "no_speech": 0.132
+ },
+ {
+  "id": "R01_noisy",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "Aslam o Alaikum Bhai, 10 box Augmentin or 5 box Nexum Bhage Do please.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_noisy.ogg",
+  "language": "English",
+  "sec": 0.75,
+  "avg_logprob": -0.459,
+  "no_speech": 0.155
+ },
+ {
+  "id": "R01_harsh",
+  "utt": "R01",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "اسلام علیکم و علیکم و حیرین، دین باکس اوگمنٹنگ اور پائیس باکس نیکسنگ ڈوکننگ",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "nexum",
+    5
+   ]
+  ],
+  "file": "clips/R01_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.93,
+  "avg_logprob": -0.15,
+  "no_speech": 0.058
+ },
+ {
+  "id": "R02_clean",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "clean",
+  "text": "FLAGYL की 20 पट्टे और MOTILIUM की 3 बॉटल चाहिए, अर्जन्ट.",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.61,
+  "avg_logprob": -0.208,
+  "no_speech": 0.006
+ },
+ {
+  "id": "R02_noisy",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "FLAGYL की 20 पट्टे और MOTILIUM की 3 बॉटल चाहिए, अर्जन्ट.",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.51,
+  "avg_logprob": -0.203,
+  "no_speech": 0.018
+ },
+ {
+  "id": "R02_harsh",
+  "utt": "R02",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "FlaGyn की 20 पट्टे और MOTILIUM की 3 बॉटल चाहिए अर्जिंट.",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R02_harsh.ogg",
+  "language": "Hindi",
+  "sec": 0.47,
+  "avg_logprob": -0.328,
+  "no_speech": 0.078
+ },
+ {
+  "id": "R03_clean",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "clean",
+  "text": "भाई जान 12 कार्टन डिस्प्रिन और 8 बॉक्स वेलोसेफ आज ही सेंड कर दे।",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.52,
+  "avg_logprob": -0.138,
+  "no_speech": 0.012
+ },
+ {
+  "id": "R03_noisy",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "भाई जान 12 कार्टन डिस्प्रिन और 8 बॉक्स वेलोसिर्फ आज ही सेंट कर दे।",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.57,
+  "avg_logprob": -0.142,
+  "no_speech": 0.044
+ },
+ {
+  "id": "R03_harsh",
+  "utt": "R03",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "High John Grail carton, Dysprin, or a box Velocef, today only, is sent.",
+  "items": [
+   [
+    "disprin",
+    12
+   ],
+   [
+    "velosef",
+    8
+   ]
+  ],
+  "file": "clips/R03_harsh.ogg",
+  "language": "English",
+  "sec": 0.47,
+  "avg_logprob": -0.781,
+  "no_speech": 0.052
+ },
+ {
+  "id": "R04_clean",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "clean",
+  "text": "Ventolin syrup 6 bottle, Nucin 4 bottle or Gaviscon 2 bottle.",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_clean.ogg",
+  "language": "English",
+  "sec": 0.49,
+  "avg_logprob": -0.315,
+  "no_speech": 0.035
+ },
+ {
+  "id": "R04_noisy",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "Ventolin syrup 6 bottle, Mucin 4 bottle or Gaviscon 2 bottle.",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_noisy.ogg",
+  "language": "English",
+  "sec": 0.46,
+  "avg_logprob": -0.337,
+  "no_speech": 0.023
+ },
+ {
+  "id": "R04_harsh",
+  "utt": "R04",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "Ventrin, Serum, Stix, Bottle, Nuke-in, 4 Bottle, or Gaviscon, 2 Bottle.",
+  "items": [
+   [
+    "ventolin",
+    6
+   ],
+   [
+    "mucaine",
+    4
+   ],
+   [
+    "gaviscon",
+    2
+   ]
+  ],
+  "file": "clips/R04_harsh.ogg",
+  "language": "English",
+  "sec": 0.48,
+  "avg_logprob": -0.54,
+  "no_speech": 0.017
+ },
+ {
+  "id": "R05_clean",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "clean",
+  "text": "Clarisid 500 wali 3 dubbi or left locks to 50k 15 box.",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_clean.ogg",
+  "language": "English",
+  "sec": 0.44,
+  "avg_logprob": -0.547,
+  "no_speech": 0.019
+ },
+ {
+  "id": "R05_noisy",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "Clarisid 500 Wally 3 dubbi or left locks to 50k 15 box.",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_noisy.ogg",
+  "language": "English",
+  "sec": 0.49,
+  "avg_logprob": -0.557,
+  "no_speech": 0.055
+ },
+ {
+  "id": "R05_harsh",
+  "utt": "R05",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "500 wali 3 dabbi or less locks to 50 to 15 box.",
+  "items": [
+   [
+    "klaricid",
+    3
+   ],
+   [
+    "leflox",
+    15
+   ]
+  ],
+  "file": "clips/R05_harsh.ogg",
+  "language": "English",
+  "sec": 0.45,
+  "avg_logprob": -0.48,
+  "no_speech": 0.029
+ },
+ {
+  "id": "R06_clean",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "clean",
+  "text": "Glucophage 30 box, Concord 10 box, or Loprin 7 box चाहिए।",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.48,
+  "avg_logprob": -0.311,
+  "no_speech": 0.004
+ },
+ {
+  "id": "R06_noisy",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "Glucophase 30 box, Concord 10 box, Loprin 7 box.",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.52,
+  "avg_logprob": -0.307,
+  "no_speech": 0.026
+ },
+ {
+  "id": "R06_harsh",
+  "utt": "R06",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "Glucoface 30 box, Concord 10 box, and Loprin 7 box.",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ],
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/R06_harsh.ogg",
+  "language": "Hindi",
+  "sec": 0.55,
+  "avg_logprob": -0.463,
+  "no_speech": 0.027
+ },
+ {
+  "id": "R07_clean",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "clean",
+  "text": "2.5-10 Dibbe Augmentin और 5 Dibbe Risek भेज दो.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.49,
+  "avg_logprob": -0.328,
+  "no_speech": 0.068
+ },
+ {
+  "id": "R07_noisy",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "2.5-10 dibba augmentin और 5 dibba risek भेज दो.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.51,
+  "avg_logprob": -0.381,
+  "no_speech": 0.049
+ },
+ {
+  "id": "R07_harsh",
+  "utt": "R07",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "2-10 طبے augmentin اور 5 طبے risek بھیج دو augmentin.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/R07_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.44,
+  "avg_logprob": -0.427,
+  "no_speech": 0.032
+ },
+ {
+  "id": "R08_clean",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "clean",
+  "text": "20 पत्ते फ्लेजल और 3 बोतल मोटिलियम चाहिए.",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.51,
+  "avg_logprob": -0.163,
+  "no_speech": 0.007
+ },
+ {
+  "id": "R08_noisy",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "20 पत्ते फ्लेजल और 3 बोतल मोटिलियम चाहिए।",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.47,
+  "avg_logprob": -0.167,
+  "no_speech": 0.034
+ },
+ {
+  "id": "R08_harsh",
+  "utt": "R08",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "20 पत्ते, फ्लैजल और 3 बोतल मोटिलियम चाहिए.",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/R08_harsh.ogg",
+  "language": "Hindi",
+  "sec": 1.34,
+  "avg_logprob": -0.186,
+  "no_speech": 0.02
+ },
+ {
+  "id": "R09_clean",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "clean",
+  "text": "2 boxes of Novidat and 4 tubes of Polyfax.",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.44,
+  "avg_logprob": -0.414,
+  "no_speech": 0.006
+ },
+ {
+  "id": "R09_noisy",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "2 boxes of Novidat and 4 cubes of Polyfax.",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.79,
+  "avg_logprob": -0.454,
+  "no_speech": 0.011
+ },
+ {
+  "id": "R09_harsh",
+  "utt": "R09",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "نوگیزنٹ کے دو ڈپلے اور پولیسٹ کی چارٹ یو او بھیجنا",
+  "items": [
+   [
+    "novidat",
+    2
+   ],
+   [
+    "polyfax",
+    4
+   ]
+  ],
+  "file": "clips/R09_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.47,
+  "avg_logprob": -0.44,
+  "no_speech": 0.046
+ },
+ {
+  "id": "R10_clean",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "clean",
+  "text": "Surbex के 50 डिब्बे और ब्रूफिन सिरप की 7 बोतल.",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_clean.ogg",
+  "language": "Hindi",
+  "sec": 0.47,
+  "avg_logprob": -0.243,
+  "no_speech": 0.001
+ },
+ {
+  "id": "R10_noisy",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "noisy",
+  "text": "Surbex के 50 डिब्बे और ब्रूफेन सिरप की 7 बोतल.",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_noisy.ogg",
+  "language": "Hindi",
+  "sec": 0.77,
+  "avg_logprob": -0.228,
+  "no_speech": 0.023
+ },
+ {
+  "id": "R10_harsh",
+  "utt": "R10",
+  "group": "roman",
+  "cond": "harsh",
+  "text": "سردکس کے پچاس ڈبے اور بھومن سرم کی ساتھ گوھر.",
+  "items": [
+   [
+    "surbex",
+    50
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/R10_harsh.ogg",
+  "language": "Urdu",
+  "sec": 0.97,
+  "avg_logprob": -0.354,
+  "no_speech": 0.079
+ },
+ {
+  "id": "E01_clean",
+  "utt": "E01",
+  "group": "english",
+  "cond": "clean",
+  "text": "Hello, please send 10 boxes of Augmentin and 5 boxes of Risek.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_clean.ogg",
+  "language": "English",
+  "sec": 0.47,
+  "avg_logprob": -0.296,
+  "no_speech": 0.021
+ },
+ {
+  "id": "E01_noisy",
+  "utt": "E01",
+  "group": "english",
+  "cond": "noisy",
+  "text": "Hello, please send 10 boxes of Augmentin and 5 boxes of Risek.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_noisy.ogg",
+  "language": "English",
+  "sec": 0.46,
+  "avg_logprob": -0.114,
+  "no_speech": 0.041
+ },
+ {
+  "id": "E01_harsh",
+  "utt": "E01",
+  "group": "english",
+  "cond": "harsh",
+  "text": "Hello, please send ten boxes of augmentin and five boxes of risco.",
+  "items": [
+   [
+    "augmentin",
+    10
+   ],
+   [
+    "risek",
+    5
+   ]
+  ],
+  "file": "clips/E01_harsh.ogg",
+  "language": "English",
+  "sec": 0.44,
+  "avg_logprob": -0.407,
+  "no_speech": 0.037
+ },
+ {
+  "id": "E02_clean",
+  "utt": "E02",
+  "group": "english",
+  "cond": "clean",
+  "text": "I need 20 strips of flagyl and 3 bottles of motilium.",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_clean.ogg",
+  "language": "English",
+  "sec": 0.5,
+  "avg_logprob": -0.254,
+  "no_speech": 0.018
+ },
+ {
+  "id": "E02_noisy",
+  "utt": "E02",
+  "group": "english",
+  "cond": "noisy",
+  "text": "I need 20 strips of flagyl and 3 bottles of motilium.",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_noisy.ogg",
+  "language": "English",
+  "sec": 0.45,
+  "avg_logprob": -0.198,
+  "no_speech": 0.018
+ },
+ {
+  "id": "E02_harsh",
+  "utt": "E02",
+  "group": "english",
+  "cond": "harsh",
+  "text": "I need 20 strips of flagyl and 3 bottles of motilium.",
+  "items": [
+   [
+    "flagyl",
+    20
+   ],
+   [
+    "motilium",
+    3
+   ]
+  ],
+  "file": "clips/E02_harsh.ogg",
+  "language": "English",
+  "sec": 0.45,
+  "avg_logprob": -0.245,
+  "no_speech": 0.022
+ },
+ {
+  "id": "E03_clean",
+  "utt": "E03",
+  "group": "english",
+  "cond": "clean",
+  "text": "Send 50 boxes of Disprin and 2 cartons of Surbex by this evening.",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_clean.ogg",
+  "language": "English",
+  "sec": 0.44,
+  "avg_logprob": -0.232,
+  "no_speech": 0.022
+ },
+ {
+  "id": "E03_noisy",
+  "utt": "E03",
+  "group": "english",
+  "cond": "noisy",
+  "text": "Send 50 boxes of this print and 2 cartons of Surbex by this evening.",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_noisy.ogg",
+  "language": "English",
+  "sec": 0.46,
+  "avg_logprob": -0.313,
+  "no_speech": 0.061
+ },
+ {
+  "id": "E03_harsh",
+  "utt": "E03",
+  "group": "english",
+  "cond": "harsh",
+  "text": "Send 50 boxes of Disprin and 2 cartons of Surbex by this evening of Gaviscon.",
+  "items": [
+   [
+    "disprin",
+    50
+   ],
+   [
+    "surbex",
+    2
+   ]
+  ],
+  "file": "clips/E03_harsh.ogg",
+  "language": "English",
+  "sec": 0.46,
+  "avg_logprob": -0.346,
+  "no_speech": 0.056
+ },
+ {
+  "id": "E04_clean",
+  "utt": "E04",
+  "group": "english",
+  "cond": "clean",
+  "text": "1 box of Nexum 40 and 4 boxes of Velocef please.",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_clean.ogg",
+  "language": "English",
+  "sec": 0.44,
+  "avg_logprob": -0.299,
+  "no_speech": 0.022
+ },
+ {
+  "id": "E04_noisy",
+  "utt": "E04",
+  "group": "english",
+  "cond": "noisy",
+  "text": "1 box of Nexum 40 and 4 boxes of Velocef please.",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_noisy.ogg",
+  "language": "English",
+  "sec": 0.46,
+  "avg_logprob": -0.216,
+  "no_speech": 0.032
+ },
+ {
+  "id": "E04_harsh",
+  "utt": "E04",
+  "group": "english",
+  "cond": "harsh",
+  "text": "One box of Nexum 40 and four boxes of VeloCis please.",
+  "items": [
+   [
+    "nexum",
+    1
+   ],
+   [
+    "velosef",
+    4
+   ]
+  ],
+  "file": "clips/E04_harsh.ogg",
+  "language": "English",
+  "sec": 0.47,
+  "avg_logprob": -0.337,
+  "no_speech": 0.056
+ },
+ {
+  "id": "E05_clean",
+  "utt": "E05",
+  "group": "english",
+  "cond": "clean",
+  "text": "15 bottles of Ventolin Syrup and 6 bottles of Mucaine.",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_clean.ogg",
+  "language": "English",
+  "sec": 0.45,
+  "avg_logprob": -0.359,
+  "no_speech": 0.018
+ },
+ {
+  "id": "E05_noisy",
+  "utt": "E05",
+  "group": "english",
+  "cond": "noisy",
+  "text": "15 bottles of Ventilin Syrup and 6 bottles of Mucaine.",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_noisy.ogg",
+  "language": "English",
+  "sec": 0.47,
+  "avg_logprob": -0.252,
+  "no_speech": 0.022
+ },
+ {
+  "id": "E05_harsh",
+  "utt": "E05",
+  "group": "english",
+  "cond": "harsh",
+  "text": "15 bottles of Ventolin Syrup and 6 bottles of Nutanil.",
+  "items": [
+   [
+    "ventolin",
+    15
+   ],
+   [
+    "mucaine",
+    6
+   ]
+  ],
+  "file": "clips/E05_harsh.ogg",
+  "language": "English",
+  "sec": 0.45,
+  "avg_logprob": -0.314,
+  "no_speech": 0.039
+ },
+ {
+  "id": "E06_clean",
+  "utt": "E06",
+  "group": "english",
+  "cond": "clean",
+  "text": "8 boxes of Claracid 512 boxes of Leflox.",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_clean.ogg",
+  "language": "English",
+  "sec": 0.43,
+  "avg_logprob": -0.435,
+  "no_speech": 0.026
+ },
+ {
+  "id": "E06_noisy",
+  "utt": "E06",
+  "group": "english",
+  "cond": "noisy",
+  "text": "8 boxes of Claracid, 512 boxes of Leflox.",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_noisy.ogg",
+  "language": "English",
+  "sec": 0.43,
+  "avg_logprob": -0.343,
+  "no_speech": 0.031
+ },
+ {
+  "id": "E06_harsh",
+  "utt": "E06",
+  "group": "english",
+  "cond": "harsh",
+  "text": "8 boxes of clarsid, 512 boxes of letlock.",
+  "items": [
+   [
+    "klaricid",
+    8
+   ],
+   [
+    "leflox",
+    12
+   ]
+  ],
+  "file": "clips/E06_harsh.ogg",
+  "language": "English",
+  "sec": 0.43,
+  "avg_logprob": -0.575,
+  "no_speech": 0.041
+ },
+ {
+  "id": "E07_clean",
+  "utt": "E07",
+  "group": "english",
+  "cond": "clean",
+  "text": "30 boxes of Glucophage and 10 boxes of Concor.",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_clean.ogg",
+  "language": "English",
+  "sec": 0.45,
+  "avg_logprob": -0.366,
+  "no_speech": 0.049
+ },
+ {
+  "id": "E07_noisy",
+  "utt": "E07",
+  "group": "english",
+  "cond": "noisy",
+  "text": "30 boxes of Glucophage and 10 boxes of Concorde.",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_noisy.ogg",
+  "language": "English",
+  "sec": 0.44,
+  "avg_logprob": -0.263,
+  "no_speech": 0.054
+ },
+ {
+  "id": "E07_harsh",
+  "utt": "E07",
+  "group": "english",
+  "cond": "harsh",
+  "text": "30 boxes of Nucleophage and 10 boxes of Cognos.",
+  "items": [
+   [
+    "glucophage",
+    30
+   ],
+   [
+    "concor",
+    10
+   ]
+  ],
+  "file": "clips/E07_harsh.ogg",
+  "language": "English",
+  "sec": 0.45,
+  "avg_logprob": -0.453,
+  "no_speech": 0.022
+ },
+ {
+  "id": "E08_clean",
+  "utt": "E08",
+  "group": "english",
+  "cond": "clean",
+  "text": "Please add 7 boxes of Loprin to my last order.",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_clean.ogg",
+  "language": "English",
+  "sec": 0.43,
+  "avg_logprob": -0.253,
+  "no_speech": 0.025
+ },
+ {
+  "id": "E08_noisy",
+  "utt": "E08",
+  "group": "english",
+  "cond": "noisy",
+  "text": "Please add 7 boxes of Loprin to my last order.",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_noisy.ogg",
+  "language": "English",
+  "sec": 0.44,
+  "avg_logprob": -0.226,
+  "no_speech": 0.029
+ },
+ {
+  "id": "E08_harsh",
+  "utt": "E08",
+  "group": "english",
+  "cond": "harsh",
+  "text": "Please add 7 boxes of Loprin to my last order.",
+  "items": [
+   [
+    "loprin",
+    7
+   ]
+  ],
+  "file": "clips/E08_harsh.ogg",
+  "language": "English",
+  "sec": 0.39,
+  "avg_logprob": -0.118,
+  "no_speech": 0.06
+ },
+ {
+  "id": "E09_clean",
+  "utt": "E09",
+  "group": "english",
+  "cond": "clean",
+  "text": "9 bottles of Gaviscon and 7 bottles of Brufen Syrah.",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_clean.ogg",
+  "language": "English",
+  "sec": 0.46,
+  "avg_logprob": -0.254,
+  "no_speech": 0.032
+ },
+ {
+  "id": "E09_noisy",
+  "utt": "E09",
+  "group": "english",
+  "cond": "noisy",
+  "text": "9 bottles of Gaviscon and 7 bottles of Grufen Syrup.",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_noisy.ogg",
+  "language": "English",
+  "sec": 0.45,
+  "avg_logprob": -0.273,
+  "no_speech": 0.038
+ },
+ {
+  "id": "E09_harsh",
+  "utt": "E09",
+  "group": "english",
+  "cond": "harsh",
+  "text": "Nine bottles of Gaviscon and seven bottles of Brufen Sida.",
+  "items": [
+   [
+    "gaviscon",
+    9
+   ],
+   [
+    "brufen",
+    7
+   ]
+  ],
+  "file": "clips/E09_harsh.ogg",
+  "language": "English",
+  "sec": 0.45,
+  "avg_logprob": -0.226,
+  "no_speech": 0.059
+ },
+ {
+  "id": "E10_clean",
+  "utt": "E10",
+  "group": "english",
+  "cond": "clean",
+  "text": "A hundred strips of Rigix and twenty boxes of Lippiget.",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_clean.ogg",
+  "language": "English",
+  "sec": 0.47,
+  "avg_logprob": -0.419,
+  "no_speech": 0.056
+ },
+ {
+  "id": "E10_noisy",
+  "utt": "E10",
+  "group": "english",
+  "cond": "noisy",
+  "text": "A hundred strips of Rijix and twenty boxes of Lippiget.",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_noisy.ogg",
+  "language": "English",
+  "sec": 0.46,
+  "avg_logprob": -0.358,
+  "no_speech": 0.049
+ },
+ {
+  "id": "E10_harsh",
+  "utt": "E10",
+  "group": "english",
+  "cond": "harsh",
+  "text": "A hundred strips of Rijix and twenty boxes of Lippiget.",
+  "items": [
+   [
+    "rigix",
+    100
+   ],
+   [
+    "lipiget",
+    20
+   ]
+  ],
+  "file": "clips/E10_harsh.ogg",
+  "language": "English",
+  "sec": 0.42,
+  "avg_logprob": -0.408,
+  "no_speech": 0.027
+ }
+]

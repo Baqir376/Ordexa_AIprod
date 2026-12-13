@@ -1,0 +1,108 @@
+<template>
+  <style>
+@font-face { font-family: "IT"; src: url("assets/fonts/it-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "IT"; src: url("assets/fonts/it-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "IT"; src: url("assets/fonts/it-800.woff2") format("woff2"); font-weight: 800; }
+@font-face { font-family: "JBM"; src: url("assets/fonts/jbmono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "NQ"; src: url("assets/fonts/noto-nastaliq-urdu.woff2") format("woff2"); font-weight: 500; }
+#root { position: absolute; inset: 0; overflow: hidden; font-family: "IT", sans-serif; color: #141414; background: transparent; }
+#root > .fx { position: absolute; inset: 0; overflow: hidden; background: #f5f3ee; will-change: opacity; }
+#root .bgb { position: absolute; inset: 0; background: radial-gradient(900px 640px at 82% 12%, rgba(207,233,218,.75), transparent 70%), radial-gradient(800px 600px at 6% 96%, rgba(239,224,195,.7), transparent 70%); }
+#root .mono { font-family: "JBM", monospace; letter-spacing: .12em; text-transform: uppercase; }
+#root .g { background: linear-gradient(100deg, #0e7a4f 0%, #23b373 45%, #b08d57 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+#root .cap { position: absolute; font-weight: 800; letter-spacing: -.04em; line-height: 1.02; }
+#root .kick { position: absolute; font-size: 22px; color: #0e7a4f; }
+#root .ln { display: block; overflow: hidden; padding-bottom: .12em; margin-bottom: -.12em; }
+#root .ln > span { display: inline-block; }
+/* phone */
+#root .phone { position: absolute; width: 400px; height: 820px; border-radius: 66px; background: linear-gradient(145deg, #2b2b2b, #0b0b0b 40%, #1d1d1d); padding: 13px; box-shadow: 0 0 0 2px #3a3a3a inset, 0 80px 120px -50px rgba(0,0,0,.45), 0 30px 50px -30px rgba(0,0,0,.35); }
+#root .scr { position: relative; width: 100%; height: 100%; border-radius: 54px; overflow: hidden; background: #efeae2; }
+#root .isl { position: absolute; left: 50%; top: 12px; width: 118px; height: 34px; margin-left: -59px; border-radius: 20px; background: #000; z-index: 9; }
+#root .sb { height: 54px; display: flex; justify-content: space-between; align-items: center; padding: 8px 34px 0; font-weight: 600; font-size: 16px; background: #f7f6f3; }
+#root .hd { height: 66px; background: #f7f6f3; display: flex; align-items: center; gap: 12px; padding: 0 16px; border-bottom: 1px solid #e4e1da; }
+#root .av { width: 42px; height: 42px; border-radius: 50%; background: #c48b3a; color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 15px; }
+#root .hd b { display: block; font-size: 21px; font-weight: 600; }
+#root .hd small { font-size: 13px; color: #8b8a85; }
+#root .msgs { position: absolute; left: 12px; right: 12px; bottom: 78px; display: flex; flex-direction: column; gap: 9px; }
+#root .bb { max-width: 88%; padding: 11px 14px 8px; border-radius: 14px; font-size: 23px; line-height: 1.35; background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.08); align-self: flex-start; border-top-left-radius: 4px; }
+#root .bb.me { align-self: flex-end; background: #d9fdd3; border-top-left-radius: 14px; border-top-right-radius: 4px; }
+#root .bb small { display: block; text-align: right; font-size: 14px; color: #8b8a85; margin-top: 2px; }
+#root .inp { position: absolute; left: 0; right: 0; bottom: 0; height: 74px; background: #f7f6f3; display: flex; align-items: center; gap: 10px; padding: 0 14px 12px; }
+#root .inp div { flex: 1; height: 42px; border-radius: 21px; background: #fff; color: #a3a19b; font-size: 16px; display: flex; align-items: center; padding: 0 16px; }
+#root .inp i { width: 42px; height: 42px; border-radius: 50%; background: #25d366; }
+#root .pdf { display: flex; gap: 12px; align-items: center; width: 260px; }
+#root .pdf i { width: 38px; height: 46px; border-radius: 6px; background: #d9462b; color: #fff; font-style: normal; font-size: 11px; font-weight: 800; display: grid; place-items: center; }
+#root .pdf b { font-size: 20px; display: block; } #root .pdf span { font-size: 17px; color: #6f6d67; }
+/* real app frame */
+#root .app { position: absolute; left: 0; top: 0; width: 1584px; height: 961px; transform-origin: 0 0; }
+#root .app img { position: absolute; left: 0; top: 0; width: 1584px; height: 961px; }
+#root .hl { position: absolute; border-radius: 16px; border: 4px solid #23b373; box-shadow: 0 0 0 10px rgba(35,179,115,.18); opacity: 0; }
+#root .capcard { position: absolute; left: 90px; bottom: 80px; padding: 30px 40px; border-radius: 30px; background: rgba(20,20,20,.9); color: #f5f3ee; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); }
+#root .capcard b { display: block; font-size: 58px; font-weight: 800; letter-spacing: -.04em; line-height: 1.04; }
+#root .capcard span { display: block; font-size: 32px; font-weight: 600; color: #8ee6b8; margin-top: 10px; letter-spacing: -.02em; }
+
+
+#root > .fx { background: radial-gradient(1100px 820px at 70% 50%, #16271e 0%, #0d1411 55%, #080a09 100%); color: #efe8d8; }
+#root .bgb { display: none; }
+#mp-cv { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+#mp-c { left: 120px; top: 330px; width: 900px; font-size: 96px; color: #efe8d8; }
+#mp-c em { font-style: normal; color: #34c486; }
+#mp-s { position: absolute; left: 124px; top: 640px; font-size: 34px; font-weight: 600; color: rgba(239,232,216,.7); letter-spacing: -.02em; }
+
+  </style>
+  <div id="root" data-composition-id="map" data-width="1920" data-height="1080">
+    <div id="map-fx" class="fx">
+    <div class="bgb"></div>
+
+    <canvas id="mp-cv" width="1920" height="1080"></canvas>
+    <h1 id="mp-c" class="cap"><span class="ln"><span>Every order read.</span></span><span class="ln"><span><em>Every bill approved.</em></span></span></h1>
+    <div id="mp-s">For Pakistan’s medicine distributors.</div>
+
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
+      tl.fromTo("#map-fx", { opacity: 0 }, { opacity: 1, duration: .55, ease: "power1.inOut" }, 0);
+
+      const cv = document.getElementById("mp-cv"), c = cv.getContext("2d");
+      const POLY = [[61.6,25.2],[64.5,25.25],[66.6,25.4],[67.2,24.8],[68.2,23.7],[69.6,24.2],[71.1,24.5],[70.6,25.7],[70.1,27.2],[71.0,28.0],[72.3,28.9],[73.4,29.9],[74.6,31.0],[74.6,31.9],[75.4,32.3],[74.6,33.0],[74.1,34.0],[75.3,34.6],[77.0,35.4],[76.0,36.2],[75.0,36.9],[74.0,36.8],[72.5,36.9],[71.3,36.3],[71.2,35.8],[71.6,35.2],[71.1,34.4],[70.0,33.9],[69.9,33.2],[69.3,32.7],[69.5,31.8],[68.7,31.6],[67.8,31.5],[66.6,31.0],[66.2,29.9],[64.1,29.4],[62.4,29.4],[60.9,29.8],[61.8,28.6],[62.8,28.0],[62.6,27.2],[63.3,26.7],[61.9,26.3],[61.7,25.7]];
+      const X0 = 1020, Y0 = 170, K = 50, pr = ([lo, la]) => [X0 + (lo - 60.6) * K, Y0 + (37.2 - la) * K], poly = POLY.map(pr);
+      const HUBS = [["Karachi",67.0,24.86],["Sukkur",68.86,27.7],["Quetta",66.99,30.18],["Multan",71.47,30.2],["Faisalabad",73.08,31.42],["Lahore",74.34,31.55],["Islamabad",73.05,33.68],["Peshawar",71.58,34.0]].map(([n, lo, la]) => { const [x, y] = pr([lo, la]); return { n, x, y }; });
+      const inside = (x, y) => { let o = false; for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) { const [xi, yi] = poly[i], [xj, yj] = poly[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) o = !o; } return o; };
+      let sd = 11; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+      const dots = [];
+      for (let y = Y0; y < Y0 + 700; y += 10) for (let x = X0; x < X0 + 880; x += 10) { const jx = x + (rnd() - .5) * 3, jy = y + (rnd() - .5) * 3; if (!inside(jx, jy)) continue; dots.push({ x: jx, y: jy, d: Math.hypot(jx - HUBS[0].x, jy - HUBS[0].y), shop: rnd() < .13, ph: rnd() * 6.28 }); }
+      const shops = dots.filter((d) => d.shop);
+      shops.forEach((s, i) => { let b = 1e9; HUBS.forEach((h) => { const q = Math.hypot(h.x - s.x, h.y - s.y); if (q < b) { b = q; s.hub = h; } }); s.t0 = .9 + Math.pow(rnd(), 1.6) * 3.6; });
+      const bez = (a, m, b, u) => [(1 - u) * (1 - u) * a[0] + 2 * (1 - u) * u * m[0] + u * u * b[0], (1 - u) * (1 - u) * a[1] + 2 * (1 - u) * u * m[1] + u * u * b[1]];
+      function draw(t) {
+        c.clearRect(0, 0, 1920, 1080);
+        const R = t * 760 - 60;
+        c.globalAlpha = .22; c.setLineDash([3, 7]); c.strokeStyle = "#efe8d8"; c.lineWidth = 1.2; c.beginPath(); poly.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.closePath(); c.stroke(); c.setLineDash([]);
+        for (const d of dots) { const r = Math.max(0, Math.min(1, (R - d.d) / 140)); if (!r) continue;
+          if (!d.shop) { c.globalAlpha = r * (.1 + .06 * Math.sin(t * 1.4 + d.ph)); c.fillStyle = "#efe8d8"; c.fillRect(d.x - 1.2, d.y - 1.2, 2.4, 2.4); continue; }
+          const lit = t >= d.t0 + 1.2;
+          if (lit) { const g = Math.max(0, 1 - (t - d.t0 - 1.2) * 1.5); c.globalAlpha = .16 + g * .5; c.fillStyle = "#34c486"; c.beginPath(); c.arc(d.x, d.y, 5 + g * 7, 0, 7); c.fill(); c.globalAlpha = .95; c.fillStyle = "#7ff0b8"; c.fillRect(d.x - 1.7, d.y - 1.7, 3.4, 3.4); }
+          else { c.globalAlpha = r * .75; c.fillStyle = "#e0b066"; c.fillRect(d.x - 1.6, d.y - 1.6, 3.2, 3.2); } }
+        for (const s of shops) { const u = t - s.t0; if (u < 0 || u > 1.2) continue; const h = s.hub, m = [(s.x + h.x) / 2, (s.y + h.y) / 2 - Math.max(30, Math.hypot(h.x - s.x, h.y - s.y) * .45)];
+          const back = u > .7, k = back ? (u - .7) / .5 : u / .7, a = back ? [h.x, h.y] : [s.x, s.y], b = back ? [s.x, s.y] : [h.x, h.y];
+          c.lineWidth = 1.6; c.strokeStyle = back ? "#34c486" : "#e0b066";
+          for (let i = 1; i <= 8; i++) { const p0 = bez(a, m, b, Math.max(0, k - i * .04)), p1 = bez(a, m, b, Math.max(0, k - (i - 1) * .04)); c.globalAlpha = (1 - i / 8) * .7; c.beginPath(); c.moveTo(p0[0], p0[1]); c.lineTo(p1[0], p1[1]); c.stroke(); }
+          const p = bez(a, m, b, k); c.globalAlpha = 1; c.fillStyle = back ? "#9ff5c8" : "#ffd98a"; c.beginPath(); c.arc(p[0], p[1], 2.8, 0, 7); c.fill(); }
+        for (const h of HUBS) { const r = Math.max(0, Math.min(1, (R - Math.hypot(h.x - HUBS[0].x, h.y - HUBS[0].y)) / 140)); if (!r) continue;
+          const fr = (t * .8 + h.x * .01) % 1; c.globalAlpha = r * (1 - fr) * .8; c.strokeStyle = "#34c486"; c.lineWidth = 1.5; c.beginPath(); c.arc(h.x, h.y, 8 + fr * 30, 0, 7); c.stroke();
+          c.globalAlpha = r; c.fillStyle = "#eafff3"; c.beginPath(); c.arc(h.x, h.y, 5, 0, 7); c.fill();
+          c.font = "600 17px IT, sans-serif"; c.textBaseline = "middle"; c.fillStyle = "rgba(239,232,216,.85)"; const lb = h.n === "Lahore" ? [10, 22] : h.n === "Islamabad" ? [12, -14] : h.n === "Peshawar" ? [-12, 0] : [12, 0]; c.textAlign = lb[0] < 0 ? "right" : "left"; c.fillText(h.n, h.x + lb[0], h.y + lb[1]); c.textAlign = "left"; }
+        c.globalAlpha = 1;
+      }
+      const P = { t: 0 }; draw(0);
+      tl.fromTo(P, { t: 0 }, { t: 6, duration: 6, ease: "none", onUpdate: () => draw(P.t) }, 0);
+      tl.fromTo("#mp-c .ln > span", { yPercent: 110 }, { yPercent: 0, duration: 1, stagger: .5, ease: "expo.out" }, .5);
+      tl.fromTo("#mp-s", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .8, ease: "expo.out" }, 1.8);
+
+      tl.set({}, {}, 6.55);
+      window.__timelines["map"] = tl;
+    })();
+  </script>
+</template>

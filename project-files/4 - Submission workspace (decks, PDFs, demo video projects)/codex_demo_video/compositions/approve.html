@@ -1,0 +1,100 @@
+<template>
+  <style>
+    @font-face { font-family: "Geist"; src: url("assets/fonts/geist.woff2") format("woff2"); font-weight: 100 900; }
+    @font-face { font-family: "Geist Mono"; src: url("assets/fonts/geist-mono.woff2") format("woff2"); font-weight: 100 900; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Geist", sans-serif; color: #1c1f26; background: #f5f1e8; }
+    #ap-grain { position: absolute; inset: 0; opacity: .5; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.11  0 0 0 0 0.12  0 0 0 0 0.15  0 0 0 0.07 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"); }
+    #ap-cam { position: absolute; inset: 0; transform-origin: 960px 540px; }
+    #ap-panel { position: absolute; left: 160px; top: 90px; width: 1600px; height: 920px; background: #fff; border-radius: 36px;
+      box-shadow: 0 50px 100px rgba(28, 31, 38, .16), 0 10px 22px rgba(28, 31, 38, .08); }
+    #ap-panel::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; border-radius: 36px 36px 0 0; background: linear-gradient(90deg, #5b5bf6, #25d366); }
+    #ap-av { position: absolute; left: 56px; top: 56px; width: 110px; height: 110px; border-radius: 28px; background: #5b5bf6; color: #fff; font-size: 40px; font-weight: 800; display: grid; place-items: center; }
+    #ap-title { position: absolute; left: 196px; top: 54px; font-size: 52px; font-weight: 800; letter-spacing: -0.03em; }
+    #ap-sub { position: absolute; left: 196px; top: 124px; font-size: 28px; color: #6b7078; font-weight: 500; }
+    #ap-sub b { background: #eef0ff; color: #4040d8; padding: 4px 12px; border-radius: 10px; margin-right: 14px; }
+    #ap-btn { position: absolute; left: 1170px; top: 80px; width: 380px; height: 110px; border-radius: 26px; background: #5b5bf6; color: #fff; font-size: 38px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center; gap: 14px; box-shadow: 0 20px 40px rgba(91, 91, 246, .35); }
+    #ap-rej { position: absolute; left: 1010px; top: 80px; width: 140px; height: 110px; border-radius: 26px; border: 2px solid #e3e5ea; font-size: 32px; font-weight: 600; display: grid; place-items: center; color: #3b3f47; }
+    #ap-steps { position: absolute; left: 56px; top: 220px; right: 56px; display: flex; align-items: center; gap: 18px; font-size: 28px; font-weight: 600; color: #8a8f98; }
+    #root .st { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
+    #root .st i { width: 46px; height: 46px; border-radius: 50%; border: 2px solid #cfd2d8; display: grid; place-items: center; font-style: normal; font-size: 24px; color: #8a8f98; background: #fff; }
+    #root .st.done i { background: #5b5bf6; border-color: #5b5bf6; color: #fff; }
+    #root .st.done { color: #1c1f26; }
+    #root .sep { flex: 1; height: 2px; background: #e3e5ea; }
+    #ap-lines { position: absolute; left: 56px; right: 56px; top: 320px; }
+    #root .hd, #root .ln { display: grid; grid-template-columns: 74px 1fr 200px 220px 260px; align-items: center; }
+    #root .hd { font-size: 22px; font-weight: 700; letter-spacing: .1em; color: #8a8f98; padding: 0 24px 16px; }
+    #root .ln { height: 100px; border-top: 2px solid #eef0f3; padding: 0 24px; font-size: 36px; font-weight: 600; }
+    #root .ln .ck { width: 48px; height: 48px; border-radius: 14px; border: 3px solid #cfd2d8; display: grid; place-items: center; color: #fff; font-size: 30px; }
+    #root .ln .ck b { display: block; width: 100%; height: 100%; border-radius: 11px; background: #12a150; transform: scale(0); display: grid; place-items: center; }
+    #root .ln .m { font-family: "Geist Mono", monospace; font-size: 32px; font-weight: 600; text-align: right; }
+    #root .ln .amt { font-weight: 800; }
+    #ap-total { position: absolute; right: 80px; bottom: 44px; text-align: right; font-size: 28px; font-weight: 700; letter-spacing: .1em; color: #8a8f98; }
+    #ap-total b { display: block; font-family: "Geist Mono", monospace; font-size: 72px; letter-spacing: -0.03em; color: #1c1f26; margin-top: 4px; }
+    #ap-note { position: absolute; left: 80px; bottom: 58px; font-size: 28px; color: #6b7078; font-weight: 500; }
+    #ap-note b { color: #1c1f26; }
+    #ap-cursor { position: absolute; left: 0; top: 0; width: 64px; height: 84px; }
+  </style>
+  <div id="root" data-composition-id="approve" data-width="1920" data-height="1080">
+    <div id="ap-grain"></div>
+    <div id="ap-cam">
+      <div id="ap-panel">
+        <div id="ap-av">SP</div>
+        <div id="ap-title">Shifa Pharmacy</div>
+        <div id="ap-sub"><b>AO-000001</b>Shop 102 · WhatsApp text · 9:44 pm</div>
+        <div id="ap-rej">Reject</div>
+        <div id="ap-btn"><span>✓</span>Approve &amp; bill</div>
+        <div id="ap-steps">
+          <span class="st done"><i>✓</i>Received</span><span class="sep"></span>
+          <span id="ap-s2" class="st"><i>2</i>Read by AI</span><span class="sep"></span>
+          <span id="ap-s3" class="st"><i>3</i>Checked</span><span class="sep"></span>
+          <span class="st"><i>4</i>Billed</span>
+        </div>
+        <div id="ap-lines">
+          <div class="hd"><span></span><span>ITEM</span><span style="text-align:right">QTY</span><span style="text-align:right">RATE</span><span style="text-align:right">AMOUNT</span></div>
+          <div class="ln"><span class="ck"><b>✓</b></span><span>Augmentin 625mg Tablets</span><span class="m">10 box</span><span class="m">780.00</span><span class="m amt">7,800.00</span></div>
+          <div class="ln"><span class="ck"><b>✓</b></span><span>RISEK SACHET 20MG</span><span class="m">5</span><span class="m">300.00</span><span class="m amt">1,500.00</span></div>
+          <div class="ln"><span class="ck"><b>✓</b></span><span>GAVISCON LIQD</span><span class="m">3 bottle</span><span class="m">200.00</span><span class="m amt">600.00</span></div>
+        </div>
+        <div id="ap-note">Prices and stock from the ERP · <b>AI read the message</b></div>
+        <div id="ap-total">TOTAL<b>Rs 9,900.00</b></div>
+      </div>
+    </div>
+    <svg id="ap-cursor" viewBox="0 0 32 42"><path d="M2 2 L2 34 L10 26 L15.5 39 L21 36.5 L15.6 24 L27 24 Z" fill="#1c1f26" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round" /></svg>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#ap-panel", { y: 140, scale: 0.94, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 1.0, ease: "expo.out" }, 0.0);
+      tl.fromTo("#ap-lines .ln", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.6, ease: "expo.out", stagger: 0.1 }, 0.45);
+      // AI proposes
+      tl.set("#ap-s2", { className: "st done" }, 1.3);
+      tl.fromTo("#ap-s2 i", { scale: 0.5 }, { scale: 1, duration: 0.5, ease: "back.out(2.4)" }, 1.3);
+      // a person checks each line: cursor in, tick, tick, tick
+      tl.fromTo("#ap-cursor", { x: 1900, y: 1100 }, { x: 258, y: 503, duration: 0.9, ease: "power3.out" }, 1.45);
+      const rows = [503, 603, 703];
+      rows.forEach((y, i) => {
+        const t = 2.4 + i * 0.85;
+        if (i) tl.to("#ap-cursor", { x: 258, y, duration: 0.5, ease: "power2.inOut" }, t - 0.55);
+        tl.to("#ap-cursor", { scale: 0.86, duration: 0.08, yoyo: true, repeat: 1, transformOrigin: "10% 5%" }, t);
+        tl.to(`#ap-lines .ln:nth-of-type(${i + 2}) .ck b`, { scale: 1, duration: 0.4, ease: "back.out(2.6)" }, t + 0.05);
+      });
+      tl.set("#ap-s3", { className: "st done" }, 4.6);
+      tl.fromTo("#ap-lines .ln .amt", { backgroundColor: "rgba(91,91,246,0)" }, { backgroundColor: "rgba(91,91,246,.14)", duration: 0.25, yoyo: true, repeat: 1, stagger: 0.35 }, 5.4);
+      tl.fromTo("#ap-total b", { scale: 1 }, { scale: 1.08, duration: 0.3, yoyo: true, repeat: 1, ease: "power2.out", transformOrigin: "100% 50%" }, 6.6);
+      tl.to("#ap-cursor", { x: 1810, y: 720, duration: 1.4, ease: "power2.inOut" }, 7.0);
+      tl.fromTo("#ap-s3 i", { scale: 0.5 }, { scale: 1, duration: 0.5, ease: "back.out(2.4)" }, 4.6);
+      // camera: hold on the decision; slow push toward the button
+      tl.to("#ap-s2 i", { scale: 1.3, duration: 0.22, yoyo: true, repeat: 1, ease: "power2.out" }, 10.0);
+      tl.fromTo("#ap-btn", { scale: 1 }, { scale: 1.06, duration: 0.25, yoyo: true, repeat: 1, ease: "power2.out" }, 11.4);
+      tl.to("#ap-cam", { scale: 1.32, x: -560, y: 260, duration: 3.0, ease: "power2.inOut" }, 12.0);
+      tl.to("#ap-cursor", { x: 1230, y: 300, duration: 2.8, ease: "power2.inOut" }, 12.3);
+      tl.to("#ap-cursor", { x: 1121, y: 384, duration: 1.6, ease: "power2.out" }, 15.2);
+      tl.to("#ap-btn", { backgroundColor: "#4a4ae8", scale: 1.03, duration: 0.3, ease: "power2.out" }, 16.6);
+      // press on the drop
+      tl.to("#ap-cursor", { scale: 0.82, transformOrigin: "10% 5%", duration: 0.12, ease: "power2.in" }, 18.38);
+      tl.to("#ap-btn", { scale: 0.95, duration: 0.12, ease: "power2.in" }, 18.38);
+      window.__timelines["approve"] = tl;
+    })();
+  </script>
+</template>
